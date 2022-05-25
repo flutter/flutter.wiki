@@ -1027,7 +1027,8 @@ people reading the code to tell what is actually going on (e.g. what is being ig
 
 When naming callbacks, use `FooCallback` for the typedef, `onFoo` for
 the callback argument or property, and `handleFoo` for the method
-that is called.
+that is called. If `Foo` is a verb, prefer the present tense to the
+past tense (e.g. `onTap` instead of `onTapped`).
 
 If you have a callback with arguments but you want to ignore the
 arguments, give the type and names of the arguments anyway. That way,
