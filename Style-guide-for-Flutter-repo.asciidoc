@@ -917,8 +917,9 @@ we use the following style for these methods:
 ```dart
   @override
   bool operator ==(Object other) {
-    if (other.runtimeType != runtimeType)
+    if (other.runtimeType != runtimeType) {
       return false;
+    }
     return other is Foo 
         && other.bar == bar
         && other.baz == baz
@@ -932,8 +933,9 @@ we use the following style for these methods:
 For objects with a lot of properties, consider adding the following at the top of the `operator ==`:
 
 ```dart
-    if (identical(other, this))
+    if (identical(other, this)) {
       return true;
+    }
 ```
 
 (We don't yet use this _exact_ style everywhere, so feel free to update code you come across that isn't yet using it.)
