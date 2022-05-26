@@ -25,9 +25,8 @@ Typically, `<your-android-dir>` is in your home directory under `~/Library/Andro
 ## Engine:
 
 * DEPS: Roll buildroot hash
-* DEPS: Change the version parameter under `flutter/android/sdk/platforms/${{platform}}` to the new build-tools version tag. Eg, `'version': 'version:30r2'`
-* DEPS: Change the version parameter under `flutter/android/sdk/platform-tools/${{platform}}` to the new build-tools version tag. Eg, `'version': 'version:30.0.4'`
-* DEPS: Change the version parameter under `flutter/android/sdk/build-tools/${{platform}}` to the new build-tools version tag. Eg, `'version': 'version:30.0.1'`
+* DEPS: Change the version parameter under `flutter/android/sdk/all/${{platform}}` to the newly uploaded CIPD version tag. Eg, `'version': 'version:30r2'`
+* Change any references to the old SDK version to the latest in build.gradle across the repo.
 
 ## Flutter LUCI Recipes:
 
