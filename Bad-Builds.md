@@ -1,12 +1,12 @@
-## Flutter Bad Builds Triage Guidelines (for internal Googlers)
+## Flutter Bad Builds Triage Guidelines (for Googlers)
 
 1. If you encounter a serious P0 or P1 flutter production Google3 or Github issue, triage the issue and check if the issue is already part of Flutter's bad build [tracker](http://go/flutter-bad-builds).
 If the issue is not listed in Flutter bad build [tracker](http://go/flutter-bad-builds), check that they meet the below criteria to qualify for bad builds visibility -
-* A P0 or a P1 bug
-* Can be in any component, Flutter’s component or in a Flutter user’s component
-* Must be a bug, not a feature request
-* Must affect end-users, not a regression on tooling, debugging features, infra etc
-* Issue must be open
+   * A P0 or a P1 bug
+   * Can be in any component, Flutter’s component or in a Flutter user’s component
+   * Must be a bug, not a feature request
+   * Must affect end-users, not a regression on tooling, debugging features, infra etc
+   * Issue must be open
 
 2. If there is a buganizer for this already and no github issue, create a github bug in flutter/flutter repo. Label the github bug with label _a: production _and _customer: google.
 
