@@ -1,5 +1,69 @@
 This page contains weekly issue triage reports from the Nevercode front-line triage team.
 
+## 2022-05-27
+
+### Notable issues
+- [android] Platform views obstruct other views on android 5.1  [#104444](https://github.com/flutter/flutter/issues/104444)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 221, closed 99 (44.8%).
+
+In total closed 173 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 40.46% |
+| Fixed | 17.34% |
+| Invalid | 23.12% |
+| Solved | 15.61% |
+| Timeout | 3.47% |
+
+#### Flutter/website
+
+New Flutter website issues triaged 11, closed 5 (45.45%).
+
+In total, closed 13 issues during the week.
+
+| Reason for closing| |
+| -- | -- |
+| Duplicate| 15.38% |
+| Fixed | 53.85% |
+| Invalid | 23.08% |
+| Wont Fix | 7.69% |
+
+#### dart-lang/site-www
+
+New Dart site issues triaged 0, closed 0 (0%).
+
+#### Googleads-mobile-flutter
+
+New Google Ads Flutter issues triaged 5, closed 1 (20%).
+
+In total closed 2 issue during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate | 50% |
+| Fixed | 50% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 27, closed 5 (18.52%).
+
+In total closed 10 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 20% |
+| fixed | 20% |
+| invalid | 20%|
+| no response | 10% |
+| solution provided | 20% |
+| user issue| 10% | 
+
 ## 2022-05-20
 
 ### Notable issues
