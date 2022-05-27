@@ -57,6 +57,18 @@ Next, build and run a flutter app using `flutter run --local-engine`. It may be 
 
 Then hit the "Attach debugger" button in Android Studio, click "Show all processes" in the pop up, and select your app from the list and hit OK.
 
+## Debugging Windows builds with Visual Studio
+
+Compiling the engine creates a Visual Studio solution file. You can use it to debug the engine:
+
+1. Launch your Flutter app using `flutter run --local-engine host_debug_unopt -d windows`
+2. Using Visual Studio, open the solution file `.\out\host_debug_unopt\all.sln`
+3. Open `Debug` > `Attach to Process...` (or press `CTRL+ALT+P`)
+4. Choose your Flutter app using either `Select Window`, or, the list of available processes.
+5. Press the `Attach` button
+
+You should now be able to set breakpoints and debug. Have fun!
+
 ## Logging in the engine
 
 Flutter tool will by default parse out any non-error output from the engine. Error logs will be displayed. Logging is handled though the FML library's `logging.h`
