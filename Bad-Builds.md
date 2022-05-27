@@ -19,7 +19,7 @@ If the issue is not listed in Flutter bad builds [tracker](http://go/flutter-bad
 
 3. Automation will take care of finding the corresponding begin bad build commit CL based on the begin bad build commit URL you entered. Automation will run once every 12 hrs
 
-4. Contact the [Flutter@Google team on-call ](https://rotations.corp.google.com/rotation/5644450090975232) for more visibility into the issue. This will also help identify potential duplicates and fixes that you might not be aware of.
+4. Contact the [Flutter@Google team on-call ](https://rotations.corp.google.com/rotation/5644450090975232) for more visibility into the issue. This will also help identify duplicates across github & Google3.
 
 5. Once a fix has been merged, enter the “End bad build commit hash 1 URL”.
 
