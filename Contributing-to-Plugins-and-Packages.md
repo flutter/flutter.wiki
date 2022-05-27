@@ -233,13 +233,13 @@ All implementations should use in-package platform channels, for the reasons out
 
 ### Platform exception handling
 
-Having consistent exceptions across platforms is an important part of providing a usable cross-platform API surface. Maintaining consistent errors directly from the native implementations is challenging since there is no easy way to share constants for error code strings across languages, nor any clear reference point for what the possible errors are without reading all of the other implementations.
+Having consistent exceptions across platforms is an important part of providing a usable cross-platform API surface. Maintaining consistent errors directly from the native implementations is challenging since there is no easy way to share constants for error code strings across all the different languages, nor any clear reference point for what the possible errors are without reading all of the other implementations. It's also challenging to make changes, as it potentially requires changing every package in the federated plugin.
 
 To ensure that the native errors are a coherent part of the interface, plugins that throw exceptions should follow these best practices:
 - The platform interface package should define a plugin-specific `Exception` class, including constants or enums for known error types (e.g., permission failures).
 - App-facing packages should `export` that definition, and should include it in relevant API documentation.
 - Implementation packages should, in general, have Dart code to catch any `PlatformExceptions` that the native implementation is likely to throw, and convert them to the appropriate interface-defined exceptions.
-  - This means that the string constants for error codes returned from native need only be consistent within that platform implementation package, since it won't be passed out of the package.
+  - This means that the string constants for error codes returned from native need only be consistent within that platform implementation package, since it won't be passed out of the package (and thus only needs to be kept in sync between two languages).
 
 This means that in general, clients of a plugin should not be expected to see raw `PlatformException`s created from error responses in native code. (This is not a strict rule; failure cases that are so obscure that clients would be unlikely to actually have specific handlers for them don't necessarily need to be converted to a common exception type.)
 
