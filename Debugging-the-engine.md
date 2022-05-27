@@ -4,13 +4,40 @@ See also [[Crashes]] for advice on handling engine crashes (specifically around 
 
 ## Running a Flutter app with a local engine
 
-Once the appropriate version of the engine is built (see [[Compiling the engine]]), run your Flutter app with:
+First, make sure the appropriate version of the engine is built (see [[Compiling the engine]]).
+
+### Using the Flutter tool
+
+Run your Flutter app with:
 ```
 $ flutter run --local-engine=XXXX`
 ```
 to run an app with the local engine where `XXXX` should be replaced with the version you wish to use. For example, use `--local-engine=android_debug_unopt` to run a debug android engine or `--local-engine=ios_debug_sim_unopt` to run a debug iOS simulator engine.
 
 It is important to always have a `host_XXXX` version of the engine built when using a local engine since Flutter uses the host build's version of Dart.
+
+### Using Visual Studio Code
+
+You will need to add a new [launch configuration](https://code.visualstudio.com/docs/editor/debugging#_launch-configurations) in the `launch.json` file:
+
+```json
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Launch (local engine)",
+            "request": "launch",
+            "type": "dart",
+            "args": ["--local-engine", "XXX"]
+        },
+
+        // Other profiles below..
+    ]
+}
+```
 
 ## Bisecting a roll failure
 
