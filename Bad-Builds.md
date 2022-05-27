@@ -8,7 +8,7 @@ If the issue is not listed in Flutter bad builds [tracker](http://go/flutter-bad
    * Must affect end-users, not a regression on tooling, debugging features, infra etc
    * Issue must be open
 
-2. If there is a buganizer for this already and no github issue, create a github bug in the github repo. Label the github bug with label _a: production _and _customer: google.
+2. If there is a buganizer for this already and no github issue, create a github bug in the github repo. Label the github bug with label _a: production_ and _customer: google_.
 
 3. Add following information to Flutter bad builds visibility [tracker](http://go/flutter-bad-builds)
    * Issue create date - this can be either buganizer or github issue create date
