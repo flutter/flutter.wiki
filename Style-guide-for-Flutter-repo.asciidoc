@@ -1604,6 +1604,7 @@ if (notReady)
   return;
 
 // ALSO GOOD:
+// Use this style for code that is expected to be publicly read by developers
 if (notReady) {
   return;
 }
