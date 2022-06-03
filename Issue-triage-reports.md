@@ -1,5 +1,61 @@
 This page contains weekly issue triage reports from the Nevercode front-line triage team.
 
+## 2022-06-03
+
+### Notable issues
+- There have been several reports on this issue on various community channels. Platform views are drawn at the wrong position and don't fill the parent [#103630](https://github.com/flutter/flutter/issues/103630) 
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 198, closed 85 (42.93%).
+
+In total closed 152 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 30.92% |
+| Fixed | 20.39% |
+| Invalid | 32.24% |
+| Solved | 10.53% |
+| Timeout | 5.92% |
+
+#### Flutter/website
+
+New Flutter website issues triaged 6, closed 0 (0%).
+
+No issues closed during the week
+
+#### dart-lang/site-www
+
+New Dart site issues triaged 0, closed 0 (0%).
+
+#### Googleads-mobile-flutter
+
+New Google Ads Flutter issues triaged 3, closed 1 (33.33%).
+
+In total closed 1 issue during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate | 100% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 15, closed 5 (33.33%).
+
+In total closed 18 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 22.2% |
+| fixed | 16.7% |
+| invalid | 11.1%|
+| no response | 33.3% |
+| solution provided | 16.7% |
+
+
 ## 2022-05-27
 
 ### Notable issues
