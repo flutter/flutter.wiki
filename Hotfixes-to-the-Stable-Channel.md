@@ -11,6 +11,18 @@ $ flutter channel stable
 $ flutter upgrade
 ```
 ## Flutter 3.0 Changes
+### [3.0.2](https://github.com/flutter/flutter/releases/tag/3.0.2) (June 10, 2022)
+This hotfix release addresses the following issues:
+* [flutter/104785](https://github.com/flutter/flutter/issues/104785) - Flutter web apps show a black screen on Safari 13.
+* [flutter/102451](https://github.com/flutter/flutter/issues/102451) - `flutter doctor` crashes for Windows users using Visual Studio 2022.
+* [flutter/103846](https://github.com/flutter/flutter/issues/103846) - Unexpected line breaks occur when using new text renderer.
+* [flutter/104569](https://github.com/flutter/flutter/pull/104569) - Ink Sparkle slows down applications using Material 3.
+* [flutter/103404](https://github.com/flutter/flutter/issues/103404) - SliverReorderableList does not drag on Android devices.  
+* [flutter/103556](https://github.com/flutter/flutter/issues/103566) - Nested horizontal sliders in widgets with horizontal drag gestures do not work in Android applications. 
+ * [flutter/100375](https://github.com/flutter/flutter/issues/100375) - Build process fails when building Windows applications.
+ * [dart/49027](https://github.com/dart-lang/sdk/issues/49027) - Code suggestion for initState/dispose/setState no longer work on intellij.
+* [dart/3424](https://github.com/dart-lang/pub/issues/3424) - `dart pub login` fails when attempting to publish a package.
+* [dart/49097](https://github.com/dart-lang/sdk/issues/49097) - `dart analyze` throws errors when using enhance Enums feature.
 ### [3.0.1](https://github.com/flutter/flutter/releases/tag/3.0.1) (May 19, 2022)
 This hotfix release addresses the following issues:
  * [flutter/102947](https://github.com/flutter/flutter/issues/102947) - Radial gradients behave incorrectly when painting text.
