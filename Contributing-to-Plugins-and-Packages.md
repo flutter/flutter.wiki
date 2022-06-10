@@ -175,7 +175,11 @@ The least disruptive way to make a parameter change is:
     1. Strongly consider replacing some or all of the parameters with a parameter object (see [`AuthenticationOptions`](https://github.com/flutter/plugins/blob/2efdee1e7368cebdfccf88bbab6887156d2f4f7d/packages/local_auth/local_auth_platform_interface/lib/types/auth_options.dart) for [`authenticate`](https://github.com/flutter/plugins/blob/2efdee1e7368cebdfccf88bbab6887156d2f4f7d/packages/local_auth/local_auth_platform_interface/lib/local_auth_platform_interface.dart#L60) as an example), as this will allow adding other parameters in the future without breaking changes or new methods.
     2. Include a comment that the old method is deprecated, and will be removed in a future update. Don't actually mark it as `@Deprecated` since that will create unnecessary warnings, and consumers of a package shouldn't be directly using these methods anyways.
 
+    Note: The delegation of this method will feel backwards, because the implementing the new method in terms of the old method will discard the information from the new parameters. This is correct though, because the goal is to allow the app-facing package to call the new method regardless of whether implementation packages have implemented it. By forwarding to the existing method by default, implementation packages that haven't been updated will continue to have the behavior they had before (which, by necessity, won't include support for the new parameters). Implementation packages that have been updated will override this implementation with their own that honors the new parameters.
+
 2. Update the implementations to override both methods.
+
+    * Usually this will involve having the old method call the new method (the opposite of the delegation done above in the interface package), or in some cases extracting a private helper method that both versions call.
 
 3. Update the app-facing package to call the new method.
 
