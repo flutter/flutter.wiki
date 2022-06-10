@@ -1,5 +1,75 @@
 This page contains weekly issue triage reports from the Nevercode front-line triage team.
 
+## 2022-06-10
+
+### Notable issues
+- CupertinoPageRoute affecting color of Scaffold beneath transparent Widget 
+ [#105738](https://github.com/flutter/flutter/issues/105738) 
+- Text Shadows are not working after upgrading to flutter 3 [#105546](https://github.com/flutter/flutter/issues/105546) 
+- [ios] Multiple Rebuild issue on opening a keyboard [#105184](https://github.com/flutter/flutter/issues/105184) 
+- Broken or Corrupted image cause runtime error [#105184](https://github.com/flutter/flutter/issues/105184)
+
+### Old Issues receiving attention lately
+- [Web] No autofill suggestions for new or existing save passwords and selected suggested password is not filled [#87735](https://github.com/flutter/flutter/issues/87735) 
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 197, closed 85 (43.15%).
+
+In total closed 138 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 27.54% |
+| Fixed | 13.77% |
+| Invalid | 42.03% |
+| Solved | 12.23% |
+| Timeout | 4.35% |
+
+#### Flutter/website
+
+New Flutter website issues triaged 6, closed 1 (16.67%).
+
+In total closed 2 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Fixed  | 50% |
+| Invalid | 50% |
+
+
+#### dart-lang/site-www
+
+New Dart site issues triaged 0, closed 0 (0%).
+
+#### Googleads-mobile-flutter
+
+New Google Ads Flutter issues triaged 6, closed 1 (16.67%).
+
+In total closed 1 issue during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Invalid | 100% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 25, closed 9 (36%).
+
+In total closed 16 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 31.25% |
+| fixed | 12.50% |
+| invalid | 12.50%|
+| no response | 18.75% |
+| solution provided | 6.25% |
+| user issue | 18.75% | 
+
+
 ## 2022-06-03
 
 ### Notable issues
