@@ -12,7 +12,7 @@ If you intend to contribute to Flutter, welcome! You are encouraged to start wit
 * [[Dashboards]]
 * [Debugging a broken engine autoroll](https://github.com/flutter/flutter/wiki/Debugging-the-engine#bisecting-a-roll-failure)
 * [Deprecation](https://github.com/flutter/flutter/wiki/Tree-hygiene#deprecation)
-* [Design documents](https://github.com/flutter/flutter/wiki/Chat#design-documents)
+* [[Design documents]]
 * [Engineering Philosophy](https://github.com/flutter/flutter/wiki/Style-guide-for-Flutter-repo#philosophy)
 * [Flaky tests](https://github.com/flutter/flutter/wiki/Issue-hygiene#flaky-tests)
 * [Issue prioritization](https://github.com/flutter/flutter/wiki/Issue-hygiene#priorities)
