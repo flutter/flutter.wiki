@@ -10,6 +10,7 @@ Flutter Wiki
 - [[Glossary]]
 - [Contributor Guide](https://github.com/flutter/flutter/blob/master/CONTRIBUTING.md)
 - [[Chat]] on Discord
+- [[Design documents]]
 - [Code of Conduct](https://github.com/flutter/flutter/blob/master/CODE_OF_CONDUCT.md)
 - [[Issue triage reports]]
 
