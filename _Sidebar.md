@@ -34,6 +34,7 @@ Flutter Wiki
   - [[Where's my Commit?]]
   - [[Flutter Cherrypick Process]]
   - [[Recipe Branching for Releases]]
+  - [[Quality Assurance]]
 - [[Rolling Dart]]
 - [[Manual Engine Roll with Breaking Commits]]
 - [Updating Material Design Fonts & Icons](https://github.com/flutter/flutter/wiki/Updating-Material-Design-Fonts-&-Icons)
