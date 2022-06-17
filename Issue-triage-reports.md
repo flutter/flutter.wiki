@@ -1,5 +1,70 @@
 This page contains weekly issue triage reports from the Nevercode front-line triage team.
 
+## 2022-06-17
+
+### Notable issues
+
+Nothing major to report this week
+
+### Old Issues receiving attention lately
+
+Nothing major to report this week
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 177, closed 70 (39.55%).
+
+In total closed 108 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 25.00% |
+| Fixed | 12.96% |
+| Invalid | 40.74% |
+| Solved | 13.89% |
+| Timeout | 7.41% |
+
+#### Flutter/website
+
+New Flutter website issues triaged 10, closed 2 (20%).
+
+In total closed 11 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Fixed  | 81.8% |
+| Invalid | 18.2% |
+
+
+#### dart-lang/site-www
+
+New Dart site issues triaged 0, closed 0 (0%).
+
+#### Googleads-mobile-flutter
+
+New Google Ads Flutter issues triaged 4, closed 1 (25%).
+
+In total closed 1 issue during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Solved | 100% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 23, closed 2 (8.7%).
+
+In total closed 4 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 25% |
+| fixed | 25% |
+| invalid | 50%|
+
+
 ## 2022-06-10
 
 ### Notable issues
