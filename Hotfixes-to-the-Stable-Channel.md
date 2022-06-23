@@ -11,6 +11,8 @@ $ flutter channel stable
 $ flutter upgrade
 ```
 ## Flutter 3.0 Changes
+### [3.0.3](https://github.com/flutter/flutter/releases/tag/3.0.3) (June 22, 2022)
+There is no engine or framework cherry pick applied in this release.
 ### [3.0.2](https://github.com/flutter/flutter/releases/tag/3.0.2) (June 10, 2022)
 This hotfix release addresses the following issues:
 * [flutter/104785](https://github.com/flutter/flutter/issues/104785) - Flutter web apps show a black screen on Safari 13.
