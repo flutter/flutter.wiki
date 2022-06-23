@@ -23,7 +23,7 @@ If you intend to contribute to Flutter, welcome! You are encouraged to start wit
 * [RFC process](https://github.com/flutter/flutter/wiki/Issue-hygiene#how-to-propose-a-specific-change)
 * [Status of popular issues](https://github.com/flutter/flutter/wiki/Popular-issues)
 * [Submitting code, process for](https://github.com/flutter/flutter/wiki/Tree-hygiene#overview)
-* [Support levels, definitions of](https://github.com/flutter/flutter/wiki/Values#support)
+* [Support levels, definitions of](https://github.com/flutter/flutter/wiki/Values#Support)
 * [Symbolicating stack traces](https://github.com/flutter/flutter/wiki/Crashes)
 * [Threading in the Engine](https://github.com/flutter/flutter/wiki/The-Engine-architecture#threading)
 * [When will my bug be fixed?](https://github.com/flutter/flutter/wiki/Issue-hygiene#when-will-my-bug-be-fixed)
