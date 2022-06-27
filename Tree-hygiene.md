@@ -1,7 +1,5 @@
 ## tl;dr
 
-- Changes need tests. The only common case that does not need a test is a documentation fix. If you have to ask "can this be exempted from writing a test," the answer will almost certainly be no if you're changing code. A test is a piece of code or build rule that would otherwise fail without your change.
-- Tests must pass. Changing existing tests should be done with extreme caution.
 - Regressions should be reverted first and questions asked later. Bringing the tree to green is higher priority.
 - A breaking change is one that breaks the tests in the flutter/tests repo, and those need a migration guide.
 - Expect that a new patch will be reviewed within two weeks, unless it is fixing a P0 bug in which case it should be reviewed the same day. If it has not been reviewed in that timeframe, reach out on [[Chat]]. Remember that reviewers are human beings with additional professional and personal responsibilities.
@@ -22,13 +20,13 @@ The general process for submitting code to a Flutter repository is as follows:
    for advice on doing this and in general setting up your development environment).
 
 2. If there is not already an issue covering the work you are interested in doing,
-   and if you think the work you are doing is likely to be a non-trivial effort
-   (e.g. you are creating a new widget, or otherwise introducing a new API surface,
-   or intending to make a potentially breaking change, or refactoring a library),
-   then file a new bug to describe the issue you are addressing.
+   then file a new bug to describe the issue you are addressing. Having an issue means
+   that if we have to revert the PR, we can reopen the issue and not lose track of the
+   fact that the work didn't fully land. Similarly if someone works on a PR then stops
+   before it can land, having an issue means we have somewhere to point to the code when
+   we close the PR without landing it, so other people can take it over.
 
-3. If the work you are doing is likely to be a non-trivial effort (see above), then
-   discuss your design on the issue. You may find it useful to create a Google Doc to
+3. Discuss your design on the issue. You may find it useful to create a Google Doc to
    solicit feedback (use the template at [flutter.dev/go/template](https://flutter.dev/go/template)).
    You may wish to e-mail the mailing list, or discuss the topic
    on our [[Chat]] channels. The more buy-in you get from the rest of the
@@ -36,12 +34,12 @@ The general process for submitting code to a Flutter repository is as follows:
    You can put the label "proposal" on your issue to indicate that you have a design
    up for discussion in the issue.
 
-4.  If the work you are doing affects our privacy surface, such as modifying how 
-    we collect analytics, crash logs, or the like, then please reach out to a Googler
-    to discuss your changes (you'll want to start a Google Doc to
-    solicit feedback, use the template at [flutter.dev/go/template](https://flutter.dev/go/template)),
-    who will be happy to loop in one of our engineers who explicitly focus on privacy issues
-    so that they're able to give feedback on the work you plan to do.
+4. If the work you are doing affects our privacy surface, such as modifying how 
+   we collect analytics, crash logs, or the like, then please reach out to a Googler
+   to discuss your changes (you'll want to start a Google Doc to
+   solicit feedback, use the template at [flutter.dev/go/template](https://flutter.dev/go/template)),
+   who will be happy to loop in one of our engineers who explicitly focus on privacy issues
+   so that they're able to give feedback on the work you plan to do.
 
 5. Create a branch off master on your GitHub fork of the repository, and implement
    your change. Make sure it is tested (see the next section for details).
@@ -67,22 +65,18 @@ The general process for submitting code to a Flutter repository is as follows:
 
    The `luci-flutter` test isn't checking your PR, it's letting you know
    whether the tree itself is passing the tests right now (including post-
-   commit tests). If it is red, help out the team in fixing the tree before
-   continuing. It is everyone's job to keep the tree green.
+   commit tests).
 
    **If the trees or dashboards are showing any regressions, only fixes
    that improve the situation are allowed to go in.**
 
 9. Once everything is green and you have an LGTM from the owners of the code you are affecting (or someone to whom they
-   have delegated), and an LGTM from any other contributor who left comments, add the "waiting for tree to go green" label.
+   have delegated), and an LGTM from any other contributor who left comments, add the "autosubmit" label.
    A bot will land the patch when it feels like it.
 
 10. Watch the post-commit tests on the [dashboard](https://dashboard.flutter.dev/#/build) to make sure everything passes. If anything
    goes wrong, revert your patch and study the problem. You should aim to be the one to revert your patch. You will be racing everyone
    else on the team who will also be trying to revert your patch.
-
-   Changes that break the [flutter/plugins CI](https://cirrus-ci.com/github/flutter/plugins/master) should also be reverted before the
-   problem is investigated.
 
 _See also: [[What should I work on?]]_
 
@@ -103,9 +97,11 @@ In particular, the following kinds of PRs are *not* automatically exempt and req
 
 If a reviewer says a PR should have a test, then it needs a test regardless of the exemptions above.
 
-PRs adding data-driven fixes require tests that fall under the test_fixes directory, but are not recognized by the bot as being tested.
+PRs adding data-driven fixes require tests that fall under the test_fixes directory, but are not yet recognized by the bot as being tested.
 
 Consider using the code coverage tools to check that all your new code is covered by tests (see [[Test coverage for package:flutter]]).
+
+Feel free to update the bot's logic to catch more cases that should be automatically exempt (it's in the cocoon repo).
 
 ## Using git
 
@@ -123,7 +119,9 @@ follow these steps to start working on a patch:
 
 GitHub provides you with a link for submitting the pull request in the message output by `git push`.
 
-Note that `git pull` will often miss tags that are used to define the release of the flutter tool so it is recommended to use `git fetch` typically to avoid version mismatches when running `flutter update-packages`.
+Because `git pull` will often miss tags that are used to define the release of the flutter tool, it is recommended to use `git fetch` typically to avoid version mismatches when running `flutter update-packages`.
+
+Use `git fetch upstream; git rebase upstream/master; git push origin your_branch_name` to update your PRs, rather than using merge, because that way our tooling will recognize your PR as being up to date. (Otherwise it'll try testing against the tests at the time you originally branched.)
 
 Please make sure all your patches have detailed commit messages explaining what the problem was and
 what the solution is.
@@ -191,13 +189,6 @@ of code you're dealing with, ask on Discord. See [[Chat]] for details.)
 
 If anyone else leaves comments, please also wait for their approval (LGTM) before landing code.
 
-A reviewer may in some circumstances consider the code satisfactory
-without having fully reviewed or understood it. If a reviewer has not
-fully reviewed the code, they admit to this by saying "RSLGTM" rather
-than just "LGTM". If you feel your code needs a real review, please
-find someone to actually review it. ("RSLGTM" means "Rubber Stamp
-Looks Good To Me".)
-
 If you can't figure out who should review your code and GitHub's suggestions aren't useful to you then reach out on our
 [[Chat]] channels. The `#hackers-new` channel is a good place to ask for help if you're a new contributor.
 
@@ -206,12 +197,7 @@ If you can't figure out who should review your code and GitHub's suggestions are
 Code review status is managed via GitHub's approval system. PRs should
 not be merged unless one or more contributors with commit access (at
 least one of which should be very familiar with the code in question)
-have approved the PR in the GitHub UI. As such, contributors without
-commit access are welcome to comment on PRs, but they should NOT be
-approving them in the GitHub UI. Approvals from contributors without
-commit access may mislead others to believe that a PR is ready to be
-merged, even though it has not gone through the official code review
-process.
+have approved the PR in the GitHub UI.
 
 Reviewers should carefully read the code and make sure they understand
 it. A reviewer should check the code for both high level concerns,
@@ -251,17 +237,19 @@ In general, reviewers should favor approving a PR once it is in a state where it
 
 Reviewers should always feel free to leave comments expressing that something could be better, but if it's not very important, prefix it with something like "Shouldn't block this PR but: " to let the author know that it's just a point of polish that they could choose to ignore in the current PR (these should be documented in TODO comments with a tracking issue).
 
-If you are 100% sure the patch is good and has no issues but you haven't
-really fully reviewed or understood it, you can give it a rubber-stamp
-review by marking it RSLGTM. If you mark a patch as RSLGTM, you are still
-sharing the responsibility for the patch with its author. Reviewing a
-patch as RSLGTM should be a rare event.
-
 If you are not a regular Flutter contributor (someone with commit access),
 we very much welcome your reviews on code contributions in the form of comments
 on the code, but please refrain from approving or LGTM'ing changes, as it
 confuses PR authors, who may think your approval is authoritative and merge
 the PR prematurely.
+
+When commenting on a PR, keep in mind the following mantra:
+
+* Be polite and grateful. Graceful professionalism.
+* Explain what is happening. Explain why it is happening.
+* Provide next steps. Set expectations.
+
+It's better to close a PR than to leave it in limbo.
 
 
 ## Landing a patch
@@ -269,8 +257,8 @@ the PR prematurely.
 Once you have submitted your patch and received your LGTM, if you do not have commit access to
 the repository yet, then wait for one of the project maintainers to submit it for you.
 
-If you do have access, you can just click the green "Merge pull request" button on the GitHub UI
-of your pull request. Please squash commits (GitHub does this for you by default normally).
+If you do have access, add the "autosubmit" label. A bot will land the PR for you.
+
 
 ### Squashing commits
 
@@ -302,9 +290,7 @@ the future. Postmortems are emphatically _not_ about assigning blame.
 There is no shame in making mistakes.
 
 If the regression still left the tree in a green state (meaning that
-the failure is one we were not previously testing for), please update
-the [[Bad Builds]] page to note which builds were affected, so that we
-don't release a beta build with the regression. Then, write a test for
+the failure is one we were not previously testing for), please write a test for
 this failure mode! See [[Running and writing tests]] for more details.
 
 
@@ -334,10 +320,9 @@ considered a high priority. It is your responsibility to make sure that the
 cause is understood within a few days.
 
 Performance regressions are not a problem so long as they are promptly dealt with.
-Therefore, Flutter considers all unexpected performance regressions to be TODAY,
-or the highest-priority issues until we have it under control
-(e.g. we know what caused it and either have a fix under way or have determined
-it is an acceptable trade-off).
+Therefore, Flutter considers all unexpected performance regressions to be `P0` until
+we have it under control (e.g. we know what caused it and either have a fix under
+way or have determined it is an acceptable trade-off).
 
 ### Performance regressions caused by auto-roller commits
 
@@ -492,7 +477,7 @@ Deprecations are removed in a consistent "first-in-first-out" fashion. The lifet
 
 Tests can be skipped using the `skip` parameter of `test()`, `group()` and `testWidgets()`. However, they  should be kept to a minimum and only done for the following two reasons.
 
-The first is if there is a test that is flaky, we can mark is as temporarily skipped to keep the tree green while a fix for it is developed. For these types of skips you need to file a tracking issue so we can ensure there is follow up to remove the skip. This tracking issue should be tagged with the `skip-test` label. Then in a comment on the same line as the parameter, include a link to this issue:
+The first is if there is a test that is flaky, we can mark is as *temporarily* skipped to keep the tree green while a fix for it is developed. For these types of skips you need to file a tracking issue so we can ensure there is follow up to remove the skip. This tracking issue should be tagged with the `skip-test` label. Then in a comment on the same line as the parameter, include a link to this issue:
 
 ```dart
   skip: true, // https://github.com/flutter/flutter/issues/XXXXX
