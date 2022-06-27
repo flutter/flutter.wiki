@@ -59,5 +59,6 @@ Hot-fixes follow the same release process.
 
 ## Appendix
 
+* [Cherrypick Process](https://github.com/flutter/flutter/wiki/Flutter-Cherrypick-Process)
 * [Release Channels](https://github.com/flutter/flutter/wiki/Flutter-build-release-channels)
 * [SDK Releases](https://docs.flutter.dev/development/tools/sdk/releases?tab=linux)
