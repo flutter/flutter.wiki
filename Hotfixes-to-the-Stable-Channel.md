@@ -11,6 +11,11 @@ $ flutter channel stable
 $ flutter upgrade
 ```
 ## Flutter 3.0 Changes
+### [3.0.4](https://github.com/flutter/flutter/releases/tag/3.0.4) (July 1, 2022)
+This hotfix release addresses the following issues:
+* [flutter/105183](https://github.com/flutter/flutter/issues/105183) - Pointer compression on iOS causes OOM
+* [flutter/103870](https://github.com/flutter/flutter/issues/103870) - Application crashes on system low memory events
+* [flutter/105674](https://github.com/flutter/flutter/issues/105674) - Rendering artifacts from ImagedFiltered/ColorFiltered in animated views
 ### [3.0.3](https://github.com/flutter/flutter/releases/tag/3.0.3) (June 22, 2022)
 This hotfix release addresses the following issues:
 * [dart/49188](https://github.com/dart-lang/sdk/issues/49188) - Improve analysis of enums and switch.
