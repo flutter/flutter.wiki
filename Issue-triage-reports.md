@@ -1,5 +1,67 @@
 This page contains weekly issue triage reports from the Nevercode front-line triage team.
 
+## 2022-07-01
+
+### Notable issues
+
+- [IOS]Image.toByteData() is super slow on Flutter 3 [#106773](https://github.com/flutter/flutter/issues/106773)
+
+### Old Issues receiving attention lately
+
+Nothing major to report this week
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 171, closed 69 (40.35%).
+
+In total closed 121 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 17.36% |
+| Fixed | 24.79% |
+| Invalid | 37.19% |
+| Solved | 11.57% |
+| Timeout | 9.09% |
+
+#### Flutter/website
+
+New Flutter website issues triaged 4, closed 2 (50%).
+
+In total closed 6 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Fixed  | 66.7% |
+| Invalid | 33.3% |
+
+
+#### dart-lang/site-www
+
+New Dart site issues triaged 0, closed 0 (0%).
+
+#### Googleads-mobile-flutter
+
+New Google Ads Flutter issues triaged 2, closed 0 (0%).
+
+No issues closed during the week.
+
+#### Flutterfire
+
+New Flutterfire issues triaged 32, closed 7 (21.88%).
+
+In total closed 18 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 33.3% |
+| fixed | 22.22% |
+| invalid | 5.56%|
+| no-response | 16.67% |
+| solution-provided | 22.22% |
+
 ## 2022-06-17
 
 ### Notable issues
