@@ -356,6 +356,20 @@ If you are changing the native hooks in `dart:ui`, `dart:zircon`, or `dart:fuchs
 cp -ra $ENGINE_DIR/out/fuchsia_debug_x64/flutter_runner_patched_sdk/* $FUCHSIA_DIR/prebuilt/third_party/flutter/x64/release/aot/flutter_runner_patched_sdk/
 ```
 
+#### Deploying dart_runner
+
+Copy the `dart_runnner` binary to your Fuchsia checkout. For standard debug builds:
+
+```sh
+cp $ENGINE_DIR/out/fuchsia_debug_x64/dart_jit_runner-0.far $FUCHSIA_DIR/prebuilt/third_party/flutter/x64/debug/jit/dart_jit_runner-0.far
+```
+
+For `--release` Fuchsia builds (you must build Flutter with `--runtime-mode=profile`):
+
+```sh
+cp $ENGINE_DIR/out/fuchsia_profile_x64/dart_aot_runner-0.far $FUCHSIA_DIR/prebuilt/third_party/flutter/x64/profile/aot/dart_aot_runner-0.far
+```
+
 #### Deploying tests
 
 For any test FAR files, you may publish them to your device using `pm publish` (`flow_tests.far` used as an example; same note as above about the custom `out/` folder applies):
