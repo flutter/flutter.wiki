@@ -259,6 +259,7 @@ If a code block has a `<?code-excerpt ...?>` tag just before it, it is already u
 1. Find the file referenced in that tag in the `example` directory (e.g., `<?code-excerpt "main.dart (AppLifecycle)"?>` comes from `example/lib/main.dart`).
 1. Update the code in that file.
     - If you are fixing a bug, add unit tests or widget tests for the change.
+1. Close the project in VS Code if you have it open to avoid [failures when running the next step](https://github.com/flutter/flutter/issues/107180).
 1. Run the `update-excerpts` [repository tool command](https://github.com/flutter/plugins/blob/main/script/tool/README.md#update-readmemd-from-example-sources), which will update `README.md`.
 
 ### Add or converting a code block
