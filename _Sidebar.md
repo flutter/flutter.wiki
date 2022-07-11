@@ -44,7 +44,6 @@ Flutter Wiki
 ## Framework repo
 - [[Setting up the Framework development environment]]
 - [[The Framework architecture]]
-- [[The flutter tool]]
 - [API Docs code block generation](https://github.com/flutter/flutter/tree/master/dev/snippets)
 - [[Running examples]]
 - [[Using the Dart analyzer]]
@@ -52,6 +51,9 @@ Flutter Wiki
 - [[Test coverage for package:flutter]]
 - [[Writing a golden-file test for package:flutter]]
 - [[Managing template image assets]]
+
+### The Flutter CLI Tool
+- [[The flutter tool]]
 
 ## Engine repo
 - [[Setting up the Engine development environment]]
