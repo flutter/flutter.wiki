@@ -11,6 +11,12 @@ $ flutter channel stable
 $ flutter upgrade
 ```
 ## Flutter 3.0 Changes
+### [3.0.5](https://github.com/flutter/flutter/releases/tag/3.0.5) (July 13, 2022)
+This hotfix release addresses the following issues:
+* [flutter/106601](https://github.com/flutter/flutter/issues/106601) - Fix Flutter tool failing on visual studio on certain locales
+* [flutter/106510](https://github.com/flutter/flutter/issues/106510) - Fixes a crash on ARM.
+* [dart/49054](https://github.com/dart-lang/sdk/issues/49054) - Improves code completion for Flutter.
+* [dart/49402](https://github.com/dart-lang/sdk/issues/49402) - Fixes a compiler crash with Finalizable parameters.
 ### [3.0.4](https://github.com/flutter/flutter/releases/tag/3.0.4) (July 1, 2022)
 This hotfix release addresses the following issues:
 * [flutter/105183](https://github.com/flutter/flutter/issues/105183) - Pointer compression on iOS causes OOM
