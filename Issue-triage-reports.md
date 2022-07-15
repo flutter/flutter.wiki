@@ -1,5 +1,74 @@
 This page contains weekly issue triage reports from the Nevercode front-line triage team.
 
+## 2022-07-15
+
+### Notable issues
+
+-  App crashes when rendering emoji text [#107509](https://github.com/flutter/flutter/issues/107509)
+
+### Old Issues receiving attention lately
+
+Nothing major to report this week
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 165, closed 63 (38.18%).
+
+In total closed 122 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 27.87% |
+| Fixed | 26.23% |
+| Invalid | 30.33% |
+| Solved | 5.74% |
+| Timeout | 9.84% |
+
+#### Flutter/website
+
+New Flutter website issues triaged 4, closed 0 (0%).
+
+In total closed 7 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Fixed  | 100% |
+
+
+#### dart-lang/site-www
+
+New Dart site issues triaged 0, closed 0 (0%).
+
+#### Googleads-mobile-flutter
+
+New Google Ads Flutter issues triaged 4, closed 1 (25%).
+
+In total closed 5 issues during the week
+
+| Reason for closing | |
+| -- | -- | 
+| Fixed | 20% | 
+|Invalid  | 80% |
+
+
+#### Flutterfire
+
+New Flutterfire issues triaged 31, closed 9 (29.03%).
+
+In total closed 24 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 12.50% |
+| fixed | 4.71% |
+| invalid | 45.83%|
+| no-response | 20.33% |
+| solution-provided | 8.33% |
+| user issue | 8.33% |
+
+
 ## 2022-07-08
 
 ### Notable issues
