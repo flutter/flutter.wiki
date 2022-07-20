@@ -43,15 +43,17 @@ Run the following steps to set up your environment:
    fetch from the master repository, not your clone, when running `git fetch`
    et al.)
 
-7. Add this repository's `bin` directory to your path. That will let you use the
+7. Set your local master branch to fetch from upstream `git branch --set-upstream-to=upstream/master`.
+
+8. Add this repository's `bin` directory to your path. That will let you use the
    `flutter` command in this directory more easily.
 
-8. Run `flutter update-packages` This will fetch all the Dart packages that
+9. Run `flutter update-packages` This will fetch all the Dart packages that
    Flutter depends on. If version solving failed, try `git fetch upstream` to update Flutter versions before `flutter update-packages`. (You can replicate most of what this script does by running
    `pub get` in each directory that contains a `pubspec.yaml` file, which is rather
    tedious, hence the script.)
 
-9. If you plan on using IntelliJ as your IDE, then also run
+10. If you plan on using IntelliJ as your IDE, then also run
    `flutter ide-config --overwrite` to create all of the IntelliJ configuration
    files so you can open the main flutter directory as a project and run examples
    from within the IDE.
