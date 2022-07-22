@@ -1,5 +1,74 @@
 This page contains weekly issue triage reports from the Nevercode front-line triage team.
 
+## 2022-07-22
+
+### Notable issues
+
+-  [tool][add-2-app] Debug and Profile modules are generated when passing `--no-debug` and `--no-profile` flags [#108000](https://github.com/flutter/flutter/issues/108000)
+
+### Old Issues receiving attention lately
+
+Nothing major to report this week
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 171, closed 71 (41.52%).
+
+In total closed 142 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 21.83% |
+| Fixed | 26.06% |
+| Invalid | 31.69% |
+| Solved | 11.97% |
+| Timeout | 8.45% |
+
+#### Flutter/website
+
+New Flutter website issues triaged 4, closed 0 (0%).
+
+In total closed 2 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Fixed  | 50% |
+| Invalid | 50% |
+
+
+#### dart-lang/site-www
+
+New Dart site issues triaged 0, closed 0 (0%).
+
+#### Googleads-mobile-flutter
+
+New Google Ads Flutter issues triaged 0, closed 0 (0%).
+
+In total closed 1 issues during the week
+
+| Reason for closing | |
+| -- | -- | 
+| Solved | 100% | 
+
+
+#### Flutterfire
+
+New Flutterfire issues triaged 43, closed 22 (51.16%).
+
+In total closed 47 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 23.40% |
+| fixed | 10.64% |
+| invalid | 25.53%|
+| no-response | 8.51% |
+| solution-provided | 29.79% |
+| user issue | 2.13% |
+
+
 ## 2022-07-15
 
 ### Notable issues
