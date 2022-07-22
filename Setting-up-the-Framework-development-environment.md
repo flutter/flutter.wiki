@@ -27,33 +27,31 @@ Run the following steps to set up your environment:
 1. Ensure that `adb` (from the Android platform tools) is in your path (e.g.,
    that `which adb` prints sensible output).
 
-2. Fork `https://github.com/flutter/flutter` into your own GitHub account. If
+1. Fork `https://github.com/flutter/flutter` into your own GitHub account. If
    you already have a fork, and are now installing a development environment on
    a new machine, make sure you've updated your fork so that you don't use stale
    configuration options from long ago.
 
-3. If you haven't configured your machine with an SSH key that's known to github then
+1. If you haven't configured your machine with an SSH key that's known to github then
    follow the directions here: https://help.github.com/articles/generating-ssh-keys/.
 
-4. `git clone git@github.com:<github_username>/flutter.git`
+1. Clone upstream, so that new branches will default to fetching from upstream: `git clone git@github.com:flutter/flutter.git`
 
-5. `cd flutter`
+1. `cd flutter`
 
-6. `git remote add upstream git@github.com:flutter/flutter.git` (So that you
-   fetch from the master repository, not your clone, when running `git fetch`
-   et al.)
+1. Rename the remote from origin to upstream (we will name the mirror "origin"): `git remote rename origin upstream`
 
-7. Set your local master branch to fetch from upstream `git branch --set-upstream-to=upstream/master`.
+1. Now add your fork as "origin": `git remote add origin git@github.com:<your_github_account_name>/flutter.git`
 
-8. Add this repository's `bin` directory to your path. That will let you use the
+1. Add this repository's `bin` directory to your path. That will let you use the
    `flutter` command in this directory more easily.
 
-9. Run `flutter update-packages` This will fetch all the Dart packages that
+1. Run `flutter update-packages` This will fetch all the Dart packages that
    Flutter depends on. If version solving failed, try `git fetch upstream` to update Flutter versions before `flutter update-packages`. (You can replicate most of what this script does by running
    `pub get` in each directory that contains a `pubspec.yaml` file, which is rather
    tedious, hence the script.)
 
-10. If you plan on using IntelliJ as your IDE, then also run
+1. If you plan on using IntelliJ as your IDE, then also run
    `flutter ide-config --overwrite` to create all of the IntelliJ configuration
    files so you can open the main flutter directory as a project and run examples
    from within the IDE.
