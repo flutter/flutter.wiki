@@ -47,4 +47,4 @@ Each time you run `--merge-coverage`, the tool goes back to the original `lcov.b
 
 If you want to recompute coverage data from scratch, you can use the `--coverage` flag.  For example, `cd packages/flutter && flutter test --coverage`.  
 
-Normally the `lcov.base.info` file is generated automatically by bots and recomputing from scratch is unnecessary. However, this automatic generation is currently broken (see https://github.com/flutter/flutter/issues/81803).
+Normally the `lcov.base.info` file is generated automatically by bots and recomputing from scratch is unnecessary. However, this automatic generation is currently broken (see [flutter#81803](https://github.com/flutter/flutter/issues/81803)).
