@@ -156,14 +156,14 @@ Breaking changes to platform interfaces (any package ending in `_platform_interf
 
 Because platform interfaces are not expected to be called by clients of the plugins, we favor backward compatibility over having a clean API at that layer.
 
-In order to avoid accidental breaking changes that are missed in review, CI will by default fail for any breaking change to the platform interface. If you believe you need to make a breaking change, and you have discussed it with the reviewer and they agree, you must add the following to the PR description:
+In order to avoid accidental breaking changes that are missed in review, CI will by default fail for any breaking change to the platform interface. If you believe you need to make a breaking change, discuss with your reviewer and make sure they agree; once they do, add (or if you are not a project member, ask the reviewer to add) the `override: allow breaking change` label, then re-run the failing check. You should also adding something like the following to the PR description:
 ```
 ## Breaking change justification
 
 <Insert good reason for breaking change here.>
 ```
 
-The format of the header line must match exactly in order for CI to pass.
+This makes it easy for someone looking back at the change to find the reason for the breaking change without reading all of the comments.
 
 ### Changing platform interface method parameters
 
