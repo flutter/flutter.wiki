@@ -1,3 +1,5 @@
+### :warning: Xcode 14 has [has deprecated bitcode submissions](https://developer.apple.com/documentation/xcode-release-notes/xcode-14-release-notes), and Flutter will remove bitcode support in a future release.
+
 ## Background
 
 Bitcode requires that _all libraries being built_ have bitcode enabled, and that they're all built with compatible toolchains. If you're building the engine locally, you must specify the `--bitcode` flag to the `gn` command, and this will result in building with the local Xcode installation's clang for compatibility reasons. You must also ensure that all plugins are built with bitcode - the best way to do so is to simply try to build with bitcode (instructions below) and see if the build succeeds.
