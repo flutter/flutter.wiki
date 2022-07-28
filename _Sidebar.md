@@ -33,7 +33,6 @@ Flutter Wiki
   - [[Flutter build release channels]]
   - [[Where's my Commit?]]
   - [[Flutter Cherrypick Process]]
-  - [[Recipe Branching for Releases]]
   - [[Quality Assurance]]
 - [[Rolling Dart]]
 - [[Manual Engine Roll with Breaking Commits]]
