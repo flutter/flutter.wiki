@@ -1,5 +1,76 @@
 This page contains weekly issue triage reports from the Nevercode front-line triage team.
 
+## 2022-07-29
+
+### Notable issues
+
+- Nothing major to report this week
+
+### Old Issues receiving attention lately
+
+- [tool_crash] FileSystemException: Failed to decode data using encoding 'utf-8', null (Multiple duplicates have been filed in recent months)  [#65021](https://github.com/flutter/flutter/issues/65021)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 156, closed 69 (44.23%).
+
+In total closed 128 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 27.34% |
+| Fixed | 20.31% |
+| Invalid | 35.94% |
+| Solved | 7.03% |
+| Timeout | 9.38% |
+
+#### Flutter/website
+
+New Flutter website issues triaged 6, closed 3 (50%).
+
+In total closed 7 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate | 14.3% |
+| Fixed  | 57.1% |
+| Invalid | 28.6% |
+
+
+#### dart-lang/site-www
+
+New Dart site issues triaged 1, closed 0 (0%).
+
+#### Googleads-mobile-flutter
+
+New Google Ads Flutter issues triaged 6, closed 1 (16.67%).
+
+In total closed 2 issues during the week
+
+| Reason for closing | |
+| -- | -- | 
+| Fixed | 50% |
+| Solved | 50% | 
+
+
+#### Flutterfire
+
+New Flutterfire issues triaged 35, closed 10 (28.57%).
+
+In total closed 48 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 16.67% |
+| fixed | 22.92% |
+| invalid | 22.92%|
+| no-response | 16.67% |
+| solution-provided | 18.75% |
+| user issue | 2.08% |
+
+
 ## 2022-07-22
 
 ### Notable issues
