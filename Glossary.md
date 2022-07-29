@@ -22,9 +22,15 @@ Here are some terms that we use in the Flutter project and what they mean:
 
 - **Hot restart**. During development, causing a running application to rerun from the beginning, using new logic, and with all state reset to initial conditions. This contrasts with a cold restart because it does not require the application to shut down, and contrasts with a hot reload because state is lost in the process. We consider hot restart to be "hot" if it's under four seconds in the normal case.
 
+- **Landing**. The act of merging a PR into a branch (typically the main trunk, sometimes called "master") of a repository.
+
 - **Modular application delivery**. The ability to package a single app into multiple separate archives when compiling it, and download them independently as needed.
 
 - **NTE**. "Needs Test Exemption". Indicates that a PR does not need tests, typically because the PR is refactoring code without changing the semantics of the code, or because it actually does have tests but the automated systems didn't recognize them. A test exemption consists of a comment on the PR that has a line that starts with the string `test-exempt: ` followed by an explanation of why. Currently only repo admins may grant test exemptions. A bot will add a comment to a PR if a test exemption is required.
+
+- **PR**. A _Pull Request_, a code or documentation contribution on GitHub. PRs are _landed_ once they have been reviewed.
+
+- **Roll**. The act of updating a dependency ("rolling skia", "rolling the engine"), typically by updating a commit hash in a configuration file. A roll is typically created as a PR that is then landed. Automatically rolling dependencies is preferred over manual rolling.
 
 - **Skia**. The graphics library used by Flutter.
 
