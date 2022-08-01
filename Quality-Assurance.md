@@ -24,4 +24,6 @@ It should specify the version number that you are testing.
 
 This is the easiest part: just use it! Test it on your projects, try running demos, try doing things you depend on normally.
 
+Tell others who are testing the beta branch what you're doing in #quality-assurance on Discord!
+
 In time, we will collect some specific things to try out here.
