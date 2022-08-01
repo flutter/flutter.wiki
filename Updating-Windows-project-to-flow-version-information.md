@@ -14,7 +14,7 @@ Your project can be updated manually using these steps:
 
 1. Verify you are on Flutter version **TODO** or newer using `flutter --version`
 2. If needed, use `flutter upgrade` to update to the latest version of the Flutter SDK
-3. Backup your project, possibly using version control system
+3. Backup your project, possibly using git or some other version control system
 4. Delete the `windows/runner/CMakeLists.txt` and `windows/runner/Runner.rc` files
 5. Run `flutter create --platforms=windows .`
 6. Review the changes to your `windows/runner/CMakeLists.txt` and `windows/runner/Runner.rc` files
