@@ -927,7 +927,7 @@ we use the following style for these methods:
   }
 
   @override
-  int get hashCode => hashValues(bar, baz, quux);
+  int get hashCode => Object.hash(bar, baz, quux);
 ```
 
 For objects with a lot of properties, consider adding the following at the top of the `operator ==`:
