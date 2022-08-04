@@ -331,7 +331,7 @@ fx build && fx ota
 You can register debug symbols for all engine artifacts to your Fuchsia checkout.  You need to do this once (and only once) for each subfolder under out/ you are interested in:
 
 ```sh
-$ENGINE_DIR/fuchsia/sdk/linux/tools/symbol-index add $ENGINE_DIR/out/fuchsia_debug_x64/.build-id $ENGINE_DIR/out/fuchsia_debug_x64
+$ENGINE_DIR/fuchsia/sdk/linux/tools/x64/symbol-index add $ENGINE_DIR/out/fuchsia_debug_x64/.build-id $ENGINE_DIR/out/fuchsia_debug_x64
 ```
 
 **Note:** Because of [fxbug.dev/45484](https://fxbug.dev/45484), `fx log` may have issues symbolize logs on other machines. It is recommended to run `fx log` from the same machine that you build from.
@@ -375,11 +375,11 @@ cp $ENGINE_DIR/out/fuchsia_profile_x64/dart_aot_runner-0.far $FUCHSIA_DIR/prebui
 For any test FAR files, you may publish them to your device using `pm publish` (`flow_tests.far` used as an example; same note as above about the custom `out/` folder applies):
 
 ```sh
-$ENGINE_DIR/fuchsia/sdk/linux/tools/pm publish -a -r $FUCHSIA_DIR/$(cat $FUCHSIA_DIR/.fx-build-dir)/amber-files -f $ENGINE_DIR/out/fuchsia_debug_x64/flow_tests-0.far
+$ENGINE_DIR/fuchsia/sdk/linux/tools/x64/pm publish -a -r $FUCHSIA_DIR/$(cat $FUCHSIA_DIR/.fx-build-dir)/amber-files -f $ENGINE_DIR/out/fuchsia_debug_x64/flow_tests-0.far
 ```
 
 ```sh
-ffx test run "fuchsia-pkg://fuchsia.com/flow_tests#meta/flow_tests.cmx"
+ffx test run "fuchsia-pkg://fuchsia.com/flow_tests#meta/flow_tests.cm"
 ```
 
 Make sure to replace both instances of the test name in the ffx command above with your own.
