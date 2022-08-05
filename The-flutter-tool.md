@@ -105,6 +105,8 @@ If you do this, you can omit `--local-engine-src-path` and not bother to set `$F
 the `flutter` tool will use these paths to determine the engine also! The tool tries really hard to
 figure out where your local build of the engine is if you specify `--local-engine`.
 
+Similar to the [dwds debugging workflow](https://github.com/dart-lang/webdev/blob/master/dwds/CONTRIBUTING.md#with-flutter-tools-recommended), the Flutter tool can also be debugged with DevTools by invoking the tool with `flutter/bin/dart --observe flutter/packages/flutter_tools/bin/flutter_tools.dart` and then using the **first** DevTools URL that is printed to the console.
+
 ## Adding dependencies to the Flutter Tool
 
 Each dependency we add to Flutter and the Flutter Tool makes the repo more difficult to update and requires additional work from our clients to update.
