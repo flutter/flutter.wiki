@@ -1,5 +1,75 @@
 This page contains weekly issue triage reports from the Nevercode front-line triage team.
 
+## 2022-08-05
+
+### Notable issues
+
+- [Add-to-App] Flutter gradle plugin (flutter.gradle) fails the build when using AGP 7.2 [#108818](https://github.com/flutter/flutter/issues/108818)
+
+### Old Issues receiving attention lately
+- Nothing to report here
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 155, closed 58 (37.42%).
+
+In total closed 116 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 19.83% |
+| Fixed | 25.86% |
+| Invalid | 32.76% |
+| Solved | 6.03% |
+| Timeout | 15.52% |
+
+#### Flutter/website
+
+New Flutter website issues triaged 8, closed 1 (12.5%).
+
+In total closed 2 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Invalid | 100% |
+
+
+#### dart-lang/site-www
+
+New Dart site issues triaged 0, closed 0 (0%).
+
+#### Googleads-mobile-flutter
+
+New Google Ads Flutter issues triaged 6, closed 4 (66.67%).
+
+In total closed 7 issues during the week
+
+| Reason for closing | |
+| -- | -- | 
+| Duplicate | 14.3% |
+| Fixed | 14.3% |
+| Invalid | 42.9% |
+| Solved | 28.6% | 
+
+
+#### Flutterfire
+
+New Flutterfire issues triaged 15, closed 6 (40%).
+
+In total closed 11 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 27.27% |
+| fixed | 9.09% |
+| invalid | 9.09%|
+| no-response | 18.18% |
+| solution-provided | 27.27% |
+| user issue | 9.09% |
+
+
 ## 2022-07-29
 
 ### Notable issues
