@@ -36,4 +36,4 @@ Here are some terms that we use in the Flutter project and what they mean:
 
 - **Skia**. The graphics library used by Flutter.
 
-- **Tool**. The `flutter` program (started from `bin/flutter` on Unix systems, `bin/linux.bat` on Windows) that developers use to drive their work when using Flutter.
+- **Tool**. The `flutter` program (started from `bin/flutter` on Unix systems, `bin/flutter.bat` on Windows) that developers use to drive their work when using Flutter.
