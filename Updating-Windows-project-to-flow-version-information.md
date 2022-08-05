@@ -1,4 +1,5 @@
-⚠️ _This guide is for a future release of Flutter. Please ignore it for now!_
+> **Warning**
+> This guide is for a future release of Flutter. Please ignore it for now!
 
 _If you `flutter create`d your project prior to Flutter **TODO**, this may apply to your project_
 
