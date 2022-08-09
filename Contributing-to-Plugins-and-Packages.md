@@ -267,7 +267,7 @@ If a code block has a `<?code-excerpt ...?>` tag just before it, it is already u
 To add a new code block, or fix a legacy code block:
 1. Ensure that the package has been configured for `code-excerpt` support, by checking for a `example/build.excerpt.yaml` file. If there isn't one, copy one from another package. Usually no changes to the file will be necessary.
     - If you needed to add `build.excerpt.yaml`, also add a `build_runner` `dev_dependency` to `example/pubspec.yaml`.
-1. Add the following line to the start of the package's `README.md`:
+1. If this is the first code block to be added, add the following line to the start of the package's `README.md`:
 
     ```
     <?code-excerpt path-base="excerpts/packages/{example project name}"?>
