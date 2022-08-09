@@ -19,6 +19,7 @@
  * `git remote add upstream git@github.com:flutter/plugins.git` (So that you
    fetch from the master repository, not your clone, when running `git fetch`
    et al.)
+ * If you wish to develop for Android, you may need to install the JDK: [JDK Installation instructions](https://docs.oracle.com/en/java/javase/18/install/overview-jdk-installation.html#GUID-8677A77F-231A-40F7-98B9-1FD0B48C346A)
 
 ## Setting up tools
 
