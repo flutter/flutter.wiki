@@ -13,7 +13,7 @@ Depending on the platform you are making changes for, you may be interested in a
 * [Compiling for Windows](#compiling-for-windows)
 * [Compiling for Fuchsia](#compiling-for-fuchsia)
 * [Compiling for the Web](#compiling-for-the-web)
-* [Compiling testing](#compiling-for-testing)
+* [Compiling for testing](#compiling-for-testing)
 
 ## General Compilation Tips
 
