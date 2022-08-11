@@ -425,6 +425,22 @@ this time with felt_windows.bat.
 felt_windows.bat test
 ```
 
+## Compiling for testing
+
+### Dart tests
+
+To run dart tests, build the engine:
+
+```
+flutter/tools/gn --unoptimized
+ninja -C out/host_debug_unopt/
+```
+
+and execute `run_tests`:
+```
+python3 flutter/testing/run_tests.py --type dart
+```
+
 ## Troubleshooting Compile Errors
 
 ### Version Solving Failed
