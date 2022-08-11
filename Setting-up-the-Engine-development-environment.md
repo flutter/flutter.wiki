@@ -110,6 +110,22 @@ Next steps:
  * [[The flutter tool]] has a section explaining how to use custom engine builds.
  * [[Signing commits]], to configure your environment to securely sign your commits.
 
+## Testing
+
+### Run dart tests
+
+To run dart tests, build the engine:
+
+```
+flutter/tools/gn --unoptimized
+ninja -C out/host_debug_unopt/
+```
+
+and execute `run_tests`:
+```
+python3 flutter/testing/run_tests.py --type dart
+```
+
 ## Editor autocomplete support
 
 ### Xcode [Objective-C++]
