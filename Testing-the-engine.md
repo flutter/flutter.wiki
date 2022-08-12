@@ -42,7 +42,7 @@ PRs to the `flutter/engine` repository.
 
 #### Google Tests
 
-C++ unit tests in the core engine uses the [Google Test](https://github.com/google/googletest/blob/master/googletest/docs/primer.md)
+C++ unit tests in the core engine uses the [Google Test](https://google.github.io/googletest/primer.html)
 C++ testing framework to facilitate C++ test discovery, assertions, etc.
 
 Since the engine is portable, these unit tests are compiled and run directly
