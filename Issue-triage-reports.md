@@ -1,5 +1,75 @@
 This page contains weekly issue triage reports from the Nevercode front-line triage team.
 
+## 2022-08-12
+
+### Notable issues
+
+- [Android]Crash on background isolate in release mode [#109248](https://github.com/flutter/flutter/issues/109248)
+- Flutter web cannot render high-resolution images which are resolution aware [#109109](https://github.com/flutter/flutter/issues/109109)
+- FlutterEngineConnectionRegistry `getIntent().getBooleanExtra()` throws NullPointerException (NPE) [#109364](https://github.com/flutter/flutter/issues/109364)
+
+### Old Issues receiving attention lately
+- Nothing to report here
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 126, closed 42 (33.33%).
+
+In total closed 106 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 11.23% |
+| Fixed | 24.53% |
+| Invalid | 36.79% |
+| Solved | 7.55% |
+| Timeout | 19.81% |
+
+#### Flutter/website
+
+New Flutter website issues triaged 4, closed 0 (0%).
+
+In total closed 13 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate | 7.69% |
+| Fixed | 84.62% | 
+| WontFix | 7.69% |
+
+
+#### dart-lang/site-www
+
+New Dart site issues triaged 2, closed 0 (0%).
+
+#### Googleads-mobile-flutter
+
+New Google Ads Flutter issues triaged 3, closed 1 (33.33%).
+
+In total closed 1 issues during the week
+
+| Reason for closing | |
+| -- | -- | 
+| Duplicate | 100% |
+
+
+#### Flutterfire
+
+New Flutterfire issues triaged 23, closed 7 (30.43%).
+
+In total closed 23 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| fixed | 17.4% |
+| invalid | 34.8%|
+| no-response | 21.7% |
+| solution-provided | 8.7% |
+| user issue | 17.4% |
+
+
 ## 2022-08-05
 
 ### Notable issues
