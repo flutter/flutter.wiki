@@ -3,7 +3,7 @@ The Flutter Engine is window toolkit agnostic. If you want to build Flutter embe
 This is a very low level API and is not suitable for beginners.
 
 * The window toolkit agnostic component of the Flutter engine is available as a dynamic library in the `flutter_engine` GN target in [`//shell/platform/embedder:flutter_engine`](https://github.com/flutter/engine/blob/080fbcb1759e5916f0d6cdcdfd945c053320e6b3/shell/platform/embedder/BUILD.gn#L51).
-* That target must be built as part of the host GN build. Such build are already available for desktop Linux & Mac. If you want to target another platform, you will have to configure a GN toolchain for the same.
+* That target must be built as part of the host GN build. Such builds are already available for desktop Linux & Mac. If you want to target another platform, you will have to configure a GN toolchain for the same.
 * You may build this target yourself or download the same artifacts uploaded by the buildbots on each commit.
   * The Mac buildbot uploads the artifacts to a known location. Access it here [`https://storage.googleapis.com/flutter_infra_release/flutter/FLUTTER_ENGINE/darwin-x64/FlutterEmbedder.framework.zip`](https://storage.googleapis.com/flutter_infra_release/flutter/080fbcb1759e5916f0d6cdcdfd945c053320e6b3/darwin-x64/FlutterEmbedder.framework.zip).
     * Replace `FLUTTER_ENGINE` with the SHA of the Flutter engine you wish to use.
