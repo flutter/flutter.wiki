@@ -4,7 +4,7 @@ This page covers additional information that is specific to contributing to flut
 
 Most changes need version and CHANGELOG changes; see below for details.
 
-In most cases, the easiest way to create them is to use [the `update-release-info` repository command](https://github.com/flutter/plugins/blob/main/script/tool/README.md#update-changelog-and-version). If you are adding a feature, use `--version=minor`, otherwise `--version=minimal` will almost always do the right thing.
+In most cases, the easiest way to create them is to use [the `update-release-info` repository command](https://github.com/flutter/plugins/blob/main/script/tool/README.md#update-changelog-and-version). If you are adding a feature, use `--version=minor`, otherwise `--version=minimal` will almost always do the right thing. (You may also need to pass `--base-sha=<your branch point>` to ensure that it finds the right diffs. For example, `--base-sha=main` if you created your branch from `main` and haven't updated `main` since branching.)
 
 ### Version
 
