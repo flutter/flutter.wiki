@@ -27,8 +27,10 @@ Typically, `<your-android-dir>` is in your home directory under `~/Library/Andro
 * DEPS: Roll buildroot hash
 * DEPS: Change the version parameter under `flutter/android/sdk/all/${{platform}}` to the newly uploaded CIPD version tag. Eg, `'version': 'version:30r2'`
 * Change any references to the old SDK version to the latest in build.gradle across the repo.
-* In `tools/javadoc/gen_javadoc.py`, bump the reference to `android-XX` in `classpath` to the latest version
-* In `shell/platform/android/test_runner/build.gradle`, bump `compileSdkVersion XX` to the latest version
+* In `tools/javadoc/gen_javadoc.py`, bump the reference to `android-XX` in `classpath` to the latest version.
+* In `tools/cipd/android_embedding_bundle/build.gradle`, bump `compileSdkVersion XX` to the latest version.
+* In `shell/platform/android/test_runner/build.gradle`, bump `compileSdkVersion XX` to the latest version.
+* In all android projects in `testing`, upgrade the `compileSdkVersion` and `targetSdkVersion` in `android/app/build.gradle`.
 
 ## Flutter LUCI Recipes:
 
