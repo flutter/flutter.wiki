@@ -1,5 +1,69 @@
 This page contains weekly issue triage reports from the Nevercode front-line triage team.
 
+## 2022-08-19
+
+### Notable issues
+
+- [Flutter 3] TextStyle foreground doesn’t render properly [#109595](https://github.com/flutter/flutter/issues/109595)
+- `FilterQuality` is not working as expected for Hi-res images [#109637](https://github.com/flutter/flutter/issues/109637)
+
+### Old Issues receiving attention lately
+-  [webview_flutter][android] webview crashes when embedded in a scrollview [#104889](https://github.com/flutter/flutter/issues/104889)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 151, closed 53 (35.1%).
+
+In total closed 116 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 22.4% |
+| Fixed | 19.0% |
+| Invalid | 29.3% |
+| Solved | 11.2% |
+| Timeout | 18.1% |
+
+#### Flutter/website
+
+New Flutter website issues triaged 5, closed 0 (0%).
+
+In total closed 5 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate | 20% |
+| Fixed | 60% | 
+| WontFix | 20% |
+
+
+#### dart-lang/site-www
+
+New Dart site issues triaged 1, closed 0 (0%).
+
+#### Googleads-mobile-flutter
+
+New Google Ads Flutter issues triaged 2, closed 0 (0%).
+
+No issues closed during the week
+
+#### Flutterfire
+
+New Flutterfire issues triaged 15, closed 4 (26.67%).
+
+In total closed 15 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| fixed | 6.67% |
+| invalid | 33.33%|
+| no-response | 26.67% |
+| solution-provided | 13.33% |
+| user issue | 20.00% |
+
+
 ## 2022-08-12
 
 ### Notable issues
