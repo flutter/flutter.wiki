@@ -1,3 +1,8 @@
+This guide will be available here after the next Flutter stable release: https://docs.flutter.dev/development/platform-integration/windows/version-migration
+
+<details>
+<summary>Previous content...</summary>
+
 > **Warning**
 > This guide is for a future release of Flutter. Please ignore it for now!
 
@@ -67,3 +72,4 @@ Changes to `windows/runner/Runner.rc`:
  #define VERSION_AS_STRING "1.0.0"
  #endif
  ```
+</details>
