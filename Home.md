@@ -11,7 +11,7 @@ If you intend to contribute to Flutter, welcome! You are encouraged to start wit
 * [Breaking changes](https://github.com/flutter/flutter/wiki/Tree-hygiene#handling-breaking-changes)
 * [[Dashboards]]
 * [Debugging a broken engine autoroll](https://github.com/flutter/flutter/wiki/Debugging-the-engine#bisecting-a-roll-failure)
-* [Deprecation](https://github.com/flutter/flutter/wiki/Tree-hygiene#deprecation)
+* [Deprecations](https://github.com/flutter/flutter/wiki/Tree-hygiene#deprecations)
 * [[Design documents]]
 * [Discord](https://github.com/flutter/flutter/wiki/Chat)
 * [Engineering Philosophy](https://github.com/flutter/flutter/wiki/Style-guide-for-Flutter-repo#philosophy)
