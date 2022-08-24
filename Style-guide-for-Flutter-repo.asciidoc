@@ -1600,10 +1600,6 @@ Example:
 if (notReady) return;
 
 // GOOD:
-if (notReady)
-  return;
-
-// ALSO GOOD:
 // Use this style for code that is expected to be publicly read by developers
 if (notReady) {
   return;
@@ -1640,29 +1636,7 @@ if (foo) {
 }
 ```
 
-We allow one-line `if` bodies to not have braces to avoid making brief conditionals into a verbose mess.
-
-We require bodies for anything beyond that to make it very clear where the bodies belong.
-
-You should be immediately suspicious of code where there are no braces but the indentation lasts more than one line:
-
-```dart
-// VERY BAD:
-if (foo)
-  bar();
-  baz();
-
-// GOOD:
-if (foo)
-  bar();
-baz();
-
-// ALSO GOOD:
-if (foo) {
-  bar();
-  baz();
-}
-```
+We require bodies to make it very clear where the bodies belong.
 
 ### Align expressions
 
