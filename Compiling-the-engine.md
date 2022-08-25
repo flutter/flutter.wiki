@@ -437,10 +437,17 @@ flutter/tools/gn --unoptimized
 ninja -C out/host_debug_unopt/
 ```
 
-and execute `run_tests`:
+execute `run_tests` for native:
 ```
 python3 flutter/testing/run_tests.py --type dart
 ```
+
+and `felt` for web:
+```
+cd flutter/lib/web_ui
+dev/felt test [test file]
+```
+
 
 ## Troubleshooting Compile Errors
 
