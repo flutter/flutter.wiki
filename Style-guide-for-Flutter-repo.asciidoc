@@ -832,10 +832,11 @@ in accordance with our deprecation policy.)
 
 ### Avoid using `FutureOr<T>`
 
-The `FutureOr` type is a Dart-internal type used to explain certain aspects of the `Future` API. In public APIs, avoid the temptation to create APIs that are both synchronous and asynchronous using this type, as it usually only results in the API being more confusing and less type safe.
+The `FutureOr` type is a Dart-internal type used to explain certain aspects of the `Future` API. In public APIs, avoid the temptation to create APIs that are both synchronous and asynchronous by returning this type, as it usually only results in the API being more confusing and less type safe.
 
 In certain extreme cases where the API absolutely needs to be asynchronous but a synchronous "escape hatch" is needed for performance, consider using `SynchronousFuture` (but be aware that this still suffers from many of the same risks of making the API only subtle and complicated). This is used, for example, when loading images in the Flutter framework.
 
+You may use `FutureOr` to accept a callback that may or may not return a `Future`.
 
 ### Never check if a port is available before using it, never add timeouts, and other race conditions.
 
