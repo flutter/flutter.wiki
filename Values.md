@@ -27,6 +27,7 @@ Caring about the developer means creating a joyful and productive development ex
 
 We respect our users, whoever they are.
 
+Another way to phrase this is "Build a thing people want".
 
 ## 📖 Openness
 
@@ -46,6 +47,9 @@ We may sometimes gate features behind flags until we are confident of their qual
 
 Last, but definitely not least, we want to make sure that our work environment is pleasant for everyone involved. Your health and the health of your family and friends is more important than Flutter. Our community [is welcoming](https://github.com/flutter/flutter/blob/master/CODE_OF_CONDUCT.md). We don't know everything; all of us can make mistakes.
 
+We want team members to feel empowered to make changes to the code and to our processes.
+
+We encourage a bias towards action. It's better to try something and be wrong, than to plan forever and never execute.
 
 # Support
 
