@@ -28,5 +28,5 @@ See [the tools README](https://github.com/flutter/plugins/blob/master/script/too
 The flutter/packages repository uses the published copy of the tools.
 Set it up by running the following:
 ```bash
-pub global activate flutter_plugin_tools
+dart pub global activate flutter_plugin_tools
 ```
