@@ -10,6 +10,9 @@ To ensure that you have the latest stable version with the hotfixes listed below
 $ flutter channel stable
 $ flutter upgrade
 ```
+## Flutter 3.3 Changes
+### [3.3.0](https://github.com/flutter/flutter/releases/tag/3.3.0) (Aug 30, 2022)
+Initial stable release.
 ## Flutter 3.0 Changes
 ### [3.0.5](https://github.com/flutter/flutter/releases/tag/3.0.5) (July 13, 2022)
 This hotfix release addresses the following issues:
