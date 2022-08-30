@@ -1,6 +1,6 @@
 # Chatting on Discord
 
-The Flutter team uses a Discord server, which you are [invited to join](https://discord.gg/BS8KZyg). The server is open to the public, though some channels are intended only for people who are actively contributing. See the #welcome channel for instructions on posting to the server.
+The Flutter team uses a Discord server, which you are [invited to join](https://discord.gg/BS8KZyg). The server is open to the public, though some channels are intended only for people who are actively contributing. See the #welcome channel for instructions on posting to the server (you won't be able to see the channels until you acknowledge the rules there).
 
 We recommend you use the same display name on Discord and GitHub.
 
@@ -15,12 +15,12 @@ We have different channels for different purposes (this list is not exhaustive):
 | #server-support | Forum for asking for your role to be changed, for code of conduct violations to be raised, and for other administrative issues. | Anyone.
 | #general | Chat about anything related to Flutter. | Anyone.
 | #help | People asking for our help. | Anyone.
+| #package-authors | For people who develop Flutter packages. | People writing packages for [pub.dev](https://pub.dev/).
 | #dart | Questions about the Dart language. | Anyone.
 | #tree-status | Announcements about whether the trees are open or closed. | Anyone, but discussion should happen elsewhere.
 | #hackers | Chat about anything related to Flutter. | Flutter contributors.<br>Anyone can watch.
-| #hackers-* | Chat specifically about foo, where foo is something to do with Flutter development, for example "engine", "framework", "add-to-app", etc. | Flutter contributors.<br>Anyone can watch.
+| #hackers-* | Chat specifically about foo, where foo is something to do with Flutter development, for example "engine", "framework", "desktop", etc. | Flutter contributors.<br>Anyone can watch.
 | #hackers-dart | Questions about the Dart language. | Flutter contributors.<br>Anyone can watch.
-| #hackers-devexp | For people working on tools that improve the developer experience.  | Flutter tooling contributors.<br>Anyone can watch.
 | #hackers-new | New people to the team and people who want to help them. | Flutter contributors.<br>Anyone can watch.
 | #hackers-triage | For use while triaging bugs. | Flutter contributors.<br>Anyone can watch.
 | #hidden-chat | Chat about anything related to Flutter. | Flutter contributors only.<br>Not public.
