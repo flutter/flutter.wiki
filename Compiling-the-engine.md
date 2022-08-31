@@ -50,6 +50,8 @@ Depending on the platform you are making changes for, you may be interested in a
     export GOMA_DIR="$HOME/flutter_goma"
 
     # Download client. Assumes cipd from depot_tools is on path.
+    # NOTE: There is no arm64 Mac distribution of Goma, so you'll need to replace
+    #       `${platform}` with `mac-amd64` below if running an Apple Silicon Mac.
     echo 'fuchsia/third_party/goma/client/${platform}  integration' | cipd ensure -ensure-file - -root "$GOMA_DIR"
 
     # Authenticate
