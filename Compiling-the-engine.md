@@ -255,15 +255,44 @@ Testing the Fuchsia embedding requires a Fuchsia source checkout.  To get one, g
 
 The Fuchsia tree consumes the `flutter_runner` and associated Dart SDK as a set of prebuilts.  Flutter apps within the Fuchsia tree are built against the version of the Dart SDK in these prebuilts.  Because of this fact, developers must be careful to avoid any skew between the version of Dart VM built into the `flutter_runner` binary and the version of the Dart SDK & VM used by the Flutter toolchain (to compile Flutter apps from Dart code).  If there is any mismatch at all between the runner and toolchain, a runtime error results and Flutter won't work at all.
 
-To retrieve the version of Flutter engine in your Fuchsia source tree, run:
+There are two ways to build and deploy the Flutter and Dart runners for Fuchsia:
+
+1. Using scripts (easy and fast).
+2. Manually using git, GN and ninja (difficult and time-consuming but gives you more control over each step). We keep this workflow around for reference when the scripts do not work.
+
+### (NEW) Build and deploy the Flutter/Dart runners using scripts
+
+1. Set `$FUCHSIA_DIR` to your Fuchsia checkout and `$ENGINE_DIR` to the `src/` folder of your Engine checkout. For example for zsh, add these lines to your `~/.zprofile`:
 
 ```sh
-cat $FUCHSIA_DIR/integration/jiri.lock | grep -A 1 "\"package\": \"flutter/fuchsia\""
+export FUCHSIA_DIR=~/fuchsia
+export ENGINE_DIR=~/engine/src
 ```
 
-Then checkout that git hash in step 2 under "Build the engine".
+2. Checkout the version of Flutter Engine that is used by Fuchsia.
 
-### Build the engine
+```sh
+$ENGINE_DIR/flutter/tools/fuchsia/devshell/checkout_fuchsia_revision.sh
+```
+
+3. Cherry-pick the workflow scripts back into Flutter Engine...
+
+```sh
+git cherry-pick -c ac34d3e63998ed8b4b3bce90cea01270bd2e5d8a
+git cherry-pick -c 4f200745cc91087f614b17e51a468e88ae752db1
+```
+
+**TODO(akbiggs): Get rid of this step once the workflow scripts have rolled into fuchsia.git.**
+
+4. Build and deploy the Flutter runners.
+
+```sh
+$ENGINE_DIR/flutter/tools/fuchsia/devshell/build_and_copy_to_fuchsia.sh
+```
+
+5. Build and run Fuchsia using the instructions provided by `build_and_copy_to_fuchsia.sh`.
+
+### (OLD) Build and deploy the Flutter/Dart runners manually
 
 1. Update the Flutter Engine repo:
 
@@ -277,6 +306,14 @@ git -C $ENGINE_DIR/flutter pull -p upstream
 ```sh
 git -C $ENGINE_DIR/flutter checkout <hash>
 ```
+
+To retrieve the version of Flutter engine in your Fuchsia source tree for this step, run:
+
+```sh
+cat $FUCHSIA_DIR/integration/jiri.lock | grep -A 1 "\"package\": \"flutter/fuchsia\""
+```
+
+Then checkout that git hash in step 2 under "Build the engine".
 
 If there are local changes to the Flutter engine that you want to test, make sure to base them on top of this revision.
 
@@ -314,7 +351,7 @@ ninja -C $ENGINE_DIR/out/fuchsia_debug_x64 flutter/shell/platform/fuchsia
   * If you used `--runtime-mode=profile`, use `ninja -C out/fuchsia_profile_x64` instead.
   * For Googlers, consider also using the `--goma` flag with `gn`, then building with `autoninja` to parallelize the build with Goma.
 
-### Deploy to Fuchsia
+#### Deploying to Fuchsia
 
 To test changes, you will first want to make all of the Flutter prebuilts writable:
 
