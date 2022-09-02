@@ -1,5 +1,72 @@
 This page contains weekly issue triage reports from the Nevercode front-line triage team.
 
+## 2022-09-02
+
+### Notable issues
+
+- Text anti-aliasing broken in Flutter 3.3.0 [#110738](https://github.com/flutter/flutter/issues/110738)
+- [Flutter 3.3+] App crashes when using CachedNetworkImage [#110715](https://github.com/flutter/flutter/issues/110715)
+- App crashes on latest versions when `AnimatedContainer / Container`height is set to 0 and throws `uncaught exception 'NSInternalInconsistencyException', reason: 'Transformed points can't form a rect'` [#110671](https://github.com/flutter/flutter/issues/110671)
+
+### Old Issues receiving attention lately
+
+No issues to report this week
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 186, closed 71 (38.17%).
+
+In total closed 115 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 33.91% |
+| Fixed | 21.74% |
+| Invalid | 25.22% |
+| Solved | 9.57% |
+| Timeout | 9.57% |
+
+#### Flutter/website
+
+New Flutter website issues triaged 5, closed 0 (0%).
+
+In total closed 1 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Fixed | 100% |
+
+
+#### dart-lang/site-www
+
+New Dart site issues triaged 0, closed 0 (0%).
+
+#### Googleads-mobile-flutter
+
+New Google Ads Flutter issues triaged 3, closed 1 (33.33%).
+
+Closed 1 issue during the week
+
+| Reason for closing | |
+| -- | -- |
+| duplicate | 100% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 17, closed 3 (17.65%).
+
+In total closed 8 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| invalid | 25%|
+| no-response | 25% |
+| solution-provided | 25% |
+| user issue | 25% |
+
+
 ## 2022-08-26
 
 ### Notable issues
