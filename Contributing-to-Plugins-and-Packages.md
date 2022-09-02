@@ -18,7 +18,7 @@ This is because the packages in flutter/plugins and flutter/packages use a conti
 
 ### CHANGELOG
 
-All version changes must have an accompanying CHANGELOG update. Even version-exempt changes should generally update CHANGELOG by adding a special `NEXT` entry at the top of `CHANGELOG.md`:
+All version changes must have an accompanying CHANGELOG update. Even version-exempt changes should usually update CHANGELOG by adding a special `NEXT` entry at the top of `CHANGELOG.md` (unless they only affect development of the package, such as test-only changes):
 ```
 ## NEXT
 
@@ -28,7 +28,7 @@ All version changes must have an accompanying CHANGELOG update. Even version-exe
 ...
 ```
 
-This policy exists both to make it easier for maintainers to see a record of all changes to a package, and because some changes (e.g., updates to examples) that do not need to be published may still be of interest to clients of a package.
+This policy exists because some changes (e.g., updates to examples) that do not need to be published may still be of interest to clients of a package.
 
 #### CHANGELOG style
 
