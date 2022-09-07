@@ -13,7 +13,7 @@ $ flutter upgrade
 ## Flutter 3.3 Changes
 ### [3.3.1](https://github.com/flutter/flutter/releases/tag/3.3.1) (Sept 7, 2022)
 This hotfix release addresses the following issues:
-* [flutter/110820](https://github.com/flutter/flutter/issues/110820) - Windows apps crash when accessibility is enabled on an app that use widgets with custom semantic actions.
+* [flutter/110820](https://github.com/flutter/flutter/issues/110820) - Windows apps crash when accessibility is enabled on apps that use widgets with custom semantic actions.
 
 ### [3.3.0](https://github.com/flutter/flutter/releases/tag/3.3.0) (Aug 30, 2022)
 Initial stable release.
