@@ -11,6 +11,10 @@ $ flutter channel stable
 $ flutter upgrade
 ```
 ## Flutter 3.3 Changes
+### [3.3.1](https://github.com/flutter/flutter/releases/tag/3.3.1) (Sept 7, 2022)
+This hotfix release addresses the following issues:
+* [flutter/110820](https://github.com/flutter/flutter/issues/110820) - Fix Windows accessibility crash on ReorderableListView
+
 ### [3.3.0](https://github.com/flutter/flutter/releases/tag/3.3.0) (Aug 30, 2022)
 Initial stable release.
 ## Flutter 3.0 Changes
