@@ -6,8 +6,6 @@
 
  * An IDE, such as [Android Studio with the Flutter plugin](https://docs.flutter.dev/development/tools/android-studio) or [VS Code](https://docs.flutter.dev/development/tools/vs-code)
 
- * Python (used by some of our tools)
-
  * Android platform tools
    - Mac: `brew install --cask android-platform-tools`
    - Linux: `sudo apt-get install android-tools-adb`
@@ -18,6 +16,8 @@
    [also working on the Flutter engine](https://github.com/flutter/flutter/wiki/Setting-up-the-Engine-development-environment),
    you can use the copy of the Android platform tools in
    `.../engine/src/third_party/android_tools/sdk/platform-tools`.
+
+ * Python (used by some of our tools)
 
 ## Set up your environment
 
