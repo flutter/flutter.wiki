@@ -12,7 +12,7 @@
    - Mac: `brew install --cask android-platform-tools`
    - Linux: `sudo apt-get install android-tools-adb`
 
-   Verify that `adb` is in your path (that `which adb` prints sensible output).
+   Verify that `adb` is in your [PATH](https://en.wikipedia.org/wiki/PATH_(variable)) (that `which adb` prints sensible output).
 
    If you're
    [also working on the Flutter engine](https://github.com/flutter/flutter/wiki/Setting-up-the-Engine-development-environment),
