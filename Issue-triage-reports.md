@@ -1,5 +1,76 @@
 This page contains weekly issue triage reports from the Nevercode front-line triage team.
 
+## 2022-09-09
+
+### Notable issues
+
+- Flutter 3.3.0 Fatal Exception: java.lang.AssertionError: Unexpected masked action [#111068](https://github.com/flutter/flutter/issues/111068)
+- [camera] Android 13 crash when initializing camera [#109769](https://github.com/flutter/flutter/issues/109769)
+
+### Old Issues receiving attention lately
+
+No issues to report this week.
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 169, closed 60 (35.5%).
+
+In total closed 124 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 21.0% |
+| Fixed | 19.4% |
+| Invalid | 33.9% |
+| Solved | 10.5% |
+| Timeout | 15.3% |
+
+#### Flutter/website
+
+New Flutter website issues triaged 13, closed 4 (30.77%).
+
+In total closed 21 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate | 4.76% |
+| Fixed | 76.19% |
+| Invalid | 19.05% |
+
+
+#### dart-lang/site-www
+
+New Dart website issues triaged 1, closed 0.
+
+#### Googleads-mobile-flutter
+
+New Google Ads Flutter issues triaged 5, closed 2 (40%).
+
+In total closed 3 issues during the week.
+
+| Reason for closing | |
+| -- | -- |
+| Duplicate | 33.3% |
+| Invalid | 33.3% |
+| Solved | 33.3% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 24, closed 10 (41.67%).
+
+In total closed 27 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate | 3.7%|
+| Fixed | 22.2% |
+| Invalid | 22.2% |
+| No response | 25.9% |
+| Solution provided | 22.2% |
+| User issue | 3.7% |
+
 ## 2022-09-02
 
 ### Notable issues
@@ -8,9 +79,9 @@ This page contains weekly issue triage reports from the Nevercode front-line tri
 - [Flutter 3.3+] App crashes when using CachedNetworkImage [#110715](https://github.com/flutter/flutter/issues/110715)
 - App crashes on latest versions when `AnimatedContainer / Container`height is set to 0 and throws `uncaught exception 'NSInternalInconsistencyException', reason: 'Transformed points can't form a rect'` [#110671](https://github.com/flutter/flutter/issues/110671)
 
-### Old Issues receiving attention lately
+### Old issues receiving attention lately
 
-No issues to report this week
+No issues to report this week.
 
 ### Issue counts
 
