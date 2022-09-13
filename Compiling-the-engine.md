@@ -55,7 +55,7 @@ Depending on the platform you are making changes for, you may be interested in a
     echo 'fuchsia/third_party/goma/client/${platform}  integration' | cipd ensure -ensure-file - -root "$GOMA_DIR"
 
     # Authenticate
-    "$GOMA_DIR/goma_auth" login --browser
+    "$GOMA_DIR/goma_auth.py" login --browser
 
     # Start Goma
     GOMA_LOCAL_OUTPUT_CACHE_DIR="$GOMA_DIR/.goma_cache" "$GOMA_DIR/goma_ctl.py" ensure_start
