@@ -295,3 +295,10 @@ To add a new code block, or fix a legacy code block:
     ```
     ~~~
 1. Follow the steps in the "Updating" section above to automatically fill the new block with the code excerpt.
+
+#### Referencing code outside of the `lib` directory
+
+To reference code outside of the example's `lib` directory (code in a test file, for example), you must:
+
+1. Ensure that the file captured by one of the `include` patterns in build.excerpt.yaml.
+1. Use a relative path in your `code-excerpt` block (`<?code-excerpt "../../test/my_test.dart (TestBlock)"?>`). Note that this path is **not** relative to the example's `lib` directory, but to the generated code. You can run `dart run build_runner build --config excerpt --output whatever_you_want --delete-conflicting-outputs` from your example directory to view the generated files.
