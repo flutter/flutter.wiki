@@ -84,7 +84,7 @@ Work is in progress on this issue. We also have [a design document](https://docs
 
 [UWP](https://docs.microsoft.com/en-us/windows/uwp/get-started/universal-application-platform-guide) is one of the ways of building Windows applications ("Universal Windows Platform"). Unfortunately there are multiple ways to build Windows apps these days and it's not entirely clear which ones Microsoft want to recommend going into the future. It seems, however, that UWP support has been abandoned by Microsoft.
 
-We plan to delete our incomplete UWP support and do not plan to support UWP in the foreseeable future. If you are interested in owning the UWP support in the flutter org repos, please ping @Hixie and @cbracken in #hackers-desktop in [[Chat]]. Owning the UWP support would require a couple of people with contributor access so that code reviews can happen, as well as cycles to maintain the code and corresponding test infrastructure.
+We have largely deleted our incomplete UWP support and do not plan to support UWP in the foreseeable future. If you are interested in owning the UWP support in the flutter org repos, please ping @Hixie and @cbracken in #hackers-desktop in [[Chat]]. Owning the UWP support would require a couple of people with contributor access so that code reviews can happen, as well as cycles to maintain the code and corresponding test infrastructure.
 
 ## [Automatic/scalable shader warm-up](https://github.com/flutter/flutter/issues/32170) (#32170)
 
