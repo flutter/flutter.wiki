@@ -64,17 +64,17 @@ For Android Auto, our understanding is that the situation is similar: there are 
 
 Currently, it does not seem that we can provide substantially more value here than anyone else could in writing plugins like Oğuzhan's, so we do not intend to work on this. We would encourage people to work with Oğuzhan and/or create new plugins for these features. Should the situation change (e.g. if CarPlay or Android Auto supported a way for us to directly send pixels to the car dashboard, allowing the power of Flutter's widgets to be useful here), we would reconsider this feature.
 
-## [Add support for UWP](https://github.com/flutter/flutter/issues/14967) (#14967)
-
-[UWP](https://docs.microsoft.com/en-us/windows/uwp/get-started/universal-application-platform-guide) is one of the ways of building Windows applications ("Universal Windows Platform"). Unfortunately there are multiple ways to build Windows apps these days and it's not entirely clear which ones Microsoft want to recommend going into the future. It seems, however, that UWP support has been abandoned by Microsoft.
-
-We plan to delete our incomplete UWP support and do not plan to support UWP in the foreseeable future. If you are interested in owning the UWP support in the flutter org repos, please ping @Hixie and @cbracken in #hackers-desktop in [[Chat]]. Owning the UWP support would require a couple of people with contributor access so that code reviews can happen, as well as cycles to maintain the code and corresponding test infrastructure.
-
 ## [Server-side rendering for Flutter web](https://github.com/flutter/flutter/issues/47600) (#47600)
 
 Fundamentally, rendering Flutter web apps to HTML is incompatible with Flutter's current architecture, and therefore this is not something we are likely to ever attempt. It's also not something we think is particularly useful. We see Flutter as the first of a new breed of frameworks that target WebGL and Wasm and leave HTML behind. For more detailed thoughts, see [the status update on the issue](https://github.com/flutter/flutter/issues/47600#issuecomment-1016920547).
 
 We believe indexability (SEO) can be addressed without server-side rendering; see the issue above for a discussion of that topic.
+
+## [Add support for UWP](https://github.com/flutter/flutter/issues/14967) (#14967)
+
+[UWP](https://docs.microsoft.com/en-us/windows/uwp/get-started/universal-application-platform-guide) is one of the ways of building Windows applications ("Universal Windows Platform"). Unfortunately there are multiple ways to build Windows apps these days and it's not entirely clear which ones Microsoft want to recommend going into the future. It seems, however, that UWP support has been abandoned by Microsoft.
+
+We plan to delete our incomplete UWP support and do not plan to support UWP in the foreseeable future. If you are interested in owning the UWP support in the flutter org repos, please ping @Hixie and @cbracken in #hackers-desktop in [[Chat]]. Owning the UWP support would require a couple of people with contributor access so that code reviews can happen, as well as cycles to maintain the code and corresponding test infrastructure.
 
 ## [Automatic/scalable shader warm-up](https://github.com/flutter/flutter/issues/32170) (#32170)
 
