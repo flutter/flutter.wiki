@@ -70,6 +70,14 @@ Fundamentally, rendering Flutter web apps to HTML is incompatible with Flutter's
 
 We believe indexability (SEO) can be addressed without server-side rendering; see the issue above for a discussion of that topic.
 
+## [Bring Material 3 to Flutter](https://github.com/flutter/flutter/issues/91605) (#91605)
+
+Work continues to implement the latest version of Material Design in Flutter's framework.
+
+## [Unable to call a platform channel method from another isolate](https://github.com/flutter/flutter/issues/139370) (#139370)
+
+Work is in progress on this issue. We also have [a design document](https://docs.google.com/document/d/1yAFw-6kBefuurXWTur9jdEUAckWiWJVukP1Iay8ehyU/edit#heading=h.722pnbmlqbkx) you may wish to read.
+
 # Issues that were previously in the top 10 but are now less popular (or have been closed)
 
 ## [Add support for UWP](https://github.com/flutter/flutter/issues/14967) (#14967)
