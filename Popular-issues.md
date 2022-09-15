@@ -70,6 +70,8 @@ Fundamentally, rendering Flutter web apps to HTML is incompatible with Flutter's
 
 We believe indexability (SEO) can be addressed without server-side rendering; see the issue above for a discussion of that topic.
 
+# Issues that were previously in the top 10 but are now less popular (or have been closed)
+
 ## [Add support for UWP](https://github.com/flutter/flutter/issues/14967) (#14967)
 
 [UWP](https://docs.microsoft.com/en-us/windows/uwp/get-started/universal-application-platform-guide) is one of the ways of building Windows applications ("Universal Windows Platform"). Unfortunately there are multiple ways to build Windows apps these days and it's not entirely clear which ones Microsoft want to recommend going into the future. It seems, however, that UWP support has been abandoned by Microsoft.
