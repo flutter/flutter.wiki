@@ -1,5 +1,78 @@
 This page contains weekly issue triage reports from the Nevercode front-line triage team.
 
+## 2022-09-16
+
+### Notable issues
+
+- Signing errors on iOS Pods in XCode 14 [#111475](https://github.com/flutter/flutter/issues/111475)
+- [iOS 16][video_player] Some videos only play audio with no video [#111457](https://github.com/flutter/flutter/issues/111457)
+- [iOS 16] Flutter apps crash when text and emoji are combined [#111494](https://github.com/flutter/flutter/issues/111494)
+
+### Old Issues receiving attention lately
+
+No issues to report this week
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 175, closed 77 (44%).
+
+In total closed 142 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 23.94% |
+| Fixed | 21.13% |
+| Invalid | 33.10% |
+| Solved | 8.45% |
+| Timeout | 13.38% |
+
+#### Flutter/website
+
+New Flutter website issues triaged 2, closed 0 (0%).
+
+In total closed 7 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Fixed | 71.4% |
+| Invalid | 14.3% |
+| WontFix | 14.3% |
+
+
+#### dart-lang/site-www
+
+New Dart site issues triaged 2, closed 1 (50%).
+
+In total closed 1 issue during the week
+
+| Reason for closing | | 
+| -- | -- |
+| duplicate | 100% |
+
+#### Googleads-mobile-flutter
+
+New Google Ads Flutter issues triaged 5, closed 0 (0%).
+
+No issues closed during the week
+
+#### Flutterfire
+
+New Flutterfire issues triaged 31, closed 9 (29.03%).
+
+In total closed 19 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 26.32% |
+| fixed | 26.32% |
+| invalid | 15.79%|
+| no-response | 15.79% |
+| solution-provided | 10.53% |
+| user issue | 5.26% |
+
+
 ## 2022-09-09
 
 ### Notable issues
