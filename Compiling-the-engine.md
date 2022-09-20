@@ -290,7 +290,7 @@ $ENGINE_DIR/flutter/tools/fuchsia/devshell/build_and_copy_to_fuchsia.sh --no-lto
   * For Googlers, add the `--goma` argument when using goma, and add the `--xcode-symlinks` argument when using goma on macOS.
   * Remove `--no-lto` if you care about performance or binary size; unfortunately it results in a *much* slower build.
 
-5. Build and run Fuchsia using the instructions provided by `build_and_copy_to_fuchsia.sh`.
+4. Build and run Fuchsia using the instructions provided by `build_and_copy_to_fuchsia.sh`.
 
 ### (OLD) Build and deploy the Flutter/Dart runners manually
 
