@@ -277,16 +277,7 @@ export ENGINE_DIR=~/engine/src
 $ENGINE_DIR/flutter/tools/fuchsia/devshell/checkout_fuchsia_revision.sh
 ```
 
-3. Cherry-pick the workflow scripts back into Flutter Engine...
-
-```sh
-git cherry-pick -c ac34d3e63998ed8b4b3bce90cea01270bd2e5d8a
-git cherry-pick -c 4f200745cc91087f614b17e51a468e88ae752db1
-```
-
-**TODO(akbiggs): Get rid of this step once the workflow scripts have rolled into fuchsia.git.**
-
-4. Build and deploy the Flutter runners.
+3. Build and deploy the Flutter runners.
 
 ```sh
 $ENGINE_DIR/flutter/tools/fuchsia/devshell/build_and_copy_to_fuchsia.sh --no-lto
