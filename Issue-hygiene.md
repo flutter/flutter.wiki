@@ -1,10 +1,9 @@
 ## tl;dr
-
-- Assign bugs to yourself if you're working on them (ignore this if you don't yet have the permission to assign yourself).
-- Unassign bugs you are not working on soon.
+                           
+- `P4` means "important bug", and each level above `P4` (from `P3` to `P0`) is an order of magnitude higher importance.
+- If you have permission, assign bugs to yourself if you're working on them.
+- Unassign bugs that you are not working on soon.
 - If an issue is not assigned, assume it is available to be worked on.
-- Use thumbs-up on the issue description to help the team prioritise.
-- P0-P2 bugs are critical and get examined for progress every week. P3 is the highest priority a bug can normally have.
 
 ## Overview
 
@@ -25,29 +24,6 @@ We use [many labels](https://github.com/flutter/flutter/labels).
 
 The `severe:` prefix indicates labels regarding a level of severity (e.g. regressions, new features, crashes). Severity in and of itself does not say how fast we will fix the bug; rather it provides clues as to the nature of the defect, just as other labels do. A bug may have the `severe: crash` label, but e.g. if it relates to the `flutter` tool crashing when run with the system date set to 1998, we are not likely to consider it a high priority.
 
-### Priorities
-
-_See also: [[What should I work on?]]_
-
-The [`P0`](https://github.com/flutter/flutter/labels/P0) label indicates a critically dire issue such as a build break, regression, or failure in existing features that keeps us from shipping the current build. We look at issues with this label frequently. If you find yourself assigning a `P0` label to an issue, please be sure that there's a positive handoff between filing and a prospective owner for the issue. P0 bugs should be rare. Normally there should be zero open P0 bugs. "The world is on fire."
-
-The [`P1`](https://github.com/flutter/flutter/labels/P1) label indicates that the issue deserves immediate attention, such as one actively blocking a top-tier customer who is trying to ship. (See below under "customers" for a definition of "top-tier customer".) There are generally only one or two such P1 bugs at a time, and we aim for there to be none. "A customer is on fire." We also use this as the initial priority for critical infrastructure problems like flaky tests. We aim for zero of these also but currently we are working through some technical debt that's we've accumulated so there are a few more. 
-
-The [`P2`](https://github.com/flutter/flutter/labels/P2) label indicates that the issue is about to block a top-tier customer or is an important item of technical debt that we want to fix as soon as possible. There are generally less than twenty-five P2 bugs (one GitHub search results page). These may not be worked on immediately (sometimes some P3 issues are handled first, e.g. when they affect a lot of people, or are particularly egregious), but are top-of-mind and we explicitly consider them weekly. "A customer is about to be on fire."
-
-The [`P3`](https://github.com/flutter/flutter/labels/P3) label indicates high-priority issues that are at the top of the work list. This is the highest priority level a bug can have if it isn't affecting a top-tier customer or breaking the build. Bugs marked P3 are generally actively being worked on unless the assignee is dealing with a P0-P2 bug (or another P3 bug).
-
-The [`P4`](https://github.com/flutter/flutter/labels/P4) label indicates issues that we agree are important to work on, but not at the top of the work list. This is the default level for bugs. A bug at this priority level may not be fixed for a long time. Often a bug at this level will first migrate to P3 before we work on them.
-
-The [`P5`](https://github.com/flutter/flutter/labels/P5) label indicates issues we think are valid but not important. This is the default level for new feature requests. We are unlikely to work on such issues unless they form part of a long-term strategic plan (see the [[Roadmap]]).
-
-The [`P6`](https://github.com/flutter/flutter/labels/P6) label indicates valid issues that are unlikely to ever be worked on. We use "thumbs-up" on these issues to promote them to `P5` or higher based on demand.
-
-During normal work weeks (e.g. not around the new year), issues marked P0-P2 get audited weekly during the "critical triage" meeting to ensure we do not forget about them. Issues marked P0 should get updates multiple times a day, and issues marked P1 should get updates multiple times a week, to keep the rest of the team (and anyone affected by the issues) appraised of progress. Updates might be less frequent when a fix is blocked on some other issue and thus progress cannot be made, but even then, updates on P0 and P1 issues should not be less frequent than weekly.
-
-_See also: [[Triage]], which describes how we go through bugs and make sure they are sorted accordingly._
-
-
 ### Adding labels
 
 Labels are more or less free, so we can add them pretty easily. Please mention it to other team members first, so that they know what you are planning and can give feedback. Please make sure labels use a consistent color and naming scheme (e.g. all the framework-related labels are blue and start with `f:`).
@@ -60,7 +36,7 @@ The Flutter team is formed of engineers from many sources, including dedicated v
 
 Some teams using Flutter have a special relationship with some members of the Flutter team (e.g. they're collaborating with us on a new feature, or they're working with us on a product demo for an upcoming event). This is usually a fairly short-term arrangement for a specific business purpose. We provide such customers with a label (`customer: ...`) in our GitHub issue tracker. When these customers are working closely with members of the Flutter team, we may consider them "top-tier customers" for the purposes of prioritization.
 
-Priorities `P1` and `P2` (see above) are reserved for bugs that affect these top-tier customers.
+Priorities `P1` and `P2` (see below) are reserved for bugs that affect these top-tier customers.
 
 #### Coordinating between bug systems
 
@@ -89,7 +65,56 @@ be convinced to do so.
 In general, a bug should only be marked `customer: crowd` `P1` if it
 is so bad that it is literally causing large numbers of people to consider changing
 careers. Similarly, a bug should only be marked `customer: crowd` `P2`
-if people are threatening to never upgrade to the next release because of this bug.
+if people are considering never upgrading to the next release because of this bug.
+
+
+## Priorities
+
+The [`P0`](https://github.com/flutter/flutter/labels/P0) label indicates a critically dire issue such as a build break, regression, or failure in existing features that keeps us from shipping the current build. We look at issues with this label frequently. If you find yourself assigning a `P0` label to an issue, please be sure that there's a positive handoff between filing and a prospective owner for the issue. P0 bugs should be rare. Normally there should be zero open P0 bugs. "The world is on fire."
+
+The [`P1`](https://github.com/flutter/flutter/labels/P1) label indicates that the issue deserves immediate attention, such as one actively blocking a top-tier customer who is trying to ship. (See below under "customers" for a definition of "top-tier customer".) There are generally only one or two such P1 bugs at a time, and we aim for there to be none. "A customer is on fire." We also use this as the initial priority for critical infrastructure problems like flaky tests.
+
+The [`P2`](https://github.com/flutter/flutter/labels/P2) label indicates that the issue is about to block a top-tier customer or is an important item of technical debt that we want to fix as soon as possible. There are generally less than twenty-five P2 bugs (one GitHub search results page). These may not be worked on immediately (sometimes some P3 issues are handled first, e.g. when they affect a lot of people, or are particularly egregious), but are top-of-mind and we explicitly consider them weekly. "A customer is about to be on fire."
+
+The [`P3`](https://github.com/flutter/flutter/labels/P3) label indicates high-priority issues that are at the top of the work list. This is the highest priority level a bug can have if it isn't affecting a top-tier customer or breaking the build. Bugs marked P3 are generally actively being worked on unless the assignee is dealing with a P0-P2 bug (or another P3 bug).
+
+The [`P4`](https://github.com/flutter/flutter/labels/P4) label indicates issues that we agree are important to work on, but not at the top of the work list. This is the default level for bugs. A bug at this priority level may not be fixed for a long time. Sometimes a bug at this level will first migrate to P3 before we work on them, but that is not required.
+
+The [`P5`](https://github.com/flutter/flutter/labels/P5) label indicates issues we think are valid but not important. This is the default level for new feature requests. We are unlikely to work on such issues unless they form part of a long-term strategic plan (see the [[Roadmap]]).
+
+The [`P6`](https://github.com/flutter/flutter/labels/P6) label indicates valid issues that are unlikely to ever be worked on. We use "thumbs-up" on these issues to promote them to `P5` or higher based on demand.
+
+During normal work weeks (e.g. not around the new year), issues marked P0-P2 get audited weekly during the "critical triage" meeting to ensure we do not forget about them. Issues marked P0 should get updates multiple times a day, and issues marked P1 should get updates multiple times a week, to keep the rest of the team (and anyone affected by the issues) appraised of progress. Updates might be less frequent when a fix is blocked on some other issue and thus progress cannot be made, but even then, updates on P0 and P1 issues should not be less frequent than weekly.
+
+_See also: [[Triage]], which describes how we go through bugs and make sure they are sorted accordingly; [[What should I work on?]]_
+
+### When will my bug be fixed?
+
+Flutter is an open source project and many people contribute their time (or their employees' time) to fix code and implement features. Typically, people fix bugs that are relevant to their customers. For example, Google engineers who contribute to Flutter are going to prioritize issues that affect Flutter apps written by Google teams. Many of us, however, also volunteer time to fix more general issues.
+
+To determine when a bug will be fixed, look at the issue.
+
+If there's a recent status update on the issue, that is the best information we have about the bug. If there's a lot of comments on the issue, we try to link to the latest status from the top comment, so look there. (Please don't _ask_ for updates, though.)
+
+If the issue is labeled with priorities `P0` to `P3`, or if the issue is assigned, we are likely to address in the near term; we just need to find time.
+
+Otherwise, we don't know when we're going to fix it. We many never get to it. In general, `P4` bugs are seen as more important than `P5` bugs which are seen as more important than `P6` bugs. See the more detailed definitions of _priorities_ above.
+
+_See also [[Popular issues]]._
+
+### Escalating an issue that has the wrong priority
+
+If you have a relationship with the Flutter team, raise the issue with
+your contact if you think the priority should be changed.
+
+If you don't, consider finding like-minded developers to either implement
+the feature as a team, or to fund hiring someone to work on the feature,
+or to mark the issue with a thumbs-up reaction. We regularly look through
+all issues sorted by the number of thumbs-up reactions to determine the
+relative priority of upcoming work, so that is one way to change our mind.
+
+Please don't comment on an issue to indicate your interest. Comments should
+be reserved for making progress on the issue.
 
 ### Thumbs-up reactions
 
@@ -196,10 +221,10 @@ Please avoid using screenshots in languages other than English, as services like
 Google Translate will not translate the text in images, and the pool of people
 able to assist you will be reduced.
 
-### Do not add "me too" or "same" comments to bugs
+### Do not add "me too" or "same" or "is there an update" comments to bugs
 
 The Flutter team prioritizes issues in part based on the number of +1 (thumbs
-up) reactions on the top level comment of the bug.  Adding comments like "me
+up) reactions on the top level comment of the bug. Adding comments like "me
 too" or "same here" is generally distracting and makes it harder to find
 other more meaningful content in the bug. If you have no new details to add,
 consider just thumbs up-ing the issue.  If you wish to subscribe to the issue,
@@ -213,9 +238,16 @@ of conduct](https://github.com/flutter/flutter/blob/master/CODE_OF_CONDUCT.md), 
 ask that you avoid adding comments that are not actively helpful. There are other
 venues if you want to complain without being constructive.
 
+Asking for updates is also not generally helpful, because it just leads to issues
+being full of comments asking for updates and that makes finding useful information
+in a bug harder (an exception might be if you are participating in the triage process,
+but even then consider reaching out to people directly if possible). If you believe
+there could be information that has not been posted, ask on our Discord server instead
+(see [[Chat]]).
+
 ### Issues are not always the best venue for discussions
 
-Discussions within an issue should remain focused on the topic, specifically about what the filed issue is and how to solve it. Broader discussions are best suited to happen on Discord or in design docs using Google Docs (see [[Chat]]). This is because GitHub hides comments, doesn't have threading, notifications get lost in the swamp of other GitHub e-mails, etc.
+Discussions within an issue should remain focused on the topic, specifically about what the filed issue is and how to solve it. Broader discussions are best suited to happen on Discord (see [[Chat]]) or in design docs using Google Docs (see [[Design Documents]]). This is because GitHub hides comments, doesn't have threading, notifications get lost in the swamp of other GitHub e-mails, etc.
 
 If you move to another tool for part of the discussion, remember to add a summary of the discussion and document any decisions that took place. This allows people following the issue to keep updated and continue to participate.
 
@@ -250,36 +282,6 @@ showing the bug). Attach such a file or files to the issue itself.
 
 For legal reasons, we cannot debug problems that require looking at proprietary
 code or, generally, code that is not publicly available.
-
-## When will my bug be fixed?
-
-To determine when a bug will be fixed, look at the priority and milestone.
-
-If it has a milestone, that is roughly when we hope to have it fixed by.
-
-If it has no priority, it may not yet have been triaged.
-
-If the priority is labeled as a `P0` to `P3`, we are likely to address in the near term; we just need to find time.
-
-If the issue is labeled as a `P4`, we are not planning to work on it anytime soon, but we agree it's something we should work on in the coming years.
-
-If the issue is labeled `P5` or `P6`, we are not currently expecting to ever work on it (especially `P6`).
-
-_See also [[Popular issues]]._
-
-### Escalating an issue that has the wrong priority
-
-If you have a relationship with the Flutter team, raise the issue with
-your contact if you think the priority should be changed.
-
-If you don't, consider finding like-minded developers to either implement
-the feature as a team, or to fund hiring someone to work on the feature,
-or to mark the issue with a thumbs-up reaction. We regularly look through
-all issues sorted by the number of thumbs-up reactions to determine the
-relative priority of upcoming work, so that is one way to change our mind.
-
-Please don't comment on an issue to indicate your interest. Comments should
-be reserved for making progress on the issue.
 
 ## Locking an issue
 
