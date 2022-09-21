@@ -241,7 +241,9 @@ Also, be sure that Python27 is before any other python in your Path.
 
 ## Compiling for Fuchsia
 
-**If you're compiling and running a Fuchsia integration test, follow [these instructions](https://github.com/flutter/engine/tree/main/shell/platform/fuchsia/flutter/tests/integration) instead.**
+**If you're compiling and running a Fuchsia unit test locally, follow [these instructions](https://github.com/flutter/engine/blob/main/shell/platform/fuchsia/unit_tests.md) instead.**
+
+**If you're compiling and running a Fuchsia integration test locally, follow [these instructions](https://github.com/flutter/engine/tree/main/shell/platform/fuchsia/flutter/tests/integration) instead.**
 
 These steps build the Fuchsia embedding (flutter_runner) and test FAR files that can be deployed to a Fuchsia device.
 
