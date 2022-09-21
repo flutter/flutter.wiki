@@ -412,19 +412,9 @@ For `--release` Fuchsia builds (you must build Flutter with `--runtime-mode=prof
 cp $ENGINE_DIR/out/fuchsia_profile_x64/dart_aot_runner-0.far $FUCHSIA_DIR/prebuilt/third_party/flutter/x64/profile/aot/dart_aot_runner-0.far
 ```
 
-#### Deploying tests
+#### Running tests
 
-For any test FAR files, you may publish them to your device using `pm publish` (`flow_tests.far` used as an example; same note as above about the custom `out/` folder applies):
-
-```sh
-$ENGINE_DIR/fuchsia/sdk/linux/tools/x64/pm publish -a -r $FUCHSIA_DIR/$(cat $FUCHSIA_DIR/.fx-build-dir)/amber-files -f $ENGINE_DIR/out/fuchsia_debug_x64/flow_tests-0.far
-```
-
-```sh
-ffx test run "fuchsia-pkg://fuchsia.com/flow_tests#meta/flow_tests.cm"
-```
-
-Make sure to replace both instances of the test name in the ffx command above with your own.
+You can follow [this guide](https://github.com/flutter/engine/blob/main/shell/platform/fuchsia/unit_tests.md) to run the unit tests locally.
 
 ## Compiling for the Web
 
