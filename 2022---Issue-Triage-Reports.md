@@ -1,3 +1,74 @@
+## 2022-09-23
+
+### Notable issues
+
+-  [Stable 3.3+] Rendering issues (Artefacting / Half-rendered widgets) [#111376](https://github.com/flutter/flutter/issues/111376)
+
+### Old Issues receiving attention lately
+
+No issues to report this week
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 195, closed 77 (39.49%).
+
+In total closed 148 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 25.7% |
+| Fixed | 23.0% |
+| Invalid | 29.1% |
+| Solved | 11.5% |
+| Timeout | 10.8% |
+
+#### Flutter/website
+
+New Flutter website issues triaged 6, closed 0 (0%).
+
+In total closed 9 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Fixed | 88.9% |
+| WontFix | 11.1% |
+
+
+#### dart-lang/site-www
+
+No issues triaged during the week
+
+No issues closed during the week
+
+
+#### Googleads-mobile-flutter
+
+New Google Ads Flutter issues triaged 4, closed 1 (25%).
+
+In total closed 3 issues during the week
+
+| Reason for closing | | 
+| -- | -- | 
+| solved | 100% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 22, closed 6 (27.27%).
+
+In total closed 17 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 17.65% |
+| fixed | 35.29% |
+| invalid | 11.76%|
+| no-response | 23.53% |
+| solution-provided | 5.88% |
+| user issue | 5.88% |
+
+
 ## 2022-09-16
 
 ### Notable issues
