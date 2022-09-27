@@ -1,8 +1,8 @@
 # Data-driven Fixes
 
-_This documentation is preliminary. Suggestions for improvements are welcome._
+_This documentation is preliminary. Suggestions for improvements are welcome. Do not edit this page directly, it is copied from an internal source._
 
-Data-driven fixes is a feature that allows package authors to provide data about changes that have been made to the package's public API and uses that data to help users of the package update their code when updating to a newer version of the package.
+Data-driven fixes is a feature that allows the Flutter package authors to provide data about changes that have been made to the package's public API and uses that data to help users of the package update their code when updating to a newer version of the package. It is not supported for other package authors.
 
 The data is used by two tools:
 - The analysis server uses it to provide quick fixes (also known as code actions) in the IDE.
