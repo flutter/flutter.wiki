@@ -55,6 +55,7 @@ The following `launch.json` config will allow you to debug the Flutter tool:
             "program": "${workspaceFolder}/bin/flutter_tools.dart",
             "args": ["doctor", "-v"]
         }
+    ]
 }
 ```
 
@@ -62,6 +63,8 @@ Note that:
 
 1. The current workspace directory is assumed to be https://github.com/flutter/flutter/tree/master/packages/flutter_tools.
 2. Update `args` to be whatever arguments you want passed to the tool (i.e. which sub-command you want to debug).
+
+With this configured, set a breakpoint(s) inline in a source file, and start debugging from the menu with Run -> Start Debugging.
 
 ## Debugging the `flutter` command-line tool in Android Studio
 
