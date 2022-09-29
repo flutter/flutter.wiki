@@ -40,7 +40,30 @@ The pre-built flutter tool runs in release mode with the observatory off by defa
 To enable debugging mode and the observatory on the `flutter` tool, uncomment the
 `FLUTTER_TOOL_ARGS` line in the `bin/flutter` shell script.
 
-## Debugging the `flutter` command-line tool
+## Debugging the `flutter` command-line tool in VS Code
+
+The following `launch.json` config will allow you to debug the Flutter tool:
+
+```json
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "flutter_tools",
+            "request": "launch",
+            "type": "dart",
+            "program": "${workspaceFolder}/bin/flutter_tools.dart",
+            "args": ["doctor", "-v"]
+        }
+}
+```
+
+Note that:
+
+1. The current workspace directory is assumed to be https://github.com/flutter/flutter/tree/master/packages/flutter_tools.
+2. Update `args` to be whatever arguments you want passed to the tool (i.e. which sub-command you want to debug).
+
+## Debugging the `flutter` command-line tool in Android Studio
 
 Developers are expected to be able to run `flutter` commands without needing in-depth knowledge of the tool. However, there are some cases in which you may find it useful to debug `flutter` commands, especially when it's difficult to reproduce your issue.
 
