@@ -12,7 +12,7 @@ These include:
   Dart packages in the Flutter repository.
 * `flutter analyze --flutter-repo`, as described on [[Using the Dart analyzer]].
 
-When contributing to Flutter, use `git pull --rebase` or `git rebase upstream/master`
+When contributing to Flutter, use `git pull --rebase` or `git rebase upstream/main`
 rather than `flutter upgrade`.
 
 The `flutter` tool itself is built when you run `flutter` for the first time and each time
