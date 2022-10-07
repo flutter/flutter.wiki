@@ -12,17 +12,17 @@ No issues to report this week
 
 #### Flutter
 
-New Flutter issues triaged 153, closed 55 (35.95%).
+New Flutter issues triaged 156, closed 56 (35.9%).
 
-In total closed 155 issues during the week.
+In total closed 156 issues during the week.
 
 | Reason for closing  |  |
 | -- | -- |
-| Duplicate  | 22.58% |
-| Fixed | 19.35% |
-| Invalid | 31.61% |
-| Solved | 9.68% |
-| Timeout | 16.77% |
+| Duplicate  | 22.44% |
+| Fixed | 19.23% |
+| Invalid | 32.05% |
+| Solved | 9.62% |
+| Timeout | 16.67% |
 
 #### Flutter/website
 
