@@ -1,3 +1,73 @@
+## 2022-10-07
+
+### Notable issues
+
+No major issues to report this week
+
+### Old Issues receiving attention lately
+
+No issues to report this week
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 153, closed 55 (35.95%).
+
+In total closed 155 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 22.58% |
+| Fixed | 19.35% |
+| Invalid | 31.61% |
+| Solved | 9.68% |
+| Timeout | 16.77% |
+
+#### Flutter/website
+
+New Flutter website issues triaged 5, closed 0 (0%).
+
+In total closed 1 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Fixed | 100% |
+
+
+#### dart-lang/site-www
+
+No issues triaged during the week
+
+No issues closed during the week
+
+
+#### Googleads-mobile-flutter
+
+New Google Ads Flutter issues triaged 4, closed 2 (50%).
+
+In total closed 2 issues during the week
+
+| Reason for closing | | 
+| -- | -- | 
+| duplicate | 100% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 21, closed 7 (33.33%).
+
+In total closed 16 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 12.5% |
+| fixed | 18.8% |
+| invalid | 25.0%|
+| no-response | 18.8% |
+| solution-provided | 12.5% |
+| user issue | 12.5% |
+
+
 ## 2022-09-30
 
 ### Notable issues
