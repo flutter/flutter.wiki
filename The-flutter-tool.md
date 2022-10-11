@@ -33,13 +33,13 @@ The `flutter_tools` tests run inside the Dart command line VM rather than in the
 flutter shell. To run the tests, run:
 
 ```shell                                                                                                                       
-dart test test_file_path
+dart test test_file_or_directory_path
 ```                                                                                                                            
 
 or
 
 ```shell
-flutter test test_file_path
+flutter test test_file_or_directory_path
 ```
 
 The pre-built flutter tool runs in release mode with the observatory off by default.
