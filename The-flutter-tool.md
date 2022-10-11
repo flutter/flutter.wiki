@@ -36,10 +36,10 @@ flutter shell. To run the tests, run:
 dart test test_file_path
 ```                                                                                                                            
 
-Or
+or
 
 ```shell
-dart test test_file_path
+flutter test test_file_path
 ```
 
 The pre-built flutter tool runs in release mode with the observatory off by default.
