@@ -30,11 +30,17 @@ time you run `flutter`. Alternatively, delete the `bin/cache/flutter_tools.snaps
 Doing so will force a rebuild of the tool from your local sources the next time you run `flutter`.
 
 The `flutter_tools` tests run inside the Dart command line VM rather than in the
-flutter shell. To run the tests, navigate to `packages/flutter_tools` and run:
+flutter shell. To run the tests, run:
 
 ```shell                                                                                                                       
-../../bin/cache/dart-sdk/bin/pub run test
+dart test test_file_path
 ```                                                                                                                            
+
+Or
+
+```shell
+dart test test_file_path
+```
 
 The pre-built flutter tool runs in release mode with the observatory off by default.
 To enable debugging mode and the observatory on the `flutter` tool, uncomment the
