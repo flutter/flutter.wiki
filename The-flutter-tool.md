@@ -27,7 +27,8 @@ Markdown documentation can be found for some commands in [flutter/packages/flutt
 If you want to alter and re-test the tool's behavior itself, locally commit your tool change
 in git and the tool will be rebuilt from Dart sources in `packages/flutter_tools` the next
 time you run `flutter`. Alternatively, delete the `bin/cache/flutter_tools.snapshot` file.
-Doing so will force a rebuild of the tool from your local sources the next time you run `flutter`.
+Doing so will force a rebuild of the tool from your local sources the next time you run `flutter`. 
+This step is not required if you are launching `flutter_tools.dart` (either by running or testing) from an IDE. 
 
 The `flutter_tools` tests run inside the Dart command line VM rather than in the
 flutter shell. To run the tests, run:
