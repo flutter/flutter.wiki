@@ -43,6 +43,10 @@ or
 flutter test test_file_or_directory_path
 ```
 
+To run or debug the tests in IDE, make sure FLUTTER_ROOT directory is setup. 
+For example, in Android Studio, select the configuration for the test, click "Edit Configurations...", 
+under "Environment variables", enter `FLUTTER_ROOT=directory_to_flutter_framework_repo`. 
+
 The pre-built flutter tool runs in release mode with the observatory off by default.
 To enable debugging mode and the observatory on the `flutter` tool, uncomment the
 `FLUTTER_TOOL_ARGS` line in the `bin/flutter` shell script.
