@@ -1,3 +1,74 @@
+## 2022-10-14
+
+### Notable issues
+
+Graphical glitches during scrolling on weak Android TV devices [#113314](https://github.com/flutter/flutter/issues/113314)
+
+### Old Issues receiving attention lately
+
+No issues to report this week
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 161, closed 52 (32.3%).
+
+In total closed 126 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 20.6% |
+| Fixed | 14.3% |
+| Invalid | 40.5% |
+| Solved | 11.1% |
+| Timeout | 13.5% |
+
+#### Flutter/website
+
+New Flutter website issues triaged 3, closed 0 (0%).
+
+In total closed 2 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Fixed | 100% |
+
+
+#### dart-lang/site-www
+
+No issues triaged during the week
+
+No issues closed during the week
+
+
+#### Googleads-mobile-flutter
+
+New Google Ads Flutter issues triaged 1, closed 1 (100%).
+
+In total closed 2 issues during the week
+
+| Reason for closing | | 
+| -- | -- | 
+| duplicate | 50% |
+| solved | 50% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 15, closed 4 (26.67%).
+
+In total closed 14 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 7.14% |
+| fixed | 14.29% |
+| invalid | 21.43%|
+| no-response | 35.71% |
+| solution-provided | 14.29% |
+| user issue | 7.14% |
+
+
 ## 2022-10-07
 
 ### Notable issues
