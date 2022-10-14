@@ -126,3 +126,5 @@ All edits to the teams are permanently logged and occasionally audited. If you m
 We currently have the following review teams:
 
 * `devtools-reviewers`: for the [devtools](https://github.com/flutter/devtools) repo, use `#hackers-devexp` for discussions.
+
+To create a new team, contact Hixie. You will also need to create a `CODEOWNERS` file to actually trigger the review assignment.
