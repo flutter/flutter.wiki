@@ -111,20 +111,10 @@ To add a fcontrib.org participant:
 
 # Review teams
 
-Some parts of the codebase have teams specified so that PRs get round-robin assigned for review. Anyone who has commit access (i.e. is a member of the Flutter Hackers group) can join a review team. To join one of these teams, ask on the relevant [[Chat]] channel.
-
-When you are a member of a review team, you will be given the Maintainer role in that team. That means you can add and remove people to and from the team. Please follow these guidelines:
-
-* Never create a subteam.
-* Never remove anyone (you can remove yourself if you no longer want to be on the team).
-* Only add people who are already a member of the Flutter Hackers group.
-* Only add people when they ask to be added.
-* Always add people with the Maintainer role.
-
-All edits to the teams are permanently logged and occasionally audited. If you make a mistake, please reach out to Hixie to get help. It's not a big deal.
+Some parts of the codebase have teams specified so that PRs get round-robin assigned for review. Members of that team are given write active to their respective repositories. To join one of these teams, ping @Hixie in the #server-support channel on Discord.
 
 We currently have the following review teams:
 
-* `devtools-reviewers`: for the [devtools](https://github.com/flutter/devtools) repo, use `#hackers-devexp` for discussions.
+* [`devtools-reviewers`](https://github.com/orgs/flutter/teams/devtools-reviewers): for the [devtools](https://github.com/flutter/devtools) repo, use `#hackers-devexp` for discussions.
 
-To create a new team, contact Hixie. You will also need to create a `CODEOWNERS` file to actually trigger the review assignment.
+To create a new team, contact @Hixie. You will also need to create a `CODEOWNERS` file to actually trigger the review assignment.
