@@ -113,7 +113,7 @@ To add a fcontrib.org participant:
 
 Some parts of the codebase have teams specified so that PRs get round-robin assigned for review. Members of that team are given write active to their respective repositories.
 
-To join one of these teams or change it's settings, ping @Hixie in the #server-support channel on Discord.
+To join one of these teams or change it's settings, ping @Hixie in the `#server-support` channel on Discord.
 
 We currently have the following review teams:
 
