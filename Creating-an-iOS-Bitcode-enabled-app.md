@@ -1,4 +1,4 @@
-### :warning: Xcode 14 has [has deprecated bitcode submissions](https://developer.apple.com/documentation/xcode-release-notes/xcode-14-release-notes), and Flutter [will remove bitcode support](https://github.com/flutter/flutter/issues/107887) in a future release.
+### :warning: Xcode 14 has [has deprecated bitcode submissions](https://developer.apple.com/documentation/xcode-release-notes/xcode-14-release-notes). Flutter 3.3.x is the [last stable version with bitcode support](https://github.com/flutter/flutter/issues/107887). This wiki has been archived for reference only.
 
 ## Background
 
