@@ -111,9 +111,9 @@ To add a fcontrib.org participant:
 
 # Review teams
 
-Some parts of the codebase have teams specified so that PRs get round-robin assigned for review. Members of that team are given write active to their respective repositories.
+Some parts of the codebase have teams specified so that PRs get round-robin assigned for review.
 
-To join one of these teams, request members be added/deleted, or change it's settings, ping @Hixie on Discord.
+To join one of these teams, request members be added/deleted, or change any settings, ping @Hixie on Discord. Members must be a member of the Flutter Hackers group (as documented at the top of this page).
 
 We currently have the following review teams:
 
