@@ -368,6 +368,27 @@ When you later revert the revert, just land the PR afresh with the original comm
 possibly updated with the information since collected (and ideally, including a link
 to the original PR and to the revert PR so that people can follow the breadcrumbs later).
 
+## Landing Revert Changes
+
+Reverts are typically made when something is broken and the tree has closed. This means that
+we have an urgent situation and would like to remove the troublesome code as soon as possible. 
+In flutter we use the autosubmit bot to land reverts. The following process can be used to 
+revert code:
+
+1. Navigate to the closed pull request that contains the changes we need to revert and click
+the revert button.
+![image](https://user-images.githubusercontent.com/32242716/196801450-3cd11c84-3a63-4b9a-ac52-4506acfba391.png)
+2. In the next screen you can feel free to add context to the new pull request then click the
+button to open the pull request.
+3. After the pull request is open add a new label named 'revert'. This label tells the bot 
+that we can merge this pull request without a review up front.
+4. After the bot merges the pull request it will open a follow up review issue assigned to you.
+It is your responsibility to find someone to then review the reverted code and to help you
+determine why the code was reverted.
+5. Assign the follow up review to a team member to review the reverted code.
+6. Once the code has been reviewed the assignee can go ahead and close the issue. Be sure to 
+link any useful documents that help to explain what went wrong with the original feature to
+the follow up review issue.
 
 ## Handling breaking changes
 
