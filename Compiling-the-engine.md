@@ -280,7 +280,13 @@ export ENGINE_DIR=~/engine/src
 $ENGINE_DIR/flutter/tools/fuchsia/devshell/checkout_fuchsia_revision.sh
 ```
 
-3. Build and deploy the Flutter runners.
+3. Cherry-pick a script fix that hasn't landed in Fuchsia's revision yet.
+
+```
+git -C $ENGINE_DIR/flutter cherry-pick -c abc70c72da3e157c65f5ed523d6fd7fdf9680840
+```
+
+4. Build and deploy the Flutter runners.
 
 ```sh
 $ENGINE_DIR/flutter/tools/fuchsia/devshell/build_and_copy_to_fuchsia.sh --no-lto
@@ -293,7 +299,7 @@ $ENGINE_DIR/flutter/tools/fuchsia/devshell/build_and_copy_to_fuchsia.sh --no-lto
   * For Googlers, add the `--goma` argument when using goma, and add the `--xcode-symlinks` argument when using goma on macOS.
   * Remove `--no-lto` if you care about performance or binary size; unfortunately it results in a *much* slower build.
 
-4. Build and run Fuchsia using the instructions provided by `build_and_copy_to_fuchsia.sh`.
+5. Build and run Fuchsia using the instructions provided by `build_and_copy_to_fuchsia.sh`.
 
 ### (OLD) Build and deploy the Flutter/Dart runners manually
 
@@ -374,7 +380,7 @@ fx build && fx ota
 You can register debug symbols for all engine artifacts to your Fuchsia checkout.  You need to do this once (and only once) for each subfolder under out/ you are interested in:
 
 ```sh
-$ENGINE_DIR/fuchsia/sdk/linux/tools/x64/symbol-index add $ENGINE_DIR/out/fuchsia_debug_x64/.build-id $ENGINE_DIR/out/fuchsia_debug_x64
+$ENGINE_DIR/fuchsia/sdk/linux/tools/x64/ffx debug symbol-index add $ENGINE_DIR/out/fuchsia_debug_x64/.build-id --build-dir $ENGINE_DIR/out/fuchsia_debug_x64
 ```
 
 **Note:** Because of [fxbug.dev/45484](https://fxbug.dev/45484), `fx log` may have issues symbolize logs on other machines. It is recommended to run `fx log` from the same machine that you build from.
