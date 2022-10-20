@@ -165,12 +165,14 @@ Run the following steps, from the `src` directory created in the steps above:
 2. `gclient sync` to update dependencies.
 
 3. `./flutter/tools/gn --ios --unoptimized` to prepare build files for device-side executables (or `--ios --simulator --unoptimized` for simulator).
-  * This also produces an Xcode project for working with the engine source code at `out/ios_debug_unopt`
+  * This also produces an Xcode project for working with the engine source code at `out/ios_debug_unopt/flutter_engine.xcodeproj`
   * For a discussion on the various flags and modes, see [[Flutter's modes]].
   * Add the `--xcode-symlinks` argument when using goma.
+  * Add the `--simulator-cpu=arm64` argument for an arm64 Mac simulator to output to `out/ios_debug_sim_unopt_arm64`.
 
 4. `./flutter/tools/gn --unoptimized` to prepare the build files for host-side executables.
   * Add the `--xcode-symlinks` argument when using goma.
+  * Add the `--mac-cpu=arm64` argument on an arm64 Mac.
 
 5. `ninja -C out/ios_debug_unopt && ninja -C out/host_debug_unopt` to build all artifacts (use `out/ios_debug_sim_unopt` for Simulator).
     * For Googlers, consider also using the `--goma` flag with gn, then building with `autoninja` to parallelize the build using Goma.
