@@ -1,3 +1,74 @@
+## 2022-10-21
+
+### Notable issues
+
+No major issues to report for this week
+
+### Old Issues receiving attention lately
+
+- [video_player] Better exception message on iOS devices if the video fails to play. [#56665](https://github.com/flutter/flutter/issues/56665)
+- [Android][Samsung]: Tapping on special characters button from virtual keyboard triggers `CastError` [#97634](https://github.com/flutter/flutter/issues/97634)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 160, closed 67 (41.88%).
+
+In total closed 137 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 21.2% |
+| Fixed | 24.1% |
+| Invalid | 29.2% |
+| Solved | 10.9% |
+| Timeout | 14.6% |
+
+#### Flutter/website
+
+New Flutter website issues triaged 8, closed 1 (12.5%).
+
+In total closed 1 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Invalid | 100% |
+
+
+#### dart-lang/site-www
+
+New Dart Websites Issues triage 1, closed 0 (0%)
+
+No issues closed during the week
+
+
+#### Googleads-mobile-flutter
+
+New Google Ads Flutter issues triaged 4, closed 0 (0%).
+
+In total closed 2 issues during the week
+
+| Reason for closing | | 
+| -- | -- | 
+| invalid | 100% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 20, closed 8 (40%).
+
+In total closed 39 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 2.56% |
+| fixed | 61.54% |
+| invalid | 15.38%|
+| no-response | 12.82% |
+| solution-provided | 2.56% |
+| user issue | 5.13% |
+
+
 ## 2022-10-14
 
 ### Notable issues
