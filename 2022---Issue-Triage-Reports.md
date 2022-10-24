@@ -38,7 +38,7 @@ In total closed 1 issues during the week
 
 #### dart-lang/site-www
 
-New Dart Websites Issues triage 1, closed 0 (0%)
+New Dart Websites Issues triaged 1, closed 0 (0%)
 
 No issues closed during the week
 
