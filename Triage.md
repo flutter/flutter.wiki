@@ -300,6 +300,44 @@ If you come across a bug that is unrelated to the framework, remove the `framewo
 * [Crash bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Aupdated-asc+label%3A%22severe%3A+crash%22)
 * [Incoming issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Acreated-desc+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3AP6+-label%3A%22a%3A+desktop%22+) - assign priorities (look at two pages, stop earlier if time runs out)
 
+<details>
+<summary>Open All PRs or Issues on a GitHub Page</summary>
+
+```js
+// This script is intended to be run in chrome devtools console
+// during triage to open PRs and Issues faster.
+
+// Before the script can be run you need to enable popups in Chrome
+// 1. On your computer, open Chrome Chrome.
+// 2. At the top right, click More More and then Settings.
+// 3. Click Privacy and security and then Site Settings.
+// 4. Click Pop-ups and redirects.
+// 5. Choose the option you want as your default setting.
+//
+// https://support.google.com/chrome/answer/95472?hl=en&co=GENIE.Platform%3DDesktop
+
+const plural = window.location.toString().split('?')[0];
+const singular = plural.substring(0, plural.length-1);
+const suffix = singular.includes("issue") ? "s" : "";
+const re = new RegExp("^" + singular + suffix + "/\\d+$");
+
+var urls = document.getElementsByTagName('a');
+
+var targets = []
+for (url in urls) {
+    var link = urls[url].href;
+    if(link == undefined) continue;
+    if(link.match(re) == null) continue;
+    if(targets.includes(link)) continue;
+    targets.push(link);
+}
+
+targets.forEach((target) => window.open(target));
+```
+
+</details>
+
+
 If time allows:
 * [Popular bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Areactions-%2B1-desc+-label%3A%22new+feature%22+-label%3A%22severe%3A+new+feature%22) (look at the top 10ish)
 * [Popular feature requests](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Areactions-%2B1-desc+label%3A%22new+feature%22) (look at the top 10ish)
