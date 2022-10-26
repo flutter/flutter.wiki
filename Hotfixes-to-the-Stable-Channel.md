@@ -11,6 +11,10 @@ $ flutter channel stable
 $ flutter upgrade
 ```
 ## Flutter 3.3 Changes
+### [3.3.6](https://github.com/flutter/flutter/releases/tag/3.3.6) (Oct 26, 2022)
+This hotfix release addresses the following issues:
+* [flutter/111255](https://github.com/flutter/flutter/issues/111255) - Using WebView leads to size error in platform_views since Flutter 3.3.0
+
 ### [3.3.5](https://github.com/flutter/flutter/releases/tag/3.3.5) (Oct 19, 2022)
 This hotfix release addresses the following issues:
 * [flutter/113035](https://github.com/flutter/flutter/pull/113035) - Apps crash when `FadeInImage` switches from cached to uncached images.
