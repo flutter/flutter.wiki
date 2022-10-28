@@ -22,6 +22,13 @@ you run `git pull --rebase` (or `flutter upgrade`, or anything that changes the 
 
 Markdown documentation can be found for some commands in [flutter/packages/flutter_tools/doc/](https://github.com/flutter/flutter/tree/master/packages/flutter_tools/doc).
 
+## Lint
+
+Run this command: 
+```shell
+bin/flutter analyze --flutter-repo && dart --enable-asserts dev/bots/analyze.dart
+```
+
 ## Making changes to the `flutter` tool
 
 If you want to alter and re-test the tool's behavior itself, locally commit your tool change
