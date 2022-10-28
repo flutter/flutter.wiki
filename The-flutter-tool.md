@@ -20,6 +20,12 @@ you run `git pull --rebase` (or `flutter upgrade`, or anything that changes the 
 
 ## Documentation
 
+The rest of this document assumes that `flutter` and `dart` on your path resolve
+to the scripts inside [`/path/to/flutter/bin`](https://github.com/flutter/flutter/tree/master/bin). If either `flutter` or `dart`
+on your path resolves to another binary, you should either prepend the Flutter SDK
+`bin` dir to the *front* of your `$PATH`, or ensure each invocation uses the path
+to the Flutter SDK controlled `flutter` and `dart` binaries.
+
 Markdown documentation can be found for some commands in [flutter/packages/flutter_tools/doc/](https://github.com/flutter/flutter/tree/master/packages/flutter_tools/doc).
 
 ## Analysis
