@@ -22,9 +22,23 @@ you run `git pull --rebase` (or `flutter upgrade`, or anything that changes the 
 
 Markdown documentation can be found for some commands in [flutter/packages/flutter_tools/doc/](https://github.com/flutter/flutter/tree/master/packages/flutter_tools/doc).
 
-## Lint
+## Analysis
 
-Run this command: 
+To run dart analysis on the Flutter tool codebase, run:
+
+```shell
+cd flutter/packages/flutter_tools
+dart analyze .
+```
+
+Note, if relying on in editor analysis and you check out a new Flutter SDK commit,
+you may need to restart your editor so that a new analyzer instance is started from
+the new Dart version.
+
+On CI, some additional ad hoc tests are run in the `Linux analyze` CI build. To verify
+a failing `Linux analyze` build when Dart analysis is passing locally, you can run
+the full script that CI runs:
+ 
 ```shell
 dart --enable-asserts dev/bots/analyze.dart
 ```
