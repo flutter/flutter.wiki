@@ -26,7 +26,7 @@ Markdown documentation can be found for some commands in [flutter/packages/flutt
 
 Run this command: 
 ```shell
-bin/flutter analyze --flutter-repo && dart --enable-asserts dev/bots/analyze.dart
+dart --enable-asserts dev/bots/analyze.dart
 ```
 
 ## Making changes to the `flutter` tool
