@@ -1,3 +1,76 @@
+## 2022-11-04
+
+### Notable issues
+
+- [iOS] There is an error when typing Korean using the Chunjiin(Korean 10 key) keyboard [#112369](https://github.com/flutter/flutter/issues/112369)
+
+### Old Issues receiving attention lately
+
+-  [web][regression] text autofill doesn't work [#86497](https://github.com/flutter/flutter/issues/86497)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 177, closed 62 (35.03%).
+
+In total closed 115 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 27.7% |
+| Fixed | 18.3% |
+| Invalid | 47.0% |
+| Solved | 13.0% |
+
+Issues closed due to inactivity:  31
+
+#### Flutter/website
+
+New Flutter website issues triaged 8, closed 1 (12.5%).
+
+In total closed 1 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Invalid | 100% |
+
+
+#### dart-lang/site-www
+
+No issues triaged during the week
+
+No issues closed during the week
+
+
+#### Googleads-mobile-flutter
+
+New Google Ads Flutter issues triaged 5, closed 1  (20%).
+
+In total closed 2 issues during the week
+
+| Reason for closing | | 
+| -- | -- | 
+| solved | 100% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 29, closed 10 (34.48%).
+
+In total closed 27 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 18.52% |
+| fixed | 22.22% |
+| invalid | 25.93% |
+| no-response | 7.41% |
+| solution-provided | 11.11% |
+| user issue | 11.11% |
+| wontfix | 3.70% |
+
+
+
 ## 2022-10-28
 
 ### Notable issues
