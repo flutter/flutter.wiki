@@ -1,4 +1,4 @@
-# Codecs in the Flutter Engine
+# Image Codecs in the Flutter Engine
 
 Flutter has built-in support for a number of common codecs. Images in the supported formats can be decompressed by the Flutter Engine even if they are not supported by the underlying platform.
 
