@@ -78,7 +78,7 @@ Flutter Wiki
 - [[Engine Clang Tidy Linter]]
 - [[Why we have a separate engine repo]]
 - [[Reduce Flutter engine size with MLGO]]
-- [[Codecs in the Flutter Engine]]
+- [[Image Codecs in the Flutter Engine]]
 
 ### Android development
 
