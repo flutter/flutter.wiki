@@ -1,3 +1,77 @@
+## 2022-11-11
+
+### Notable issues
+
+- `flutter upgrade` fails on Windows/ARM because of locked cache folder [#114753](https://github.com/flutter/flutter/issues/114753)
+
+### Old Issues receiving attention lately
+
+- The following assertion was thrown running a test: `'package:flutter_test/src/binding.dart': Failed assertion: line 567 pos 14: '_pendingExceptionDetails != null'` [#34499](https://github.com/flutter/flutter/issues/34499)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 184, closed 81 (44.02%).
+
+In total closed 145 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 27.6% |
+| Fixed | 25.5% |
+| Invalid | 35.9% |
+| Solved | 11.0% |
+
+Issues closed due to inactivity:  28
+
+#### Flutter/website
+
+New Flutter website issues triaged 11, closed 1 (9.09%).
+
+In total closed 2 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate | 50% |
+| Invalid | 50% |
+
+
+
+#### dart-lang/site-www
+
+No issues triaged during the week
+
+In total 1 issue closed during the week
+
+| Reason for closing| |
+| -- | -- |
+| Duplicate | 100% |
+
+
+#### Googleads-mobile-flutter
+
+New Google Ads Flutter issues triaged 1, closed 0 (0%).
+
+No issues closed during the week
+
+#### Flutterfire
+
+New Flutterfire issues triaged 27, closed 5 (18.52%).
+
+In total closed 22 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 27.27% |
+| fixed | 18.18% |
+| invalid | 9.09% |
+| no-response | 9.09% |
+| solution-provided | 18.18% |
+| user issue | 18.18% |
+
+
+
 ## 2022-11-04
 
 ### Notable issues
