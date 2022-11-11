@@ -59,6 +59,7 @@ Some labels are used to track the flow of issues from the time they're filed unt
   * `assigned for triage`: The issue is assigned to a domain expert for further triage.
   * `has reproducible steps`: The issue has a reproducible case or test, Flutter doctor output, and usable stack traces if appropriate. It is actionable in the sense that it can be routed to a domain team for action.
   * `needs repro info`: We need more reproduction steps in order to be able to act on this issue.
+  * `workaround available`: A workaround is available to overcome the issue until it is properly addressed. Read more about [providing workarounds](https://github.com/flutter/flutter/wiki/Issue-hygiene#comments-providing-workarounds).
   * `will need additional triage`: Assign this if you don't know how to route it to a team.
 
 Label the issue based on what area of the project the bug relates to:
