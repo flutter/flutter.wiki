@@ -74,7 +74,6 @@ Flutter Wiki
 - [[Engine-specific Service Protocol extensions]]
 - [[Crashes]]
 - [[Supporting legacy platforms]]
-- [[Metal on iOS FAQ]]
 - [[Engine Clang Tidy Linter]]
 - [[Why we have a separate engine repo]]
 - [[Reduce Flutter engine size with MLGO]]
