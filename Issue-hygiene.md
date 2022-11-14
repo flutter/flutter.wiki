@@ -108,7 +108,7 @@ If there's a recent status update on the issue, that is the best information we 
 
 If the issue is labeled with priorities `P0` to `P3`, or if the issue is assigned, we are likely to address in the near term; we just need to find time.
 
-Otherwise, we don't know when we're going to fix it. We many never get to it. In general, `P4` bugs are seen as more important than `P5` bugs which are seen as more important than `P6` bugs. See the more detailed definitions of _priorities_ above.
+Otherwise, we don't know when we're going to fix it. We may never get to it. In general, `P4` bugs are seen as more important than `P5` bugs which are seen as more important than `P6` bugs. See the more detailed definitions of _priorities_ above.
 
 _See also [[Popular issues]]._
 
@@ -268,7 +268,8 @@ Issues are never an appropriate venue for asking for help with your code. Issues
 Providing workarounds for issues can be helpful for developers using Flutter and finding a bug, 
 but please keep such comments to a minimum so as to avoid disrupting the engineers trying to
 fix the issue. Rather than discussing workarounds, provide a pointer to another forum
-(e.g. Stack Overflow) where workarounds and temporary solutions are more appropriate. Thanks.
+(e.g. Stack Overflow) where workarounds and temporary solutions are more appropriate. Thanks. 
+However, when a workaround has been identified, consider applying the `workaround available` label to make that info readily available. 
 
 ### Avoid posting screenshots of text
 
@@ -303,7 +304,7 @@ on old ones.
 Under normal circumstances, open issues should not regularly be locked. The most
 common reason for manually locking an open issue is that issue is well
 understood by the engineers working on it,
-is believed to be appropriately prioritized, has has a clear 
+is believed to be appropriately prioritized, has a clear 
 path to being fixed, and is otherwise attracting
 a lot of off-topic or distracting comments like "me too" or
 "when will this be fixed" or "I have a similar issue that might
