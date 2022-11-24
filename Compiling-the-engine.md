@@ -298,7 +298,7 @@ $ENGINE_DIR/flutter/tools/fuchsia/devshell/build_and_copy_to_fuchsia.sh --no-lto
   * Add `--fuchsia-cpu x64` or `--fuchsia-cpu arm64` to target a particular architecture.  The default is x64.
   * Add `--runtime-mode debug` or `--runtime-mode profile` to switch between JIT and AOT builds.  These correspond to a vanilla Fuchsia build and a `--release` Fuchsia build respectively.  The default is debug/JIT builds.
   * Add `--no-prebuilt-dart-sdk` if you're testing changes to the Dart SDK in `third_party/dart`.
-  * For Googlers, add the `--goma` argument when using goma, and add the `--xcode-symlinks` argument when using goma on macOS.
+  * For Googlers, add the `--goma` argument when using goma (speeds up the build), and add the `--xcode-symlinks` argument when using goma on macOS.
   * Remove `--no-lto` if you care about performance or binary size; unfortunately it results in a *much* slower build.
 
 5. Build and run Fuchsia using the instructions provided by `build_and_copy_to_fuchsia.sh`.
