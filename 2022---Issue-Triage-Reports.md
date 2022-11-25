@@ -1,3 +1,76 @@
+## 2022-11-25
+
+### Notable issues
+
+- [go_router] Navigating back does not update router location since go_router 5.2.0 [#115832](https://github.com/flutter/flutter/issues/115832)
+- [go_router] 5.2.0 `push` doesn't update the URL anymore. [#115962](https://github.com/flutter/flutter/issues/115962)
+- Flutter 3.4.0+ regression in code coverage computation [#115719](https://github.com/flutter/flutter/issues/115719)
+
+### Old Issues receiving attention lately
+
+No issues to report this week
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 170, closed 66 (38.24%).
+
+In total closed 124 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 23.4% |
+| Fixed | 32.3% |
+| Invalid | 33.9% |
+| Solved | 10.5% |
+
+Issues closed due to inactivity:  34
+
+#### Flutter/website
+
+No issues triaged during the week
+
+In total closed 1 issue during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Fixed | 100% |
+
+
+#### dart-lang/site-www
+
+No issues triaged during the week
+
+No issues closed during the week
+
+#### Googleads-mobile-flutter
+
+New Google Ads Flutter issues triaged 5, closed 1 (20%).
+
+In total closed 4 issues during the week
+
+| Reason for closing | | 
+| -- | -- |
+| Invalid | 75% | 
+| Solved | 25% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 17, closed 7 (41.18%).
+
+In total closed 21 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 14.29% |
+| fixed | 23.81% |
+| invalid | 28.57% |
+| no-response | 4.76% |
+| solution-provided | 23.81% |
+| user issue | 4.76% |
+
+
 ## 2022-11-18
 
 ### Notable issues
