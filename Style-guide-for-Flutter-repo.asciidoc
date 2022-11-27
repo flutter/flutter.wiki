@@ -584,13 +584,16 @@ Avoid starting a sentence with a lowercase letter.
 Similarly, end all sentences with a period.
 
 
-### Use the passive voice; recommend, do not require
+### Use the passive voice; recommend, do not require; never say things are simple
 
 Never use "you" or "we". Avoid the imperative voice. Avoid value judgements.
 
 Rather than telling someone to do something, use "Consider", as in "`To obtain the foo, consider using [bar].`".
 
 In general, you don't know who is reading the documentation or why. Someone could have inherited a terrible codebase and be reading our documentation to find out how to fix it; by saying "you should not do X" or "avoid Y" or "if you want Z", you will put the reader in a defensive state of mind when they find code that contradicts the documentation (after all, they inherited this codebase, who are we to say that they're doing it wrong, it's not their fault).
+
+For similar reasons, never use the word "simply", or say that the reader need "just" do something, or otherwise imply that the task is easy.
+By definition, if they are looking at the documentation, they are not finding it easy.
 
 
 ### Provide sample code
