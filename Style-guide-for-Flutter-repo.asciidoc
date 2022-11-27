@@ -841,6 +841,14 @@ In certain extreme cases where the API absolutely needs to be asynchronous but a
 
 You may use `FutureOr` to accept a callback that may or may not return a `Future`.
 
+
+### Avoid using `Expando`
+
+Generally speaking, `Expando` objects are a sign of an architectural problem. Carefully consider whether your usage is actually necessary. When your classes have clear documented ownership rules, there is usually a better solution.
+
+Expando objects tend to invite code that is hard to understand because one cannot simply follow references to find all the dependencies.
+
+
 ### Never check if a port is available before using it, never add timeouts, and other race conditions.
 
 If you look for an available port, then try to open it, it's extremely likely that several times a week some other code will open that port between your check and when you open the port, and that will cause a failure.
