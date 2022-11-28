@@ -1,7 +1,7 @@
 # Quick Links
 *   [Ticket queue kanban board](https://github.com/flutter/flutter/projects/171)
 *   [Build and performance dashboards](https://flutter-dashboard.appspot.com/)
-*   [Current oncall](https://rota-ng.appspot.com/oncall?name=Fluter%20Infra%20Oncall) (Google internal link)
+*   [Current oncall](https://rotations.corp.google.com/rotation/5729708174999552) (Google internal link)
 
 # Background
 
