@@ -59,7 +59,7 @@ See our page on managing issues: https://github.com/flutter/flutter/wiki/Issue-h
 
 Keep an eye out for bugs that should block releases, update the bad builds page accordingly: https://github.com/flutter/flutter/wiki/Bad-Builds
 
-#### Be conservative when scheduling
+### Be conservative when scheduling
 
 Customers always assume things will be done sooner than you promise, and there are always going to be emergencies, so you need slack in your schedule.
 
