@@ -91,6 +91,9 @@ The following `launch.json` config will allow you to debug the Flutter tool:
             "request": "launch",
             "type": "dart",
             "program": "${workspaceFolder}/bin/flutter_tools.dart",
+            "env": {
+              "FLUTTER_ROOT": "${workspaceFolder}/../../"
+            },
             "args": ["doctor", "-v"]
         }
     ]
