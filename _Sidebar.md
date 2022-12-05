@@ -93,6 +93,7 @@ Flutter Wiki
 - [[Contributing to Plugins and Packages]]
 - [[Releasing a Plugin or Package]]
 - [[Unexpected Plugins and Packages failures]]
+- [[Flutter migrate]]
 
 ## Infrastructure Information
 - [[Dashboards]]
