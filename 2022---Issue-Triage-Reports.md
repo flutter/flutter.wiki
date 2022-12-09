@@ -2,17 +2,17 @@
 
 ### Notable issues
 
-- Access violation in flutter_windows.dll when calling FlutterEngine::Run [#116753](https://github.com/flutter/flutter/issues/116753)
+- Access violation in flutter_windows.dll when calling `FlutterEngine::Run` [#116753](https://github.com/flutter/flutter/issues/116753)
 
 ### Old Issues receiving attention lately
 
-- [camera] Android 13 crash when initializing camera - This issue has been getting a bit of traction recently and as per Play Store guidelines, apps should target API 33 by Auguest 2023. This issue prevents apps using `camera` to update their targetSdk to 33 [#109769](https://github.com/flutter/flutter/issues/109769)
+- [camera] Android 13 crash when initializing camera - This issue has been getting a bit of traction recently and as per Play Store guidelines, apps should target API 33 by August 2023. This issue prevents apps using `camera` to update their targetSdk to 33 [#109769](https://github.com/flutter/flutter/issues/109769)
 
 ### Issue counts
 
 #### Flutter
 
-New Flutter issues triaged 157, closed 53 (35.03%).
+New Flutter issues triaged 157, closed 55 (35.03%).
 
 In total closed 114 issues during the week.
 
