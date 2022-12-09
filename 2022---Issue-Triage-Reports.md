@@ -29,7 +29,7 @@ Issues closed due to inactivity:  28
 
 New website issues triaged 4, closed 0 (0.00%)
 
-In total closed 11 issue during the week
+In total closed 11 issues during the week
 
 | Reason for closing  |  |
 | -- | -- |
