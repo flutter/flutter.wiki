@@ -1,3 +1,73 @@
+## 2022-12-09
+
+### Notable issues
+
+- Access violation in flutter_windows.dll when calling FlutterEngine::Run [#116753](https://github.com/flutter/flutter/issues/116753)
+
+### Old Issues receiving attention lately
+
+- [camera] Android 13 crash when initializing camera - This issue has been getting a bit of traction recently and as per Play Store guidelines, apps should target API 33 by Auguest 2023. This issue prevents apps using `camera` to update their targetSdk to 33 [#109769](https://github.com/flutter/flutter/issues/109769)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 155, closed 53 (34.19%).
+
+In total closed 111 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 23.40% |
+| Fixed | 30.60% |
+| Invalid | 33.30% |
+| Solved | 12.60% |
+
+Issues closed due to inactivity:  28
+
+#### Flutter/website
+
+New website issues triaged 4, closed 0 (0.00%)
+
+In total closed 11 issue during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Fixed | 100% |
+| Duplicate | 0% |
+
+
+#### dart-lang/site-www
+
+New dart website issues triaged 0, closed 0 (0%)
+
+No issues closed during the week
+
+#### Googleads-mobile-flutter
+
+New Google Ads Flutter issues triaged 6, closed 1 (16.67%).
+
+In total closed 1 issues during the week
+
+| Reason for closing | | 
+| -- | -- |
+| Invalid | 100% | 
+
+
+#### Flutterfire
+
+New Flutterfire issues triaged 18, closed 3 (16.67%).
+
+In total closed 16 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 6.25% |
+| fixed | 37.50% |
+| invalid | 12.50% |
+| no-response | 31.25% |
+| solution-provided | 12.50% |
+
 ## 2022-12-02
 
 ### Notable issues
