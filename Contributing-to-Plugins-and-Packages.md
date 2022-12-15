@@ -16,6 +16,8 @@ Any change that needs to be published in order to take effect must update the ve
 
 This is because the packages in flutter/plugins and flutter/packages use a continuous release model rather than a set release cadence. This model gets improvements to the community faster, makes regressions easier to pinpoint, and simplifies the release process.
 
+(The `override: no versioning needed` label can be added to skip this check, but only if the criteria above are met.)
+
 ### CHANGELOG
 
 All version changes must have an accompanying CHANGELOG update. Even version-exempt changes should usually update CHANGELOG by adding a special `NEXT` entry at the top of `CHANGELOG.md` (unless they only affect development of the package, such as test-only changes):
@@ -23,6 +25,8 @@ All version changes must have an accompanying CHANGELOG update. Even version-exe
 ## NEXT
 
 * Description of the change.
+
+(The `override: no changelog needed` label can be added to skip this check, but only if they are actually exempt per the policy above.)
 
 ## 1.0.2
 ...
