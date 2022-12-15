@@ -429,11 +429,11 @@ You can follow [this guide](https://github.com/flutter/engine/blob/main/shell/pl
 
 For building the engine for the Web we use the [felt](https://github.com/flutter/engine/blob/main/lib/web_ui/README.md) tool.
 
-To test Flutter with a local build of the Web engine, add `--local-engine=host_debug_unopt` to your `flutter` command, e.g.:
+To test Flutter with a local build of the Web engine, add `--local-web-sdk=wasm_release` to your `flutter` command, e.g.:
 
 ```
-flutter run --local-engine=host_debug_unopt -d chrome
-flutter test --local-engine=host_debug_unopt test/path/to/your_test.dart
+flutter run --local-web-sdk=wasm_release -d chrome
+flutter test --local-web-sdk=wasm_release test/path/to/your_test.dart
 ```
 
 ## Compiling for the Web on Windows
@@ -452,11 +452,11 @@ Compiling the web engine might take a few extra steps on Windows. Use cmd.exe an
 5. `python .\flutter\tools\gn --unoptimized --full-dart-sdk` to prepare your build files.
 6. `ninja -C .\out\<dir created by previous step>` to build.
 
-To test Flutter with a local build of the Web engine, add `--local-engine=host_debug_unopt` to your `flutter` command, e.g.:
+To test Flutter with a local build of the Web engine, add `--local-web-sdk=wasm_release` to your `flutter` command, e.g.:
 
 ```
-flutter run --local-engine=host_debug_unopt -d chrome
-flutter test --local-engine=host_debug_unopt test/path/to/your_test.dart
+flutter run --local-web-sdk=wasm_release -d chrome
+flutter test --local-web-sdk=wasm_release test/path/to/your_test.dart
 ```
 
 For testing the engine again use [felt](https://github.com/flutter/engine/blob/main/lib/web_ui/dev/README.md) tool 
