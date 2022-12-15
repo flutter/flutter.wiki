@@ -26,13 +26,13 @@ All version changes must have an accompanying CHANGELOG update. Even version-exe
 
 * Description of the change.
 
-(The `override: no changelog needed` label can be added to skip this check, but only if they are actually exempt per the policy above.)
-
 ## 1.0.2
 ...
 ```
 
 This policy exists because some changes (e.g., updates to examples) that do not need to be published may still be of interest to clients of a package.
+
+(The `override: no changelog needed` label can be added to skip this check, but only if they are actually exempt per the policy above.)
 
 #### CHANGELOG style
 
