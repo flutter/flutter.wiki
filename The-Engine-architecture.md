@@ -92,6 +92,19 @@ A dedicated thread is created for the UI, raster and IO task runners per engine 
 
 A dedicated thread is created for the UI, raster, IO and Platform task runners per engine instance.
 
+#### macOS
+
+A dedicated thread is created for the UI, raster and IO task runners per engine instance. All engine instances share the same platform thread and task runner.
+
+#### Windows
+
+A dedicated thread is created for the UI, raster and IO task runners per engine instance. All engine instances share the same platform thread and task runner.
+
+#### Linux
+
+A dedicated thread is created for the UI and IO task runners per engine instance. The platform thread and the raster thread are the same thread. All engine instances share the same platform thread and task runner.
+
+
 #### Flutter Tester (used by `flutter test`)
 
 The same main thread is used for the UI, raster, IO and Platform task runners for the single instance engine supported in the process.
