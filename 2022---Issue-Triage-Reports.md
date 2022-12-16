@@ -1,3 +1,75 @@
+## 2022-12-16
+
+### Notable issues
+
+No notable issues this week
+
+### Old Issues receiving attention lately
+
+- Android crash: Fatal Exception: java.lang.RuntimeException java.util.concurrent.ExecutionException: java.lang.UnsatisfiedLinkError: dalvik.system.PathClassLoader[DexPathList[[zip file "/system/framework/android.test.runner.jar", zip file "/system/framework/org.apache.http.legacy.boot.jar"........ [#83596](https://github.com/flutter/flutter/issues/83596)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 157, closed 49 (31.21%).
+
+In total closed 108 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 22.2% |
+| Fixed | 35.2% |
+| Invalid | 32.4% |
+| Solved | 10.2% |
+
+Issues closed due to inactivity:  22
+
+#### Flutter/website
+
+New website issues triaged 7, closed 2 (28.57%)
+
+In total closed 2 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate | 50% |
+| Invalid | 50% |
+
+
+#### dart-lang/site-www
+
+New dart website issues triaged 0, closed 0 (0%)
+
+No issues closed during the week
+
+#### Googleads-mobile-flutter
+
+New Google Ads Flutter issues triaged 0, closed 0 (0.0%).
+
+In total closed 2 issues during the week
+
+| Reason for closing | | 
+| -- | -- |
+| Duplicate | 50% |
+| Solved | 50% | 
+
+
+#### Flutterfire
+
+New Flutterfire issues triaged 23, closed 4 (17.39%).
+
+In total closed 11 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 27.27% |
+| fixed | 18.18% |
+| invalid | 9.09% |
+| no-response | 36.36% |
+| user issue | 9.09% |
+
+
 ## 2022-12-09
 
 ### Notable issues
