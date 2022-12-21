@@ -55,7 +55,7 @@ Flutter Wiki
 - [[Writing a golden-file test for package:flutter]]
 - [[Managing template image assets]]
 
-### The Flutter CLI Tool
+## The Flutter CLI Tool
 - [[The flutter tool]]
 
 ## Engine repo
@@ -79,7 +79,7 @@ Flutter Wiki
 - [[Reduce Flutter engine size with MLGO]]
 - [[Image Codecs in the Flutter Engine]]
 
-### Android development
+## Android development
 
 - [Upgrading Android API](https://github.com/flutter/flutter/wiki/Upgrading-Engine's-Android-API-version)
 - [Multidex](https://github.com/flutter/flutter/wiki/Android-Multidex-support)
