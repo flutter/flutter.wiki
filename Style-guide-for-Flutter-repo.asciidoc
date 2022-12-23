@@ -477,6 +477,19 @@ If you are having trouble coming up with useful documentation, here are some pro
  * If there are `Future` values involved, what are the guarantees around those? Consider whether they can complete with an error, whether they can never complete at all, what happens if the underlying operation is canceled, and so forth.
 
 
+### Introduce terms as if every piece of documentation is the first the reader has ever seen
+
+It's easy to assume that the reader has some basic knowledge of Dart or Flutter when writing API documentation.
+
+Unfortunately, the reality is that everyone starts knowing nothing, and we do not control where they will begin their journey.
+
+For this reason, avoid using terms without first defining them, unless you are linking to more fundamental documentation that defines that term without reference to the API you are documenting.
+
+For example, a fancy widget in the Material library can refer to the `StatefulWidget` documentation and assume that the reader either knows about the `StatefulWidget` class, or can learn about it by following the link and then later returning to the documentation for the fancy widget. However, the documentation for the `StatefulWidget` class should avoid assuming that the reader knows what a `State` class is, and should avoid defering to it for its definition, because `State` could is likely to defer back to `StatefulWidget` and the reader would be stuck in a loop unable to grasp the basic principles. This is the documentation equivalent of a bootstrapping problem.
+
+Another way to express this is that API documentation should follow a similar layering philosophy as code. The goal of documentation is not just to act as a refresher for experts, but to act as a tutorial for new developers.
+
+
 ### Avoid empty prose
 
 It's easy to use more words than necessary. Avoid doing so
@@ -493,7 +506,7 @@ where possible, even if the result is somewhat terse.
 /// Defaults to 2.
 ```
 
-In particular, avoid saying "Note:". It adds nothing.
+In particular, avoid saying "Note:", or starting a sentence with "Note that". It adds nothing.
 
 
 ### Leave breadcrumbs in the comments
