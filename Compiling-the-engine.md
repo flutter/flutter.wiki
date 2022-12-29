@@ -111,7 +111,7 @@ Run the following steps, from the `src` directory created in [Setting up the Eng
     * `ninja -C out/host_debug_unopt` for host-side executables.
     * These commands can be combined. Ex: `ninja -C out/android_debug_unopt && ninja -C out/host_debug_unopt`
     * For MacOS, you will need older version of XCode(9.4 or below) to compile android_debug_unopt and android_debug_unopt_x86. If you only care about x64, you can ignore this
-    * For Googlers, consider also adding the flag `--goma` to your gn command, then passing `-jn` (where `n` is the number of desired parallel jobs) or using `autoninja` to parallelize the build using Goma. Before that, you may need to set up `GOMA_DIR` environmental variable, which, depending on where you install Goma, may be in `~/goma` or `depot_tools/.cipd_bin`.
+    * For Googlers, consider also adding the flag `--goma` to your gn command, then passing `-jn` to `ninja` (where `n` is the number of desired parallel jobs) to parallelize the build using Goma. The LUCI recipes pass `-j 200` to `ninja`, which works well there, but a good value will depend on your machine's network and disk bandwidth. If your Goma installation is anywhere other than `$HOME/goma`, you must set the environment variable `GOMA_DIR` to the installation path.
 
 This builds a debug-enabled ("unoptimized") binary configured to run Dart in
 checked mode ("debug"). There are other versions, see [[Flutter's modes]].
