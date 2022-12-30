@@ -1,3 +1,65 @@
+## 2022-12-30
+
+### Notable issues
+
+- [go_router] location does not update properly when .go() is called for more than two depth [#117671](https://github.com/flutter/flutter/issues/117671)
+
+### Old Issues receiving attention lately
+
+No issues to report this week
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 113, closed 37 (32.74%).
+
+In total closed 78 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 19.2% |
+| Fixed | 30.8% |
+| Invalid | 43.6% |
+| Solved | 6.41% |
+
+Issues closed due to inactivity:  21
+
+#### Flutter/website
+
+New website issues triaged 8, closed 0 (0%)
+
+In total closed 7 issue during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Fixed | 100% |
+
+
+#### dart-lang/site-www
+
+No issues triaged during the week
+
+#### Googleads-mobile-flutter
+
+No issues triaged during the week
+
+#### Flutterfire
+
+New Flutterfire issues triaged 12, closed 3 (25%).
+
+In total closed 25 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 10.5% |
+| fixed | 31.6% |
+| invalid | 10.5% |
+| no-response | 26.3% |
+| solution-provided | 15.8% |
+| user issue | 5.3% |
+
+
 ## 2022-12-23
 
 ### Notable issues
