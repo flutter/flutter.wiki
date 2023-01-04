@@ -1250,7 +1250,10 @@ If no particular order is obvious, then the following order is suggested, with b
 4. Final fields that are set from the constructor.
 5. Other static methods.
 6. Static properties and constants.
-7. Mutable properties, each in the order getter, private field, setter, without newlines separating them.
+7. Members for mutable properties, without new lines separating them, each property in the order:
+    - getter
+    - private field
+    - setter 
 8. Read-only properties (other than `hashCode`).
 9. Operators (other than `==`).
 10. Methods (other than `toString` and `build`).
