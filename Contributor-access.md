@@ -120,3 +120,11 @@ We currently have the following review teams:
 * [`devtools-reviewers`](https://github.com/orgs/flutter/teams/devtools-reviewers): for the [devtools](https://github.com/flutter/devtools) repo, use `#hackers-devexp` for discussions.
 
 To create a new team, contact @Hixie. You will also need to create a `CODEOWNERS` file to actually trigger the review assignment.
+
+# Pusher permissions
+
+Some branches are protected to avoid accidents. Only people in the specific branches can push to them. Anyone can ask to be added or removed from these groups, they exist only to reduce accidents, not for security.
+
+To join one of these teams, request members be added/deleted, or change any settings, ping @Hixie on Discord. Members must be a member of the Flutter Hackers group (as documented at the top of this page).
+
+The following groups have been defined for these purposes: pushers-beta, pushers-dev, pushers-fuchsia
