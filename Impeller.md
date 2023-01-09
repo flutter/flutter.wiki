@@ -36,16 +36,16 @@ Android support is under active development, and is not yet ready for preview. O
 
 You can track the up-to-date status and future plans of Impeller by following along on the [GitHub project board](https://github.com/orgs/flutter/projects/21). However, here is a summary of recent progress.
 
-### Stable channel
+While we are increasingly confident that Impeller on iOS will meet the rendering needs of nearly all existing Flutter apps, as of the 3.7 beta release, Impeller on iOS supports all but a few features. The remaining gaps are as follows:
+* Setting `Paint.isAntiAlias` to `false` is not yet implemented ([docs](https://api.flutter.dev/flutter/dart-ui/Paint/isAntiAlias.html)). ([#104721](https://github.com/flutter/flutter/issues/104721))
+* Setting `Paint.invertColors` to `true` is not yet implemented ([docs](https://api.flutter.dev/flutter/dart-ui/Paint/invertColors.html)). ([#109739](https://github.com/flutter/flutter/issues/109739))
+* Support for the `focal` argument to `Gradient.radial` is not yet implemented ([docs](https://api.flutter.dev/flutter/dart-ui/Gradient/Gradient.radial.html)). ([#113110](https://github.com/flutter/flutter/issues/113110))
+* Support for the `blendMode` argument to `Canvas.drawVertices` and `Canvas.drawAtlas` is not yet implemented ([docs](https://api.flutter.dev/flutter/dart-ui/Canvas/drawVertices.html)). ([#108047](https://github.com/flutter/flutter/issues/108047))
+* Support for the `textureCoordinates` argument to the `Vertices` constructor is not yet implemented ([docs](https://api.flutter.dev/flutter/dart-ui/Vertices-class.html)). ([#109956](https://github.com/flutter/flutter/issues/109956))
 
-In the 3.0 stable release, we shared that Impeller was already able to meet the rendering needs of the [Flutter gallery](https://github.com/flutter/gallery), and invited users to give it a try. Since the 3.0 stable release, work on Impeller has continued at a fast pace, and master channel should be used to preview its capabilities. However in the 3.3 stable release, users should see the following features working on iOS. We:
-* Added support for image filters such as gaussian blur, border mask blur, backdrops, etc..
-* Added support for all blend modes including ones that cannot be supported via pipeline options (like luminosity, dodge, burn, etc. which require bespoke shaders to be portable).
-* Added support for options on stroke rendering related to caps, joins, miter limits, etc..
-* Allowed for the specification of vertex data directly to draw calls.
-* Added a variety of image filtering options.
+We expect to close these gaps over the coming months. Users may also notice minor visual differences in rendering between Skia and Impeller. These minor differences may or may not be bugs, so please don’t hesitate to file issues.
 
-In addition to rendering improvements on iOS, in the 3.3 stable we have also added preliminary support for Android with [an OpenGL ES 2.0 backend](https://github.com/flutter/engine/pull/33084). While we are focusing the bulk of our efforts on iOS, the addition of an Android backend has helped to prove out Impeller’s architectural principles, as well as clarify the areas that will require investment in order to reach performance goals on Android. Going forward, Impeller's Android support is likely to be refactored to take advantage of Vulkan on devices where it is available.
+On Android, we continue to make progress on a Vulkan backend for Impeller. Impeller is not yet ready for preview on Android, but we hope to share more about our progress there in a future release.
 
 ## Architecture
 
