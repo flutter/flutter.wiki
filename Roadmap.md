@@ -8,6 +8,8 @@ _If you are a contributor or team of contributors with long-term plans for [cont
 
 _The new roadmap for 2023 is under constructions. Check back soon!_
 
+See also: https://flutter.dev/events/flutter-forward
+
 ***
 
 _We maintain an [archive of roadmaps from previous years](https://github.com/flutter/flutter/wiki/%5BArchive%5D-Old-Roadmaps) in a separate page._
