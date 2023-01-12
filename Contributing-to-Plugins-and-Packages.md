@@ -126,6 +126,22 @@ Given that, we welcome PRs that only implement a feature for a subset of platfor
 
 In the case where a PR is put on hold for the reasons above, it should be clearly noted in the PR and on the associated issue. We encourage anyone interested in contributing more platform implementation PRs to comment in the bug in such cases.
 
+## Languages
+
+On some platforms, there are multiple native languages that can be used to write plugins; repository policy limits the languages that are used in some cases. These are currently the allowed languages for each platform:
+- Android: Java only. Allowing Kotlin is [under consideration](https://docs.google.com/document/d/1Ok_mUPgmw8_l-ynLueEKtXm2Fs48lEVB0JqZd7M7uyA/edit?usp=sharing), but no decision has been made.
+- iOS: Objective-C only(\*). [Use of Swift](https://docs.google.com/document/d/1Ok_mUPgmw8_l-ynLueEKtXm2Fs48lEVB0JqZd7M7uyA/edit?usp=sharing) is being actively explored:
+  - `quick_actions` has been migrated to Swift as a trial.
+  - Some plugin implementations have been combined with existing macOS Swift implementations (e.g., `shared_preferences`).
+  - A plan for broader usage of Swift is in development. See [this doc](https://docs.google.com/document/d/1XsaulkJA6_ZSpM7chkQLhQY25sQqhEMiqHMYzw8H85o/edit?resourcekey=0-_cUjF1c0iBvRLKfV-3gK5A#heading=h.qi85dpt4w15o) and [this WIP doc](https://docs.google.com/document/d/1SpxM2dA4DOrEKFVrFYewUiODLHp5Z75eOHuIxCC6Th8/edit#) for details.
+- Linux: C. Use of C++ constructs is strongly discouraged; see [repo style notes](https://github.com/flutter/plugins/blob/main/CONTRIBUTING.md#style) for details
+- macOS: Swift only(\*).
+  - In some cases an existing iOS implementation has been updated to support macOS, so is Objective-C (e.g., `in_app_purchase`). This is the only case where Objective-C is allowed for macOS plugins.
+- Windows: C++.
+- Web: Dart.
+
+For all platforms, use of Dart for platform-specific features is both allowed and encouraged. While there are no specific rules about this in most plugins, in general we are moving toward having more logic written in Dart rather than a host language, as having more code in the project's primary language eases maintenance.
+
 ## Changing federated plugins
 
 Many of the plugins in flutter/plugins are [federated](https://flutter.dev/docs/development/packages-and-plugins/developing-packages#federated-plugins). Because a logical plugin consists of multiple packages, and our CI tests using published package dependencies—in order to ensure that every PR can be published without breaking the ecosystem—changes that span multiple packages will need to be done in multiple PRs. This is common when adding new features.
