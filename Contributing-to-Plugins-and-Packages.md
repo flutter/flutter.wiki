@@ -253,6 +253,15 @@ This means that in general, clients of a plugin should not be expected to see ra
 
 **Note:** Existing `PlatformException`s are a de-facto part of the API, so updating plugins to follow this practice should be done as a breaking change.
 
+### Enum handling
+
+The best practice for doing `switch`es over `enum`s varies depending on the situation:
+- If the `enum` is defined in the same package as the `switch`, the `switch` should cover all cases with no fallback, as it can be updated at the same time as any changes to the enum.
+- If the `enum` is defined in a different package—this is not uncommon in federated plugins—the code should be robust against new enum values (unless it is just example code), since adding enum values is generally not considered a breaking change:
+  - Do not use `default:`; instead put the fallback code outside the enum. This will cause the linter to flag code in other packages that we need to update when an `enum` is changed. (This will often require the use of `ignore: dead_code`.) The fallback is needed because even though we can and should [update the package(s) containing the `switch` as a follow-up](https://github.com/flutter/flutter/issues/89866), we **cannot** guarantee that someone won't use an older version of the package containing the `switch` with a newer version of the package containing the `enum`, so that combination must have some well-defined behavior.
+  - When there is a reasonable default, use that so that the package continues to work, even if it's not the ideal behavior.
+  - When there is no reasonable default, throw a clear `UnimplementedError` so the client knows they need a new version of the package.
+
 ## README code
 
 All new code samples in `README.md` files must use `code-excerpt` to manage the code. With `code-excerpt`, the source of truth for the code is an actual Dart file, which is analyzed, compiled, and tested by our CI. This ensures that it stays updated as the package APIs, Flutter, Dart, and repository analyzer settings change.
