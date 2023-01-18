@@ -74,10 +74,6 @@ We believe indexability (SEO) can be addressed without server-side rendering; se
 
 Work continues to implement the latest version of Material Design in Flutter's framework.
 
-## [Unable to call a platform channel method from another isolate](https://github.com/flutter/flutter/issues/139370) (#139370)
-
-Work is in progress on this issue. We also have [a design document](https://docs.google.com/document/d/1yAFw-6kBefuurXWTur9jdEUAckWiWJVukP1Iay8ehyU/edit#heading=h.722pnbmlqbkx) you may wish to read.
-
 # Issues that were previously in the top 10 but are now less popular (or have been closed)
 
 ## [Add support for UWP](https://github.com/flutter/flutter/issues/14967) (#14967)
@@ -93,3 +89,8 @@ Shader warm-up is available on every platform. To automate the generation of sha
 Our medium-term efforts are around removing the need for shader warm-up entirely, and therefore we are not currently planning on working on further automating the creation of shader warm-up files (no point working on something that we want to make irrelevant).
 
 If we manage to remove the need for shader warm-up entirely, we will close issue #32170. If not, we will reconsider whether additional efforts to automate shader warm-up file generation are warranted.
+
+## [Unable to call a platform channel method from another isolate](https://github.com/flutter/flutter/issues/13937) (#13937)
+
+Work is completed and will be available on next stable release (Flutter 3.3.7).
+[Former design document](https://docs.google.com/document/d/1yAFw-6kBefuurXWTur9jdEUAckWiWJVukP1Iay8ehyU/edit#heading=h.722pnbmlqbkx) you may wish to read.
