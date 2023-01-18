@@ -92,5 +92,5 @@ If we manage to remove the need for shader warm-up entirely, we will close issue
 
 ## [Unable to call a platform channel method from another isolate](https://github.com/flutter/flutter/issues/13937) (#13937)
 
-Work is completed and will be available on next stable release (Flutter 3.3.7).
+Work is completed and will be available on next stable release (Flutter 3.7.0).
 [Former design document](https://docs.google.com/document/d/1yAFw-6kBefuurXWTur9jdEUAckWiWJVukP1Iay8ehyU/edit#heading=h.722pnbmlqbkx) you may wish to read.
