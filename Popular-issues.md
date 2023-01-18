@@ -48,7 +48,7 @@ As usual, contributions are welcome. Reach out to Hixie directly (either by e-ma
 
 ## [Enable "hot reload" (not just "hot restart") for Flutter Web](https://github.com/flutter/flutter/issues/53041) (#53041)
 
-Hot reload on web is tentatively on our 2022 [[roadmap]] but it's a very difficult problem so no promises.
+Nobody has currently volunteered to work on this. Long term web efforts are primarily focused on Wasm.
 
 ## [Improve the indexability (SEO) of Flutter apps on the web](https://github.com/flutter/flutter/issues/46789) (#46789)
 
