@@ -24,14 +24,6 @@ There are three main areas that people are referring to here:
 
   * There is currently no out-of-the-box open source hosting solution for patching applications, so we would either have to rely on people configuring their Web servers accordingly, or we would have to create integrations for proprietary third-party services, or we would have to create our own bespoke solution. Hosting patches is a space we are not eager to enter. Having people configure their own server leaves them open to making mistakes with potentially serious implications as explained in the previous point about security. Depending on third-party services puts Flutter in an awkward position of having to pick winners and exposes us to the risk of those projects themselves making policy changes that would affect this feature.
 
-## [flutter run should support wireless debugging of iOS devices](https://github.com/flutter/flutter/issues/15072) (#15072)
-
-<!-- https://github.com/flutter/flutter/issues/15072#issuecomment-898202823 -->
-
-The current status is described in some detail [in this comment](https://github.com/flutter/flutter/issues/15072#issuecomment-898202823). In brief, this is something we periodically investigate, but currently it seems that the underlying Xcode features are insufficiently reliable to really bring this to production.
-
-This is another area where concrete contributions would be most welcome. If you would like to help, experiment with the work described in the issue so far and reach out in the #hackers-ios channel of our Discord (see [[Chat]]) with your results.
-
 ## [Let flutter be installable via homebrew](https://github.com/flutter/flutter/issues/14050) (#14050)
 
 <!-- https://github.com/flutter/flutter/issues/14050#issuecomment-1012647917 -->
@@ -48,13 +40,22 @@ As usual, contributions are welcome. Reach out to Hixie directly (either by e-ma
 
 ## [Enable "hot reload" (not just "hot restart") for Flutter Web](https://github.com/flutter/flutter/issues/53041) (#53041)
 
-Nobody has currently volunteered to work on this. Long term web efforts are primarily focused on Wasm.
+Nobody has currently volunteered to work on this. Long term web efforts are primarily focused on Wasm, so we don't expect
+to see progress soon. It is a technically extremely difficult and subtle problem.
 
 ## [Improve the indexability (SEO) of Flutter apps on the web](https://github.com/flutter/flutter/issues/46789) (#46789)
 
 This feature is one that is recognized as important. There are some prerequisites, like improving Flutter's deep linking and accessibility features, which we have to deal with first. There are also other issues, like those around performance, plugins, and embedding, that are currently higher on the list for people who are currently contributing to Flutter's web support.
 
 Fixing this issue is non-trivial, as Flutter's architecture is one that is fundamentally different than what the web usually expects. If you are interested in contributing, the best place to begin would be to discuss potential approaches on our #hackers-web [[Chat]] channel, followed by writing up a design doc (the process for which is also on the [[Chat]] page).
+
+## [Bring Material 3 to Flutter](https://github.com/flutter/flutter/issues/91605) (#91605)
+
+Work continues to implement the latest version of Material Design in Flutter's framework, we are making great progress here!
+
+## [Text overflow with ellipsis is weird and ugly by design](https://github.com/flutter/flutter/issues/18761) (#18761)
+
+No update as of January 2023.
 
 ## [Apple CarPlay / Android Auto support?](https://github.com/flutter/flutter/issues/26801) (#26801)
 
@@ -70,18 +71,6 @@ Fundamentally, rendering Flutter web apps to HTML is incompatible with Flutter's
 
 We believe indexability (SEO) can be addressed without server-side rendering; see the issue above for a discussion of that topic.
 
-## [Bring Material 3 to Flutter](https://github.com/flutter/flutter/issues/91605) (#91605)
-
-Work continues to implement the latest version of Material Design in Flutter's framework.
-
-# Issues that were previously in the top 10 but are now less popular (or have been closed)
-
-## [Add support for UWP](https://github.com/flutter/flutter/issues/14967) (#14967)
-
-[UWP](https://docs.microsoft.com/en-us/windows/uwp/get-started/universal-application-platform-guide) is one of the ways of building Windows applications ("Universal Windows Platform"). Unfortunately there are multiple ways to build Windows apps these days and it's not entirely clear which ones Microsoft want to recommend going into the future. It seems, however, that UWP support has been abandoned by Microsoft.
-
-We have largely deleted our incomplete UWP support and do not plan to support UWP in the foreseeable future. If you are interested in owning the UWP support in the flutter org repos, please ping @Hixie and @cbracken in #hackers-desktop in [[Chat]]. Owning the UWP support would require a couple of people with contributor access so that code reviews can happen, as well as cycles to maintain the code and corresponding test infrastructure.
-
 ## [Automatic/scalable shader warm-up](https://github.com/flutter/flutter/issues/32170) (#32170)
 
 Shader warm-up is available on every platform. To automate the generation of shader warm-up files currently requires first manually writing automated tests, and then running these in CI.
@@ -89,8 +78,3 @@ Shader warm-up is available on every platform. To automate the generation of sha
 Our medium-term efforts are around removing the need for shader warm-up entirely, and therefore we are not currently planning on working on further automating the creation of shader warm-up files (no point working on something that we want to make irrelevant).
 
 If we manage to remove the need for shader warm-up entirely, we will close issue #32170. If not, we will reconsider whether additional efforts to automate shader warm-up file generation are warranted.
-
-## [Unable to call a platform channel method from another isolate](https://github.com/flutter/flutter/issues/13937) (#13937)
-
-Work is completed and will be available on next stable release (Flutter 3.7.0).
-[Former design document](https://docs.google.com/document/d/1yAFw-6kBefuurXWTur9jdEUAckWiWJVukP1Iay8ehyU/edit#heading=h.722pnbmlqbkx) you may wish to read.
