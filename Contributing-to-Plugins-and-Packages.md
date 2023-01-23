@@ -331,3 +331,35 @@ To reference code outside of the example's `lib` directory (code in a test file,
 
 1. Ensure that the file captured by one of the `include` patterns in build.excerpt.yaml.
 1. Use a relative path in your `code-excerpt` block (`<?code-excerpt "../../test/my_test.dart (TestBlock)"?>`). Note that this path is **not** relative to the example's `lib` directory, but to the generated code. You can run `dart run build_runner build --config excerpt --output whatever_you_want --delete-conflicting-outputs` from your example directory to view the generated files.
+
+## Swift Migration for 1P Plugins
+
+### Preparation
+
+1. Read the [Swift migration design doc](https://docs.google.com/document/d/1XsaulkJA6_ZSpM7chkQLhQY25sQqhEMiqHMYzw8H85o/edit?resourcekey=0-_cUjF1c0iBvRLKfV-3gK5A), which covers several important topics such as the ["top down approach"](https://docs.google.com/document/d/1XsaulkJA6_ZSpM7chkQLhQY25sQqhEMiqHMYzw8H85o/edit?resourcekey=0-_cUjF1c0iBvRLKfV-3gK5A#heading=h.reauq7bq8vak). Feel free to leave any comments and feedback in the doc. 
+
+2. Read Google's [Swift Style Guide](https://google.github.io/swift/) and Apple's [API Design Guidelines](https://www.swift.org/documentation/api-design-guidelines/) (which is endorsed by Google's Swift Style Guide). 
+
+3. Pick a plugin that you are interested in from the [umbrella GitHub issue](https://github.com/flutter/flutter/issues/119015). This is for multiple contributors to coordinate with each other, and to avoid duplicate or conflicting work. 
+
+### Project Settings
+
+1. Remove custom modulemap ([example](https://github.com/flutter/plugins/pull/6229/files)). This is due to a limitation in Cocoapods ([details](https://github.com/flutter/plugins/pull/6369#issue-1363961940)). This unfortunately means that we cannot use `Test` submodules, and all ObjC headers are exposed publicly during the migration. 
+
+2. Add Swift dependency in podspec ([example](https://github.com/hellohuanlin/plugins/blob/8cf61096b374ef14a2f933c403f6786213e68cc5/packages/quick_actions/quick_actions_ios/ios/quick_actions_ios.podspec#L17-L22)). Note that `.h` and `.m` should be removed from the `spec.source_files` after migration is done. 
+
+3. After the plugin class is migrated to Swift, update `pluginClass` in `pubspec.yaml` ([example](https://github.com/hellohuanlin/plugins/blob/8cf61096b374ef14a2f933c403f6786213e68cc5/packages/quick_actions/quick_actions_ios/pubspec.yaml#L16)). 
+
+### Swift Formatter
+
+Currently the CI does not run Swift formatter. You should install and run [swift-format](https://github.com/apple/swift-format) on your local machines (`swift-format format -i -r /path/to/your/code`). 
+
+If you also contribute to the flutter engine, there is [an issue](https://github.com/flutter/flutter/issues/41129#issuecomment-1400812109) with the swift-format under `depot_tools`. Make sure to set up the export path properly to run your own copy of swift-format instead of the one under `depot_tools`.  
+
+### Testing
+
+To reduce the risk of regression, it is important to backfill unit tests to full coverage before the migration, and maintain full coverage during the migration. 
+
+We do not report code coverage on the CI, since the number can actually be misleading (for example, a 100% coverage may make PR reviewers think that everything is fine, which is not necessarily true). Instead, you (and your PR reviewer) should evaluate whether the test is complete, by actually reading the test code (rather than just looking at the coverage). You may well want to use a coverage tool as part of your evaluation. 
+
+During the migration, especially when backfilling tests, it is possible to discover existing bugs. Migration PRs should just focus on migration and should not contain bug fixes. You can either (1) fix the bug in ObjC first in a separate PR, or (2) if the bug is too hard to fix, just acknowledge the bug in a comment so that someone can fix it in the future.
