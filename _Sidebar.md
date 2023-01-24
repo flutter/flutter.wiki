@@ -80,6 +80,7 @@ Flutter Wiki
 - [[Why we have a separate engine repo]]
 - [[Reduce Flutter engine size with MLGO]]
 - [[Image Codecs in the Flutter Engine]]
+- [[Impeller]]
 
 ## Android development
 
