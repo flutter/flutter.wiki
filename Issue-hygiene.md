@@ -209,7 +209,7 @@ If you have an idea that you would like to land, the recommended process is:
 
 Avoid filing issues that are on vague topics without a clear problem description.
 
-Please close issues that are not actionable.
+Please close issues that are not actionable. See [[Triage]] for more details.
 
 #### Issues should have clear steps to reproduce
 
