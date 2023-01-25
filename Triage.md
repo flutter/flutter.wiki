@@ -5,7 +5,7 @@
 The process of triaging bugs is to first go through these bug lists and make sure they have all been processed as described below:
 
 <!--ALL-LABELS-->
-1. Process the [bugs with none of the classification labels](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+-label%3A%22in+triage%22+-label%3Aframework+-label%3Aengine+-label%3Atool+-label%3Aplugin+-label%3Apackage+-label%3A%22will+need+additional+triage%22+-label%3Aplatform-web+-label%3A%22a%3A+desktop%22+-label%3A%22team%3A+infra%22+-label%3A%22waiting+for+customer+response%22+-label%3Aplatform-android+-label%3Aplatform-ios+sort%3Aupdated-desc).
+1. Process the [bugs with none of the classification labels](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+-label%3A%22in+triage%22+-label%3Aframework+-label%3Aengine+-label%3Atool+-label%3Aplugin+-label%3Apackage+-label%3A%22will+need+additional+triage%22+-label%3Aplatform-web+-label%3A%22a%3A+desktop%22+-label%3A%22team%3A+infra%22+-label%3A%22waiting+for+customer+response%22+-label%3Aplatform-android+-label%3Aplatform-ios+-label%3Anews_toolkit+sort%3Aupdated-desc).
 
 2. Process the backlog of [bugs with no priority](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+-label%3A%22P0%22+-label%3A%22P1%22+-label%3A%22P2%22+-label%3A%22P3%22+-label%3A%22P4%22+-label%3A%22P5%22+-label%3A%22P6%22).
 
