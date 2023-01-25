@@ -8,6 +8,7 @@ If you intend to contribute to Flutter, welcome! You are encouraged to start wit
 
 ## Index of notable sections
 
+* [Actionable bugs](https://github.com/flutter/flutter/wiki/Triage#what-makes-an-issue-actionable), and the closing thereof
 * [Breaking changes](https://github.com/flutter/flutter/wiki/Tree-hygiene#handling-breaking-changes)
 * [Cherrypick process](https://github.com/flutter/flutter/wiki/Flutter-Cherrypick-Process)
 * [[Dashboards]]
