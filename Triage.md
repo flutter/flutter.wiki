@@ -74,6 +74,7 @@ Label the issue based on what area of the project the bug relates to:
 - If it's a bug with the "flutter" tool, add `tool` and optionally one of the labels with the "t:" prefix.
 - If it's specific to writing desktop Windows, macOS, Linux, or Web apps with Flutter, add the `a: desktop` label.
 - If it's related to a specific platform, add one of the "platform" labels. In particular, issues involving the Web backend should have the `platform-web` label.
+- If it's related to the news_toolkit repo, add the `news_toolkit` label.
 - If it's related to our testing infrastructure (LUCI, Cocoon, devicelab, Cirrus, etc), add the `team: infra` label.
 
 Bugs relating to the developer tools or Android Studio should be moved to the `flutter/devtools` repo, unless it looks like the first step is a change to the core parts of Flutter (in which case it should receive the `devtools` label as well as the pertinent labels for where the work should occur).
