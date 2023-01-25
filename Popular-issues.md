@@ -57,7 +57,7 @@ Work continues to implement the latest version of Material Design in Flutter's f
 
 ## [Text overflow with ellipsis is weird and ugly by design](https://github.com/flutter/flutter/issues/18761) (#18761)
 
-No update as of January 2023.
+Fixing this issue requires changes in Skia. We're working with the Skia team to get them an up to date list of issues people would like fixed, and this will be at the top of the list.
 
 ## [Apple CarPlay / Android Auto support?](https://github.com/flutter/flutter/issues/26801) (#26801)
 
