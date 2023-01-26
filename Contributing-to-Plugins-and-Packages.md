@@ -130,10 +130,10 @@ In the case where a PR is put on hold for the reasons above, it should be clearl
 
 On some platforms, there are multiple native languages that can be used to write plugins; repository policy limits the languages that are used in some cases. These are currently the allowed languages for each platform:
 - Android: Java only. Allowing Kotlin is [under consideration](https://docs.google.com/document/d/1Ok_mUPgmw8_l-ynLueEKtXm2Fs48lEVB0JqZd7M7uyA/edit?usp=sharing), but no decision has been made.
-- iOS: Objective-C only(\*). [Use of Swift](https://docs.google.com/document/d/1Ok_mUPgmw8_l-ynLueEKtXm2Fs48lEVB0JqZd7M7uyA/edit?usp=sharing) is being actively explored:
-  - `quick_actions` has been migrated to Swift as a trial.
-  - Some plugin implementations have been combined with existing macOS Swift implementations (e.g., `shared_preferences`).
-  - A plan for broader usage of Swift is in development. See [this doc](https://docs.google.com/document/d/1XsaulkJA6_ZSpM7chkQLhQY25sQqhEMiqHMYzw8H85o/edit?resourcekey=0-_cUjF1c0iBvRLKfV-3gK5A#heading=h.qi85dpt4w15o) and [this WIP doc](https://docs.google.com/document/d/1SpxM2dA4DOrEKFVrFYewUiODLHp5Z75eOHuIxCC6Th8/edit#) for details.
+- iOS: Depends on the plugin. The goal is to eventually migrate all plugins to Swift; see [the migration section below](#swift-migration-for-1p-plugins) for details. For non-migration PRs, use:
+  - Swift if the plugin is entirely Swift.
+  - Swift or Objective-C if the plugin is partially migrated.
+  - Objective-C if the plugin is still entirely Objective-C.
 - Linux: C. Use of C++ constructs is strongly discouraged; see [repo style notes](https://github.com/flutter/plugins/blob/main/CONTRIBUTING.md#style) for details
 - macOS: Swift only(\*).
   - In some cases an existing iOS implementation has been updated to support macOS, so is Objective-C (e.g., `in_app_purchase`). This is the only case where Objective-C is allowed for macOS plugins.
