@@ -169,7 +169,7 @@ than using the real Flutter framework at `flutter/flutter`.
 The end-to-end test can be executed by running:
 
 ```
-testing/scenario_app/build_and_run_android_tests.sh
+testing/scenario_app/run_android_tests.sh
 ```
 
 Additional end-to-end instrumented tests can be added to https://github.com/flutter/engine/tree/master/testing/scenario_app/android/app/src/androidTest/java/dev/flutter/scenarios.
@@ -277,7 +277,7 @@ than using the real Flutter framework at `flutter/flutter`.
 The end-to-end test can be executed by running:
 
 ```
-testing/scenario_app/build_and_run_ios_tests.sh
+testing/scenario_app/run_ios_tests.sh
 ```
 
 Additional end-to-end instrumented tests can be added to https://github.com/flutter/engine/tree/master/testing/scenario_app/ios/Scenarios/ScenariosTests.
