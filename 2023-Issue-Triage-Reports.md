@@ -1,3 +1,74 @@
+## 2023-01-27
+
+### Notable issues
+
+- Pubspec.lock is ignored when upgrading to flutter 3.7.0 [#119091](https://github.com/flutter/flutter/issues/119091)
+- [3.7][Android] Animation for modal bottom sheet stops working on some devices [#119094](https://github.com/flutter/flutter/issues/119094)
+
+The following issues might need some attention: 
+- CircularProgessIndicator causes CPU spike [#17793](https://github.com/flutter/flutter/issues/17793)
+- Constant Animation Jank in Simple Flutter App [#103847](https://github.com/flutter/flutter/issues/103847)
+- Linux Desktop: high CPU usage when running an animation [#101591](https://github.com/flutter/flutter/issues/101591)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 165, closed 64 (38.79%).
+
+In total closed 108 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 33.3% |
+| Fixed | 26.9% |
+| Invalid | 32.4% |
+| Solved | 7.4% |
+
+Issues closed due to inactivity:  29
+
+#### Flutter/website
+
+New website issues triaged 7, closed 0 (0%)
+
+In total closed 1 issue during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate | 100% |
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 1, closed 0 (0%)
+
+No issues closed during the week
+
+#### Googleads-mobile-flutter
+
+New googleads issue triaged 7, closed 3 (42.86%)
+
+In total closed 4 issues during the week
+
+| Reason for closing | | 
+| -- | -- |
+| duplicate | 25% |
+| invalid | 50% |
+| solved | 25% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 19, closed 3 (15.79%).
+
+In total closed 17 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 17.65% |
+| invalid | 11.76% |
+| no-response | 47.06% |
+| solution-provided | 5.88% |
+| user issue | 17.65% |
+
 ## 2023-01-20
 
 ### Notable issues
