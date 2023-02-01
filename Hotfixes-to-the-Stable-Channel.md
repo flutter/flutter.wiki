@@ -13,7 +13,7 @@ $ flutter upgrade
 
 ## Flutter 3.7.1 Changes
 
-### [3.7.1](https://github.com/flutter/flutter/releases/tag/3.7.1) (Feb 1, 2022)
+### [3.7.1](https://github.com/flutter/flutter/releases/tag/3.7.1) (Feb 1, 2023)
 This hotfix release addresses the following issues:
 * [flutter/116782](https://github.com/flutter/flutter/issues/116782) - Material 3 Navigation Drawer does not support scrolling or safe areas
 * [flutter/119414](https://github.com/flutter/flutter/issues/119414) - ImageFilter in ListView causes wrong offset on Android and iOS
