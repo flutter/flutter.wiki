@@ -491,7 +491,7 @@ If you come across a bug that is unrelated to desktop app development, remove th
 
 If you come across a bug that is unrelated to the testing infrastructure, remove the `team: infra` label and leave a comment explaining why. That will send it back to triage.
 
-## Go Router and Go Route Builder
+## Go Router and Go Router Builder
 
 * [Go router project](https://github.com/orgs/flutter/projects/17)
 * [Untriaged Go router issue](https://github.com/flutter/flutter/issues?q=is%3Aopen+label%3A%22p%3A+go_router%22+-project%3Aflutter%2F17)
