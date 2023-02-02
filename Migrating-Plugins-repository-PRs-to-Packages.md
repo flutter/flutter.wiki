@@ -1,0 +1,35 @@
+As described in https://flutter.dev/go/flutter-plugins-repo-migration, the flutter/plugins repository is being merged into flutter/packages. Since there is no automatic way to move PRs to another repository, open PRs in flutter/plugins need to be re-created in flutter/packages. There are several possible ways to do this, but the following is our suggested process. These instructions assume a macOS or Linux machine; if you only have access to a Windows machine, please let us know in `#hackers-ecosystem` on Discord, and someone can help with the migration.
+1. Update the local branch corresponding to your PR (in your local clone of flutter/plugins) to the last version of flutter/plugins. For example, if assuming you have a local `main` branch tracking the upstream `main`, and your PR's branch is `my-branch`:
+    ```sh
+    git checkout main
+    git pull
+    git checkout my-branch
+    git merge main
+    ```
+
+    Resolve any conflicts as usual, so that you have a set of changes that apply cleanly to the last `main`.
+2. Create a diff file corresponding to your changes:
+    ```sh
+    git diff main > /tmp/my-branch.patch
+    ```
+3. Ensure that your clone of flutter/**packages** is up to date (or if you don't have one yet, [set one up](https://github.com/flutter/flutter/wiki/Setting-up-the-Packages-development-environment)):
+    ```sh
+    git fetch upstream
+    ```
+4. Create a new branch from the hash where flutter/plugins was first imported into flutter/packages, to ensure that the code matches the base of the patch file you created above. Then make sure your branch is in a clean state with no local changes yet:
+    
+    **(TODO(stuartmorgan): Fill in the hash once the import happens)**
+    ```sh
+    git checkout -b my-branch INSERT_HASH_HERE
+    git status
+    ```
+5. Apply and commit the changes from your patch file. Make sure you are at the root of your flutter/plugins clone when running these commands:
+    ```sh
+    patch -p1 < /tmp/my-branch.patch
+    git add .
+    git commit -m "Recreating PR from flutter/plugins"
+    ```
+6. Push the branch and create a PR as normal. In the PR description, please mention that it was created from a previous PR, and link to the flutter/plugins PR, so that reviewers can easily get to any previous discussion or review.
+    - If you aren't following these steps very shortly after the repository merge, consider syncing it to the latest version of `main` using your normal PR workflow.
+
+The Flutter team will make sure that the right reviewers are transferred over from the original PR (using the link you provided in the PR description) during weekly triage, but you are also welcome to add a comment after creating the PR pinging the original reviewers using @-mentions to let them know that the PR has been migrated.
