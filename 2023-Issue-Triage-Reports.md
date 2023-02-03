@@ -1,3 +1,69 @@
+## 2023-02-03
+
+### Notable issues
+
+- [Engine][3.7] Emojis are not properly rendered [#119536](https://github.com/flutter/flutter/issues/119536)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 233, closed 83 (35.62%).
+
+In total closed 146 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 33.6% |
+| Fixed | 27.4% |
+| Invalid | 29.5% |
+| Solved | 9.6% |
+
+Issues closed due to inactivity:  40
+
+#### Flutter/website
+
+New website issues triaged 5, closed 1 (20%)
+
+In total closed 7 issue during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate | 14.3% |
+| Fixed | 71.4% |
+| Invalid | 14.3% |
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 3, closed 0 (0%)
+
+No issues closed during the week
+
+#### Googleads-mobile-flutter
+
+New googleads issue triaged 1, closed 0 (0%)
+
+In total closed 2 issues during the week
+
+| Reason for closing | | 
+| -- | -- |
+| invalid | 100% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 20, closed 6 (30%).
+
+In total closed 23 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 13.04% |
+| fixed | 8.70% |
+| invalid | 30.43% |
+| no-response | 17.39% |
+| solution-provided | 26.09% |
+| user issue | 4.35% |
+
 ## 2023-01-27
 
 ### Notable issues
