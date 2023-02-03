@@ -81,6 +81,7 @@ Flutter Wiki
 - [[Reduce Flutter engine size with MLGO]]
 - [[Image Codecs in the Flutter Engine]]
 - [[Impeller]]
+- [[Impeller Scene]]
 
 ## Android development
 
