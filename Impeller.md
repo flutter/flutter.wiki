@@ -16,7 +16,7 @@ Overall, Impeller has the following objectives:
 
 ### iOS
 
-Impeller is currently available for preview on iOS on the master channel. Users can enable it by passing `--enable-impeller` to the `flutter run` tool command or by adding the following under the top-level `<dict>` tag in an application's `Info.plist` file:
+Impeller is currently available for preview on iOS. Users can enable it by passing `--enable-impeller` to the `flutter run` tool command or by adding the following under the top-level `<dict>` tag in an application's `Info.plist` file:
 ```
   <key>FLTEnableImpeller</key>
   <true/>
@@ -25,7 +25,7 @@ We are continuing to make improvements to iOS support, and if you encounter any 
 
 ### Android
 
-Android support is under active development, and is not yet ready for preview. On the master channel, it may not be working at tip-of-tree. However, users can get an indication of the direction that we're headed in by experimenting with it in the 3.3 stable release. To enable it on Android, either pass `--enable-impeller` to the `flutter run` tool command or by adding the following to your `AndroidManifest.xml` file under the `<application>` tag:
+Android support is under active development, and is not yet ready for preview. On the `master` channel, it may not be working at tip-of-tree. However, users can get an indication of the direction that we're headed in by experimenting with it in the 3.7 stable release. To enable it on Android, either pass `--enable-impeller` to the `flutter run` tool command or by adding the following to your `AndroidManifest.xml` file under the `<application>` tag:
 ```
   <meta-data
     android:name="io.flutter.embedding.android.EnableImpeller"
@@ -36,7 +36,7 @@ Android support is under active development, and is not yet ready for preview. O
 
 You can track the up-to-date status and future plans of Impeller by following along on the [GitHub project board](https://github.com/orgs/flutter/projects/21). However, here is a summary of recent progress.
 
-While we are increasingly confident that Impeller on iOS will meet the rendering needs of nearly all existing Flutter apps, as of the 3.7 beta release, Impeller on iOS supports all but a few features. The remaining gaps are as follows:
+We are increasingly confident that Impeller on iOS will meet the rendering needs of nearly all existing Flutter apps. As of the 3.7 release, Impeller on iOS supports all but a few features. The remaining gaps are as follows:
 * Setting `Paint.isAntiAlias` to `false` is not yet implemented ([docs](https://api.flutter.dev/flutter/dart-ui/Paint/isAntiAlias.html)). ([#104721](https://github.com/flutter/flutter/issues/104721))
 * Setting `Paint.invertColors` to `true` is not yet implemented ([docs](https://api.flutter.dev/flutter/dart-ui/Paint/invertColors.html)). ([#109739](https://github.com/flutter/flutter/issues/109739))
 * Support for the `focal` argument to `Gradient.radial` is not yet implemented ([docs](https://api.flutter.dev/flutter/dart-ui/Gradient/Gradient.radial.html)). ([#113110](https://github.com/flutter/flutter/issues/113110))
