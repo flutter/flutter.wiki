@@ -384,11 +384,18 @@ PRs with the `waiting customer response` label for more than 3 weeks are closed 
 
 ## Web
 
-* [Primary Triage Link](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-web+-label%3A%22waiting+for+customer+response%22+-label%3A%22waiting+for+PR+to+land+%28fixed%29%22+-label%3Atool+-label%3A%22assigned+for+triage%22+-label%3A%22dependency%3A+dart%22+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3AP6+no%3Aassignee)
-* [Web PRs](https://github.com/flutter/flutter/pulls?q=is%3Aopen+is%3Apr+label%3A"platform-web"+sort%3Aupdated-asc)
-* [P0 bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22platform-web%22+sort%3Aupdated-asc+label%3A%22P0%22)
-* [P1 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"platform-web"+sort%3Aupdated-asc+label%3A%22P1%22)
-* [P2 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"platform-web"+sort%3Aupdated-asc+label%3A%22P2%22)
+* Open the [Primary Triage Link](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-web+-label%3A%22waiting+for+customer+response%22+-label%3A%22waiting+for+PR+to+land+%28fixed%29%22+-label%3Atool+-label%3A%22assigned+for+triage%22+-label%3A%22dependency%3A+dart%22+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3AP6+no%3Aassignee) then for each issue take one of the following actions:
+  * Add a priority
+  * Redirect to another team (either by relabeling it, or by adding one of the `dependency: *` labels)
+  * Deduplicate with another issue
+  * Close it
+  * Assigned to someone, and also make it a P0-P3 to indicate "we're actively working on it" (P4-P6 signal "we may work on these in the future")
+  * Assign to someone and add the `assigned for triage` label. The assignee is expected to perform one of the above after the current meeting but before the next meeting.
+* Find a reviewer for open [web PRs](https://github.com/flutter/flutter/pulls?q=is%3Aopen+is%3Apr+label%3A"platform-web"+sort%3Aupdated-asc)
+* Review all "stop everything you're doing and fix this" issues and do your best to find an owner:
+  * [P0 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22platform-web%22+sort%3Aupdated-asc+label%3A%22P0%22)
+  * [P1 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"platform-web"+sort%3Aupdated-asc+label%3A%22P1%22)
+  * [P2 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"platform-web"+sort%3Aupdated-asc+label%3A%22P2%22)
 * [Flakes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"platform-web"+sort%3Aupdated-asc+label%3A%22team%3A+flakes%22)
 * [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"platform-web"+sort%3Aupdated-asc+label%3A%22severe%3A+regression%22)
 * [Crash bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"platform-web"+sort%3Aupdated-asc+label%3A%22severe%3A+crash%22)
