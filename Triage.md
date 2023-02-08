@@ -352,7 +352,7 @@ If time allows:
 * [Popular bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Areactions-%2B1-desc+-label%3A%22new+feature%22+-label%3A%22severe%3A+new+feature%22) (look at the top 10ish)
 * [Popular feature requests](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Areactions-%2B1-desc+label%3A%22new+feature%22) (look at the top 10ish)
 
-## Flutter CLI Tool (flutter_tools)
+## Tool
 
 Flutter CLI tool issue triage happens weekly. In order, triage open issues with the label:
 
