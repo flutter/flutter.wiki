@@ -352,24 +352,35 @@ If time allows:
 * [Popular bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Areactions-%2B1-desc+-label%3A%22new+feature%22+-label%3A%22severe%3A+new+feature%22) (look at the top 10ish)
 * [Popular feature requests](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Areactions-%2B1-desc+label%3A%22new+feature%22) (look at the top 10ish)
 
-## Tool
+## Flutter CLI Tool (flutter_tools)
 
-* [Tool PRs](https://github.com/flutter/flutter/pulls?q=is%3Aopen+is%3Apr+label%3Atool+sort%3Aupdated-asc)
-* [P0 bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Atool+label%3A%22P0%22)
-* [P1 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Atool+sort%3Aupdated-asc+label%3A%22P1%22)
-* [P2 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Atool+sort%3Aupdated-asc+label%3A%22P2%22)
-* [Issues missing component](https://github.com/flutter/flutter/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+in%3Atitle+label%3Atool+-project%3Aflutter%2Fflutter%2F84+-project%3Aflutter%2Fflutter%2F85+-project%3Aflutter%2Fflutter%2F86+-project%3Aflutter%2Fflutter%2F87+-project%3Aflutter%2Fflutter%2F88+-project%3Aflutter%2Fflutter%2F89+-project%3Aflutter%2Fflutter%2F90+-project%3Aflutter%2Fflutter%2F91+-project%3Aflutter%2Fflutter%2F92+-project%3Aflutter%2Fflutter%2F93+-project%3Aflutter%2Fflutter%2F94+-project%3Aflutter%2Fflutter%2F95+-project%3Aflutter%2Fflutter%2F96+-project%3Aflutter%2Fflutter%2F97+-project%3Aflutter%2Fflutter%2F98+-project%3Aflutter%2Fflutter%2F99+-project%3Aflutter%2Fflutter%2F100+-project%3Aflutter%2Fflutter%2F101++-project%3Aflutter%2Fflutter%2F102+-project%3Aflutter%2Fflutter%2F103+-project%3Aflutter%2Fflutter%2F104+-project%3Aflutter%2Fflutter%2F105+-project%3Aflutter%2Fflutter%2F106+-project%3Aflutter%2Fflutter%2F107+-project%3Aflutter%2Fflutter%2F108+-project%3Aflutter%2Fflutter%2F109)
-* [Flakes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Atool+sort%3Aupdated-asc+label%3A%22team%3A+flakes%22)
-* [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Atool+sort%3Aupdated-asc+label%3A%22severe%3A+regression%22)
-* [Crash bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Atool+sort%3Aupdated-asc+label%3A%22severe%3A+crash%22), especially [fatal crashes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Atool+sort%3Aupdated-asc+label%3A%22severe%3A+crash%22+label%3A%22severe%3A+fatal+crash%22)
-* [Crowd issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+label%3A%22customer%3A+crowd%22+label%3Atool)
-* Consider issues with the [annoyance](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Atool+label%3A%22a%3A+annoyance%22+sort%3Aupdated-asc) and [quality](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Atool+label%3A%22a%3A+quality%22+sort%3Aupdated-asc) labels
-* Glance at the [Recent issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Atool+sort%3Acreated-desc) (to see if any unexpected trends show up)
-* [Popular issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Atool+sort%3Areactions-%2B1-desc+-label%3A%22new+feature%22+-label%3A%22severe%3A+new+feature%22) (look at the top 10ish)
-* [Popular feature requests](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Atool+sort%3Areactions-%2B1-desc+label%3A%22new+feature%22) (look at the top 10ish)
-* If you get this far, triage [all the other tool issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Atool+sort%3Aupdated-asc)
+Flutter CLI tool issue triage happens weekly. In order, triage open issues with the label:
 
-If you come across a bug that is unrelated to the tool, remove the `tool` label and leave a comment explaining why. That will send it back to triage.
+- [P0](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Atool+label%3Ap0)
+- [P1](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Atool+label%3Ap1)
+- [P2](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Ap2+label%3Atool+)
+- [reproducible issues](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Atool++sort%3Acreated-desc+label%3A%22has+reproducible+steps%22++-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3AP6)
+- [P3](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Atool+label%3Ap3)
+- [Popular issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Atool+sort%3Areactions-%2B1-desc+-label%3A%22new+feature%22+-label%3A%22severe%3A+new+feature%22) (look at the top 10ish)
+- [Popular feature requests](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Atool+sort%3Areactions-%2B1-desc+label%3A%22new+feature%22) (look at the top 10ish)
+- [unprioritized issues](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Atool+-label%3A%22has+reproducible+steps%22+sort%3Acreated-desc+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3AP6+)
+
+For each group of issues:
+
+- If an issue is completely unrelated to any tool code (for example, is a bug upstream in pub) find or file an upstream issue, link to that issue on the Flutter issue.
+- If the issue belongs to another domain (for example platform-web or platform-dart) ensure it has the correct label
+- Ensure it is assigned (if it is P3 or higher)
+- If the issue has not been updated [within a week](https://github.com/flutter/flutter/wiki/Issue-hygiene), ask the assignee on the issue for an update.
+- If the issue is blocked by something else, ensure that an issue is filed and an appropriate owner is aware of the blocker.
+
+PR review also happens weekly. The query used is https://github.com/flutter/flutter/pulls?q=is%3Aopen+is%3Apr+label%3Atool+sort%3Aupdated-asc+-is%3Adraft (open PRs with the `tool` label that are not marked drafts). For each PR, the team will ensure (in order):
+
+- its author has signed the CLA
+- CI tests are passing
+- any changed behavior is tested
+- a reviewer is assigned
+
+PRs with the `waiting customer response` label for more than 3 weeks are closed with a message that they are welcome to re-open and address feedback.
 
 ## Web
 
