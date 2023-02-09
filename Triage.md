@@ -517,7 +517,7 @@ If you come across a bug that is unrelated to the testing infrastructure, remove
 * [Package PRs](https://github.com/flutter/packages/pulls)
 
 ## News Toolkit
-Flutter News Toolkit (flutter.dev/news)is an application template for news and content application. It contains pre-built modules such as user onboarding, push notifications, content feeds/pages, ads integration, subscription, search, etc. Developers can use these pre-built modules out of the box, or modify/swap any components as needed. The Flutter News Toolkit aims to significantly reduce the amount of development time required to build a news or content application. 
+The Flutter News Toolkit (flutter.dev/news)is an application template for news and content application. It contains pre-built modules such as user onboarding, push notifications, content feeds/pages, ads integration, subscription, search, etc. Developers can use these pre-built modules out of the box, or modify/swap any components as needed. The Flutter News Toolkit aims to significantly reduce the amount of development time required to build a news or content application. 
 
 * [All Flutter News Toolkit issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Anews_toolkit+sort%3Aupdated-desc)
 
