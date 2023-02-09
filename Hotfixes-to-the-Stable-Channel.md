@@ -13,6 +13,13 @@ $ flutter upgrade
 
 ## Flutter 3.7 Changes
 
+### [3.7.3](https://github.com/flutter/flutter/releases/tag/3.7.3) (Feb 09, 2023)
+This hotfix release addresses the following issues:
+* [flutter/119507](https://github.com/flutter/flutter/issues/119507) - Appbundle size increase of 90mb with flutter 3.7.0 without any change.
+* [flutter/119289](https://github.com/flutter/flutter/issues/119289) - [Impeller] ImageFilter.blur Edge sampling issue.
+* [flutter/119950](https://github.com/flutter/flutter/issues/119950) - [Impeller] improve blur performance for Android and iPad Pro.
+* [flutter/119190](https://github.com/flutter/flutter/pull/119190) - Fix lexer issue where select/plural/other/underscores cannot be in identifier names.
+
 ### [3.7.2](https://github.com/flutter/flutter/releases/tag/3.7.2) (Feb 8, 2023)
 This hotfix release addresses the following issues:
 * [flutter/119881](https://github.com/flutter/flutter/issues/119881) - Application performance decreases when using emulated dashed lines through impeller.
