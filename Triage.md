@@ -544,9 +544,17 @@ If you come across a bug that is unrelated to the testing infrastructure, remove
 ## News Toolkit
 The Flutter News Toolkit (flutter.dev/news)is an application template for news and content application. It contains pre-built modules such as user onboarding, push notifications, content feeds/pages, ads integration, subscription, search, etc. Developers can use these pre-built modules out of the box, or modify/swap any components as needed. The Flutter News Toolkit aims to significantly reduce the amount of development time required to build a news or content application. 
 
-* [All Flutter News Toolkit issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Anews_toolkit+sort%3Aupdated-desc)
+Issues related to the Flutter News Toolkit are triaged when the `news_toolkit` label is applied. Area PM and Google professional services team will triage all labeled issues on a weekly basis. 
 
-Issues will be triaged by area PM and Google professional services team on a weekly basis. 
+* Deduplicate with open issues.
+* If it is high priority, make it a P0-P3, or comment and direct to the appropriate team to request it be prioritized.
+* If you come across a bug that is unrelated to the Flutter News Toolkit, remove the `news_toolkit` label and leave a comment explaining why. That will send it back to triage.
+
+* [All Flutter News Toolkit issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Anews_toolkit+sort%3Aupdated-desc)
+* [P0 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Anews_toolkit+sort%3Aupdated-desc+label%3A%22P0%22)
+* [P1 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Anews_toolkit+sort%3Aupdated-desc+label%3A%22P1%22)
+* [P2 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Anews_toolkit+sort%3Aupdated-desc+label%3A%22P2%22)
+* [P3 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Anews_toolkit+sort%3Aupdated-desc+label%3A%22P3%22)
 
 ## Adding a new team
 
