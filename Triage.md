@@ -407,6 +407,11 @@ PRs with the `waiting customer response` label for more than 3 weeks are closed 
 
 If you come across a bug that is unrelated to the Web backend, remove the `platform-web` label and leave a comment explaining why. That will send it back to triage.
 
+Web issue triage is covered by two meetings. Urgent P0-P2 issues discussed at the team weekly. Everything else at a dedicated triage meeting. To reduce the amount of time people spend in meetings two optimizations are used:
+
+* Issues labeled with `a: debugging` are looked at prior to the triage meeting and if that queue is empty the Dart team is notified so they don't need to attend.
+* Frequently some team members volunteer to triage issues outside the triage meeting. If there are no issues in the queue the meeting is canceled.
+
 ## Android
 
 * [P0 bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-android+sort%3Aupdated-asc+label%3A%22P0%22)
