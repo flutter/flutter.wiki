@@ -38,12 +38,12 @@ This hotfix release addresses the following issues:
 This hotfix release addresses the following issues:
 * [flutter/116782](https://github.com/flutter/flutter/issues/116782) - Material 3 Navigation Drawer does not support scrolling or safe areas
 * [flutter/119414](https://github.com/flutter/flutter/issues/119414) - ImageFilter in ListView causes wrong offset on Android and iOS
-* [flutter/119181](https://github.com/flutter/flutter/issues/119181) - CastError when running flutter pub get
-* [flutter/118613](https://github.com/flutter/flutter/issues/118613) - Fonts are blurry when rendering on iOS
-* [flutter/118945](https://github.com/flutter/flutter/issues/118945) - Objects with large stroke width not drawn correctly on iOS
-* [flutter/117428](https://github.com/flutter/flutter/issues/117428) - Text is transformed incorrectly on iOS
-* [flutter/119072](https://github.com/flutter/flutter/issues/119072) - Draw calls could be improperly culled
-* [flutter/118847](https://github.com/flutter/flutter/issues/118847) - Float samplers can get re-ordered compared to SkSL
+* [flutter/119181](https://github.com/flutter/flutter/issues/119181) - CastError when running `flutter pub get`
+* [flutter/118613](https://github.com/flutter/flutter/issues/118613) - [Impeller] Fonts are blurry when rendering on iOS
+* [flutter/118945](https://github.com/flutter/flutter/issues/118945) - [Impeller] Objects with large stroke width not drawn correctly on iOS
+* [flutter/117428](https://github.com/flutter/flutter/issues/117428) - [Impeller] Text is transformed incorrectly on iOS
+* [flutter/119072](https://github.com/flutter/flutter/issues/119072) - [Impeller] Draw calls could be improperly culled
+* [flutter/118847](https://github.com/flutter/flutter/issues/118847) - [Impeller] Float samplers can get re-ordered compared to SkSL
 * [flutter/119014](https://github.com/flutter/flutter/issues/119014) - Replace iPhone 6s with iPhone 11 as flutter test devices
 
 ### [3.7.0](https://github.com/flutter/flutter/releases/tag/3.7.0) (Jan 24, 2023)
