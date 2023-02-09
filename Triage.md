@@ -546,9 +546,8 @@ The Flutter News Toolkit (flutter.dev/news)is an application template for news a
 
 Issues related to the Flutter News Toolkit are triaged when the `news_toolkit` label is applied. Area PM and Google professional services team will triage all labeled issues on a weekly basis. 
 
-* Deduplicate with open issues.
-* If it is high priority, make it a P0-P3, or comment and direct to the appropriate team to request it be prioritized.
-* If you come across a bug that is unrelated to the Flutter News Toolkit, remove the `news_toolkit` label and leave a comment explaining why. That will send it back to triage.
+If it is high priority, make it a P0-P3, or comment and direct to the appropriate team to request it be prioritized.
+If you come across a bug that is unrelated to the Flutter News Toolkit, remove the `news_toolkit` label and leave a comment explaining why. That will send it back to triage.
 
 * [All Flutter News Toolkit issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Anews_toolkit+sort%3Aupdated-desc)
 * [P0 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Anews_toolkit+sort%3Aupdated-desc+label%3A%22P0%22)
