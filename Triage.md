@@ -430,10 +430,30 @@ Web issue triage is covered by two meetings. Urgent P0-P2 issues discussed at th
 
 ## iOS
 
-* Apple's https://developer.apple.com/news/ page, for updates that might affect us.
-* [iOS P0](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22P0%22+label%3A%22platform-ios%22)
-* [iOS P1](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22platform-ios%22+label%3A%22P1%22)
-* [iOS P2](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22platform-ios%22+label%3A%22P2%22+-label%3A%22a%3A+platform-views%22+)
+iOS issues are triaged when the `platform-ios` label is applied.
+
+* Add or remove labels as needed.
+* Deduplicate with open issues.
+* If it is high priority, make it a P0-P3 and add an assignee, or comment and direct to the appropriate
+team to request it be prioritized.
+
+P4-P6 priority labels are not added as a part of iOS triage.  Most iOS issues are triaged by other teams
+(tool, engine, framework, or ecosystem teams).
+
+Apple's https://developer.apple.com/news is periodically checked for updates that might affect us.
+
+PRs are reviewed weekly across the framework, plugins, and engine repositories.
+
+* [iOS Framework PRs](https://github.com/flutter/flutter/pulls?q=is%3Aopen+is%3Apr+label%3Aplatform-ios+sort%3Acreated-asc+-is%3Adraft)
+* [iOS Plugins PRs](https://github.com/flutter/plugins/pulls?q=is%3Aopen+is%3Apr+label%3Aplatform-ios+sort%3Acreated-asc+-is%3Adraft)
+* [iOS Engine PRs](https://github.com/flutter/engine/pulls?q=is%3Aopen+is%3Apr+label%3Aplatform-ios+sort%3Acreated-asc+-is%3Adraft)
+
+For each PR, the team ensures:
+
+* Reviewers have been assigned.
+* The issue has been updated by a reviewer or the author within the last week. If not, comment to
+tag the person the PR is waiting on to remind them to update or review the PR.
+* If not already addressed, add comments about failing CI tests and suggestions for how to fix them.
 
 ### Cupertino (also covered under Design Languages)
 
