@@ -73,11 +73,11 @@ Some labels are used to track the flow of issues from the time they're filed unt
 Label the issue based on what area of the project the bug relates to:
 
 <!--ALL-LABELS-->
-- If it's a bug with the underlying engine, add `engine`  and optionally one of the bugs with the "e:" prefix.
-- If it's a bug with the Flutter framework, add `framework` and optionally one of the bugs with the "f:" prefix, especially:
+- If it's a bug with the underlying engine, add `engine`  and optionally one of the labels with the "e:" prefix.
+- If it's a bug with the Flutter framework, add `framework` and optionally one of the labels with the "f:" prefix, especially:
    - If it's specific to Material widgets, include the `f: material` label.
    - If it's specific to iOS widgets, include the `f: cupertino` label.
-- If it's a bug with plugins, add `plugin` and optionally one of the labels with the "p:" prefix.
+- If it's a bug with a first-party package (including plugin packages), add `package` and the relevant label with the "p:" prefix.
 - If it's a bug with packages, add `package` and optionally one of the labels with the "p:" prefix.
 - If it's a bug with the "flutter" tool, add `tool` and optionally one of the labels with the "t:" prefix.
 - If it's specific to writing desktop Windows, macOS, Linux, or Web apps with Flutter, add the `a: desktop` label.
