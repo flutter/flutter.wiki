@@ -13,26 +13,26 @@ $ flutter upgrade
 
 ## Flutter 3.7 Changes
 
-### [3.7.3](https://github.com/flutter/flutter/releases/tag/3.7.3) (Feb 09, 2023)
+### [3.7.3](https://github.com/flutter/flutter/releases/tag/3.7.3) (Feb 9, 2023)
 This hotfix release addresses the following issues:
-* [flutter/119507](https://github.com/flutter/flutter/issues/119507) - Appbundle size increase of 90mb with flutter 3.7.0 without any change.
+* [flutter/119507](https://github.com/flutter/flutter/issues/119507) - Asset inclusion regression can cause unexpected app bundle size increase
 * [flutter/119289](https://github.com/flutter/flutter/issues/119289) - [Impeller] ImageFilter.blur Edge sampling issue.
-* [flutter/119950](https://github.com/flutter/flutter/issues/119950) - [Impeller] improve blur performance for Android and iPad Pro.
+* [flutter/119950](https://github.com/flutter/flutter/issues/119950) - [Impeller] Improve blur performance for Android and iPad Pro.
 * [flutter/119190](https://github.com/flutter/flutter/pull/119190) - Fix lexer issue where select/plural/other/underscores cannot be in identifier names.
 
 ### [3.7.2](https://github.com/flutter/flutter/releases/tag/3.7.2) (Feb 8, 2023)
 This hotfix release addresses the following issues:
-* [flutter/119881](https://github.com/flutter/flutter/issues/119881) - Application performance decreases when using emulated dashed lines through impeller.
-* [flutter/119245](https://github.com/flutter/flutter/issues/119245) - Application crashes due to invalid textures when using impeller.
-* [flutter/119489](https://github.com/flutter/flutter/issues/119489) - Text glyphs render incorrectly on different font weights when using impeller.
-* [flutter/103847](https://github.com/flutter/flutter/issues/103847) - iOS apps experience jank on some iPhone models.
+* [flutter/119881](https://github.com/flutter/flutter/issues/119881) - [Impeller] App performance decreases when using emulated dashed lines.
+* [flutter/119245](https://github.com/flutter/flutter/issues/119245) - [Impeller] App crashes due to invalid textures when using impeller.
+* [flutter/119489](https://github.com/flutter/flutter/issues/119489) - [Impeller] Text glyphs render incorrectly on different font weights
+* [flutter/103847](https://github.com/flutter/flutter/issues/103847) - Fix animation jank on some iPhone models.
 * [flutter/119593](https://github.com/flutter/flutter/issues/119593) - Localization files fail to generate when `FLUTTER_STORAGE_BASE_URL` is overridden.
 * [flutter/119084](https://github.com/flutter/flutter/issues/119084) - When requesting to evaluate multiple expressions while debugging Flutter web apps, tooling fails before finishing operations.
 * [flutter/119261](https://github.com/flutter/flutter/issues/119261) - Flutter tool crashes when attempting to update the artifact cache.
-* [flutter/117420](https://github.com/flutter/flutter/issues/117420) - Ink ripple is rendered incorrectly inside of the `NavigationBar` widget when using Material3.
-* [dart/50622](https://github.com/dart-lang/sdk/issues/50622) - VM crashes when mixing the use of double and float calculations in debug/jit configuration.
-* [dart/119220](https://github.com/flutter/flutter/issues/119220) - Compiler crashes when attempting to inline a method with lots of optional parameters with distinct default values. 
-* [dart/51087](https://github.com/dart-lang/sdk/issues/51087) - `part_of_different_library` error is encountered when using `PackageBuildWorkspace`.
+* [flutter/117420](https://github.com/flutter/flutter/issues/117420) - Ink ripple is rendered incorrectly inside of the `NavigationBar` widget when using Material 3.
+* [dart/50622](https://github.com/dart-lang/sdk/issues/50622) - VM crashes when mixing the use of double and float calculations in debug/JIT configuration.
+* [flutter/119220](https://github.com/flutter/flutter/issues/119220) - Compiler may crash when attempting to inline a method with lots of optional parameters with distinct default values. 
+* [dart/51087](https://github.com/dart-lang/sdk/issues/51087) - `part_of_different_library` error may be encountered when using `PackageBuildWorkspace`.
 
 ### [3.7.1](https://github.com/flutter/flutter/releases/tag/3.7.1) (Feb 1, 2023)
 This hotfix release addresses the following issues:
