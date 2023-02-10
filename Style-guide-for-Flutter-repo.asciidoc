@@ -1616,6 +1616,8 @@ Use a block (with braces) when a body would wrap onto more than one line (as opp
 
 ### Separate the 'if' expression from its statement
 
+(This is enforced by the `always_put_control_body_on_new_line` and `curly_braces_in_flow_control_structures` lints.)
+
 Don't put the statement part of an 'if' statement on the same line as
 the expression, even if it is short. (Doing so makes it unobvious that
 there is relevant code there. This is especially important for early
