@@ -40,7 +40,8 @@ We are increasingly confident that Impeller on iOS will meet the rendering needs
 * Setting `Paint.isAntiAlias` to `false` is not yet implemented ([docs](https://api.flutter.dev/flutter/dart-ui/Paint/isAntiAlias.html)). ([#104721](https://github.com/flutter/flutter/issues/104721))
 * Setting `Paint.invertColors` to `true` is not yet implemented ([docs](https://api.flutter.dev/flutter/dart-ui/Paint/invertColors.html)). ([#109739](https://github.com/flutter/flutter/issues/109739))
 * Support for the `focal` argument to `Gradient.radial` is not yet implemented ([docs](https://api.flutter.dev/flutter/dart-ui/Gradient/Gradient.radial.html)). ([#113110](https://github.com/flutter/flutter/issues/113110))
-* Support for the `blendMode` argument to `Canvas.drawVertices` and `Canvas.drawAtlas` is not yet implemented ([docs](https://api.flutter.dev/flutter/dart-ui/Canvas/drawVertices.html)). ([#108047](https://github.com/flutter/flutter/issues/108047))
+* ~~Support for the `blendMode` argument to `Canvas.drawVertices` and `Canvas.drawAtlas` is not yet implemented ([docs](https://api.flutter.dev/flutter/dart-ui/Canvas/drawVertices.html)). ([#108047](https://github.com/flutter/flutter/issues/108047))~~
+  * Fixed but not yet in stable.
 * Support for the `textureCoordinates` argument to the `Vertices` constructor is not yet implemented ([docs](https://api.flutter.dev/flutter/dart-ui/Vertices-class.html)). ([#109956](https://github.com/flutter/flutter/issues/109956))
 
 We expect to close these gaps over the coming months. Users may also notice minor visual differences in rendering between Skia and Impeller. These minor differences may or may not be bugs, so please don’t hesitate to file issues.
