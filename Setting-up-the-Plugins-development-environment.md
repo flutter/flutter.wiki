@@ -24,13 +24,10 @@
 ## Setting up tools
 
 There are scripts for many common tasks (testing, formatting, etc.) that will likely be useful in preparing a PR.
-See [the tools README](https://github.com/flutter/plugins/blob/main/script/tool/README.md) for more details.
+See [the tools README](https://github.com/flutter/packages/blob/main/script/tool/README.md) for more details.
 
-flutter/plugins uses the in-repository copy of the tool, not the published copy.
-Set it up by running the following from the root of the repository:
+The flutter/plugins repository uses the published copy of the tools.
+Set it up by running the following:
 ```bash
-cd ./script/tool && dart pub get && cd ../../
+dart pub global activate flutter_plugin_tools
 ```
-
-(Using the published version will also work in most cases, but may not always match what the
-automated tests do.)
