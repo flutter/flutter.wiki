@@ -4,7 +4,7 @@ This page covers additional information that is specific to contributing to flut
 
 Most changes need version and CHANGELOG changes; see below for details.
 
-In most cases, the easiest way to create them is to use [the `update-release-info` repository command](https://github.com/flutter/plugins/blob/main/script/tool/README.md#update-changelog-and-version). If you are adding a feature, use `--version=minor`, otherwise `--version=minimal` will almost always do the right thing. (You may also need to pass `--base-sha=<your branch point>` to ensure that it finds the right diffs. For example, `--base-sha=main` if you created your branch from `main` and haven't updated `main` since branching.)
+In most cases, the easiest way to create them is to use [the `update-release-info` repository command](https://github.com/flutter/packages/blob/main/script/tool/README.md#update-changelog-and-version). If you are adding a feature, use `--version=minor`, otherwise `--version=minimal` will almost always do the right thing. (You may also need to pass `--base-sha=<your branch point>` to ensure that it finds the right diffs. For example, `--base-sha=main` if you created your branch from `main` and haven't updated `main` since branching.)
 
 ### Version
 
@@ -148,7 +148,7 @@ Many of the plugins in flutter/plugins are [federated](https://flutter.dev/docs/
 
 We are investigating ways to streamline this, but currently the process for a multi-package PR is:
 
-1. Create a PR that has all the changes, and update the pubspec.yamls to have path-based dependency overrides. This can be done with the [plugin repo tool](https://github.com/flutter/plugins/blob/master/script/tool/README.md)'s `make-deps-path-based` command, targeting any dependency packages changed in the PR. For instance, for an Android-specific change to `video_player` that required platform interface changes as well:
+1. Create a PR that has all the changes, and update the pubspec.yamls to have path-based dependency overrides. This can be done with the [plugin repo tool](https://github.com/flutter/packages/blob/master/script/tool/README.md)'s `make-deps-path-based` command, targeting any dependency packages changed in the PR. For instance, for an Android-specific change to `video_player` that required platform interface changes as well:
     ```
     $ dart script/tool/bin/flutter_plugin_tools.dart make-deps-path-based --target-dependencies=video_player_platform_interface,video_player_android
     ```
@@ -289,7 +289,7 @@ If a code block has a `<?code-excerpt ...?>` tag just before it, it is already u
 1. Update the code in that file.
     - If you are fixing a bug, add unit tests or widget tests for the change.
 1. Close the project in VS Code if you have it open to avoid [failures when running the next step](https://github.com/flutter/flutter/issues/107180).
-1. Run the `update-excerpts` [repository tool command](https://github.com/flutter/plugins/blob/main/script/tool/README.md#update-readmemd-from-example-sources), which will update `README.md`.
+1. Run the `update-excerpts` [repository tool command](https://github.com/flutter/packages/blob/main/script/tool/README.md#update-readmemd-from-example-sources), which will update `README.md`.
 
 ### Add or converting a code block
 
