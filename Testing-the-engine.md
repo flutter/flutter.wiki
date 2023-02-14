@@ -317,6 +317,9 @@ and [Ninja](https://ninja-build.org/) build systems to use a version of the Dart
 SDK specified in the `DEPS` file to create a `sky_engine` Dart package. Then it
 compiles and runs each `_test.dart` file under `testing/dart`.
 
+To debug the test, open `src/out/ios_debug_sim_unopt/scenario_app/Scenarios.xcodeproj` in 
+Xcode and hit CMD+U. 
+
 Dart unit tests are executed during pre-submit on our CI system when submitting
 PRs to the `flutter/engine` repository.
 
