@@ -33,10 +33,10 @@ Because of the complexities of having native code, plugins have many more types 
 
 These can be run like any other Flutter unit tests, either from your preferred Flutter IDE, or using `flutter test`. The one exception is unit tests for `*_web` packages, which must be run with `flutter test --platform=chrome`.
 
-You can also run them via the repository tooling:
+You can also run them via the [repository tools `drive-examples` command](https://github.com/flutter/packages/blob/main/script/tool/README.md):
 
 ```sh
-dart run ./script/tool/bin/flutter_plugin_tools.dart drive-examples --packages=<name_of_plugin>
+dart pub global run flutter_plugin_tools drive-examples --packages=<name_of_plugin>
 ```
 
 ### Integration tests
@@ -48,11 +48,11 @@ cd example
 flutter drive --driver test_driver/integration_test.dart --target integration_test/<name_of_test_file>.dart
 ```
 
-(optionally including a `-d <device>` flag to select the target device), or use the [plugin tools `drive-examples` command](https://github.com/flutter/plugins/tree/master/script/tool#readme)
+(optionally including a `-d <device>` flag to select the target device), or use the [repository tools `drive-examples` command](https://github.com/flutter/packages/blob/main/script/tool/README.md)
 from the root of the repository:
 
 ```sh
-dart run ./script/tool/bin/flutter_plugin_tools.dart drive-examples --packages=<name_of_plugin> --<platform>
+dart pub global run flutter_plugin_tools drive-examples --packages=<name_of_plugin> --<platform>
 ```
 
 To run integration tests as instrumentation tests on a local Android device:
@@ -65,15 +65,15 @@ cd android && ./gradlew -Ptarget=$(pwd)/../test_driver/<name_of_plugin>_test.dar
 
 ### Native tests
 
-From a terminal (while at the repository root), use the [plugin tools `native-test` command](https://github.com/flutter/plugins/tree/master/script/tool#readme). Examples:
+From a terminal (while at the repository root), use the [repository tools `native-test` command](https://github.com/flutter/packages/blob/main/script/tool/README.md). Examples:
 
 ```sh
 # Unit and integration (UI) tests, multiple platforms
-dart run ./script/tool/bin/flutter_plugin_tools.dart native-test --android --ios --packages=<some_plugin_name>
+dart pub global run flutter_plugin_tools native-test --android --ios --packages=<some_plugin_name>
 # iOS, integration tests only
-dart run ./script/tool/bin/flutter_plugin_tools.dart native-test --ios --no-unit --packages=<some_plugin_name>
+dart pub global run flutter_plugin_tools native-test --ios --no-unit --packages=<some_plugin_name>
 # Android, unit tests only
-dart run ./script/tool/bin/flutter_plugin_tools.dart native-test --android --no-integration --packages=<some_plugin_name>
+dart pub global run flutter_plugin_tools native-test --android --no-integration --packages=<some_plugin_name>
 ```
 
 It's also possible to run them from native IDEs:
@@ -107,7 +107,7 @@ chromedriver --port=4444
 4. Run tests:
     * **All:** from the root `plugins` directory, run:
     ```sh
-    dart ./script/tool/bin/flutter_plugin_tools.dart drive-examples --packages=<plugin_name>/<plugin_name_web> --web
+    dart pub global run flutter_plugin_tools drive-examples --packages=<plugin_name>/<plugin_name_web> --web
     ``` 
     * **One:** `cd` into the `example` directory of the package, then run:
     ```sh
