@@ -13,17 +13,17 @@ The following diagram gives an overview of the pieces that make up a regular Flu
 * Implements business logic.
 * Owned by app developer.
 
-#### Framework
+#### Framework ([source code](https://github.com/flutter/flutter/tree/master/packages/flutter/lib))
 * Provides higher-level API to build high-quality apps (e.g. widgets, hit-testing, gesture detection, accessibility, text input, etc.).
 * Composites the app's widget tree into a scene.
 
-#### Engine
+#### Engine ([source code](https://github.com/flutter/engine/tree/main/shell/common))
 * Responsible for rasterizing composited scenes.
 * Provides low-level implementation of Flutter's core APIs (e.g. graphics, text layout, Dart runtime, etc.).
 * Exposes its functionality via its **dart:ui API** to the framework.
 * Integrates with a specific platform via the Engine's **Embedder API**.
 
-#### Embedder
+#### Embedder ([source code](https://github.com/flutter/engine/tree/main/shell/platform))
 * Coordinates with the underlying operating system for access to services like rendering surfaces, accessibility, and input.
 * Manages the event loop.
 * Exposes **platform-specific API** to integrate the Embedder into apps.
