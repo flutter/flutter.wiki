@@ -40,3 +40,7 @@ These are packages that predate the federated model and have not had web or desk
 # flutter/packages
 
 Most packages are located in `packages`. A few which are derived heavily from third-party code are instead in `third_party/packages/`.
+
+## Tools
+
+`script/tool/` contains the tooling used to manage tasks across all packages in flutter/packages and flutter/plugins. See [its README](https://github.com/flutter/packages/blob/main/script/tool/README.md) for more information.
