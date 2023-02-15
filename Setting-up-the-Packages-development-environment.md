@@ -23,7 +23,7 @@
 ## Setting up tools
 
 There are scripts for many common tasks (testing, formatting, etc.) that will likely be useful in preparing a PR.
-See [the tools README](https://github.com/flutter/packages/blob/master/script/tool/README.md) for more details.
+See [the tools README](https://github.com/flutter/packages/blob/main/script/tool/README.md) for more details.
 
 flutter/packages uses the in-repository copy of the tool, not the published copy.
 Set it up by running the following from the root of the repository:
