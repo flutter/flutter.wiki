@@ -78,7 +78,7 @@ The UI task runner is where the engine executes all Dart code for the root isola
 * The root isolate has to tell the engine that a frame needs to be rendered.
 * The engine will ask the platform that it should be notified on the next vsync.
 * The platform waits for the next vsync.
-* On vsync, the engine will wake up the Dart code and [perform the following](https://docs.flutter.io/flutter/widgets/WidgetsBinding/drawFrame.html):
+* On vsync, the engine will wake up the Dart code and [perform the following](https://api.flutter.dev/flutter/widgets/WidgetsBinding/drawFrame.html):
   * Update animation interpolators.
   * Rebuild the widgets in the application in a build phase.
   * Lay out the newly constructed and widgets and paint them into a tree of layers that are immediately submitted to the engine. Nothing is actually rasterized here; only a description of what needs to be painted is constructed as part of the paint phase.
