@@ -8,16 +8,16 @@ No major issues to report for this week.
 
 #### Flutter
 
-New Flutter issues triaged 203, closed 72 (35.47%).
+New Flutter issues triaged 204, closed 73 (35.78%).
 
-In total closed 136 issues during the week.
+In total closed 137 issues during the week.
 
 | Reason for closing  |  |
 | -- | -- |
-| Duplicate  | 20.6% |
-| Fixed | 27.2% |
-| Invalid | 36.8% |
-| Solved | 15.4% |
+| Duplicate  | 20% |
+| Fixed | 27% |
+| Invalid | 37% |
+| Solved | 15% |
 
 Issues closed due to inactivity:  24
 
