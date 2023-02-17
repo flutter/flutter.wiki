@@ -2,7 +2,7 @@
 
 Flutter has the following channels, in increasing order of stability.
 
-_This page used to give examples of version numbers for each channel. Our current policy for versioning isn't well established. We intend to redefine our policies on this front in 2022._
+_This page used to give examples of version numbers for each channel. Our current policy for versioning isn't well established. We intend to redefine our policies on this front in the near future._
 
 ### master
 
@@ -10,7 +10,7 @@ The current tip-of-tree, absolute latest cutting edge build. Usually functional,
 
 ### beta
 
-We will branch from master for a new beta release at the beginning of the month, usually the first Monday. This will include a branch for Dart, the Engine and the Framework. This branch will then be "stabilized" for the next couple of weeks, meaning we will accept [cherrypick](https://github.com/flutter/flutter/wiki/Flutter-Cherrypick-Process) requests for high impact issues. As we near the end of the month and the next beta branch, we will likely reduce the number of cherrypicks we are willing to do. Once a quarter, the beta branch will live on to become the next stable branch, as detailed below.
+We will branch from master for a new beta release at the beginning of the month, usually the first Wednesday. This will include a branch for Dart, the Engine and the Framework. This branch will then be "stabilized" for the next couple of weeks, meaning we will accept [cherrypick](https://github.com/flutter/flutter/wiki/Flutter-Cherrypick-Process) requests for high impact issues. As we near the end of the month and the next beta branch, we will likely reduce the number of cherrypicks we are willing to do. Once a quarter, the beta branch will live on to become the next stable branch, as detailed below.
 
 ### stable
 
