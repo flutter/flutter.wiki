@@ -8,29 +8,30 @@ No major issues to report for this week.
 
 #### Flutter
 
-New Flutter issues triaged 200, closed 78 (39%).
+New Flutter issues triaged 203, closed 72 (35.47%).
 
-In total closed 149 issues during the week.
+In total closed 136 issues during the week.
 
 | Reason for closing  |  |
 | -- | -- |
-| Duplicate  | 29.53% |
-| Fixed | 36.24% |
-| Invalid | 26.17% |
-| Solved | 8.05% |
+| Duplicate  | 20.6% |
+| Fixed | 27.2% |
+| Invalid | 36.8% |
+| Solved | 15.4% |
 
-Issues closed due to inactivity:  23
+Issues closed due to inactivity:  24
 
 #### Flutter/website
 
 New website issues triaged 11, closed 2 (18.18%)
 
-In total closed 4 issues during the week
+In total closed 8 issues during the week
 
 | Reason for closing  |  |
 | -- | -- |
-| Fixed | 100% |
-| Fixed | 100% |
+| Duplicate | 12.5% |
+| Fixed | 62.5% |
+| Invalid | 25% |
 
 
 #### dart-lang/site-www
@@ -57,12 +58,12 @@ In total closed 22 issues during the week.
 
 | Reason for closing  |  |
 | -- | -- |
-| duplicate | 13.6% |
-| fixed | 22.7% |
-| invalid | 18.2% |
-| no-response | 22.7% |
-| solution-provided | 13.6% |
-| user issue | 9.1% |
+| duplicate | 13.64% |
+| fixed | 22.73% |
+| invalid | 18.18% |
+| no-response | 22.73% |
+| solution-provided | 13.64% |
+| user issue | 9.09% |
 
 ## 2023-02-10
 
