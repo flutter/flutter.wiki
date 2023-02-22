@@ -98,5 +98,5 @@ script:
 ```
 
 Other example usages:
-* e2e tests under flutter/plugins repo. ([PR](https://github.com/flutter/plugins/pull/2554))
+* e2e tests under flutter/packages repo. ([PR](https://github.com/flutter/plugins/pull/2554))
 * web engine integration tests under engine repo. ([PR](https://github.com/flutter/engine/pull/16930))
