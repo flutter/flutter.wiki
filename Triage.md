@@ -392,7 +392,7 @@ PRs with the `waiting customer response` label for more than 3 weeks are closed 
   * Close it
   * Assign it to someone, and also make it a P0-P3 to indicate "we're actively working on it" (avoid P4-P6 because these signal "we may work on these in the future" rather than now)
   * Assign to someone and add the `assigned for triage` label. The assignee is expected to perform one of the above after the current meeting but before the next meeting.
-* Find a reviewer for open [web PRs](https://github.com/flutter/flutter/pulls?q=is%3Aopen+is%3Apr+label%3A"platform-web"+sort%3Aupdated-asc)
+* Find a reviewer for open [web PRs](https://github.com/pulls?q=is%3Aopen+is%3Apr+archived%3Afalse+user%3Aflutter+sort%3Aupdated-asc+label%3Aplatform-web)
 * Review all "stop everything you're doing and fix this" issues and do your best to find an owner:
   * [P0 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22platform-web%22+sort%3Aupdated-asc+label%3A%22P0%22)
   * [P1 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"platform-web"+sort%3Aupdated-asc+label%3A%22P1%22)
