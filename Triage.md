@@ -538,6 +538,13 @@ If you come across a bug that is unrelated to the Flutter News Toolkit, remove t
 * [P2 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Anews_toolkit+sort%3Aupdated-desc+label%3A%22P2%22)
 * [P3 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Anews_toolkit+sort%3Aupdated-desc+label%3A%22P3%22)
 
+## Release
+The release team triage both internal issues and external issues on GitHub. The goal is to support 1P customers, give visibility to high priority bugs, and unblock members of the team. For issues with public releases or LUCI infrastructure, file issues on
+[Flutter's GitHub](https://github.com/flutter/flutter/issues/new) with the label
+"team: release".
+* [blockers in better flutter releases](https://github.com/flutter/flutter/projects/153#column-16926711)
+* [remaining team:release bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+label%3A%22team%3A+release%22+-label%3A%22passed+secondary+triage%22)
+
 ## Adding a new team
 
 To add a new team:
