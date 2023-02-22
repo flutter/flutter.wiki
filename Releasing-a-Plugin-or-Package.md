@@ -3,7 +3,7 @@ to pub.dev.
 
 ## Automatic release
 
-The packages in flutter/plugins and flutter/packages are automatically released with a Github Action workflow named [“release”](https://github.com/flutter/plugins/blob/master/.github/workflows/release.yml). If a commit on master branch contains version updates to one or more packages, the “release” CI will publish the new versions to pub.dev and push the release tag to GitHub. The “release” CI passes if
+The packages in flutter/packages are automatically released with a Github Action workflow named [“release”](https://github.com/flutter/packages/blob/main/.github/workflows/release.yml). If a commit on master branch contains version updates to one or more packages, the “release” CI will publish the new versions to pub.dev and push the release tag to GitHub. The “release” CI passes if
 1. the release process is successful, or
 2. there are no version updates in the commit, or
 3. the new versions have already been published.  
@@ -53,8 +53,8 @@ To release a package:
   a different version.
 1. Ensure that `git status` is clean, and that there are no extra files in
   your local repository (e.g., via `git clean -xfd`).
-1. Use the [`publish-plugin` command from
-  `flutter_plugin_tools`](https://github.com/flutter/plugins/blob/master/script/tool/README.md).
+1. Use the [`publish` command from
+  `flutter_plugin_tools`](https://github.com/flutter/packages/blob/main/script/tool/README.md).
   This command checks that you've done the step above, publishes the new version to pub.dev,
   and tags the commit in the format of `<package_name>-v<package_version>` then pushes
   it to the upstream repository.
