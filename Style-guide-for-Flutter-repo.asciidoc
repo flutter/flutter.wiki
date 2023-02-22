@@ -1206,7 +1206,7 @@ Formatting
 These guidelines have no technical effect, but they are still important purely
 for consistency and readability reasons.
 
-We do not yet use `dartfmt` (except in flutter/plugins and flutter/packages).
+We do not yet use `dartfmt` (except in flutter/packages).
 Flutter code tends to use patterns that
 the standard Dart formatter does not handle well. We are
 https://github.com/flutter/flutter/issues/2025[working with Dart team] to make `dartfmt` aware of these patterns.
@@ -1850,12 +1850,12 @@ We try to be very conservative with what we put in the core framework, because t
 
 Basically, code is expensive. So before we take it, if possible, we like to see if we can prove the code's value. By creating a package, we can see if people use the feature, how they like it, whether it would be useful for the framework, etc, without having to take on the costs.
 
-We have two main kinds of packages that are maintained by the Flutter team, each with their own repository:
+We have two main kinds of packages that are maintained by the Flutter team, both of which live in https://github.com/flutter/packages[flutter/packages]:
 
-1. https://github.com/flutter/plugins/[Plugins], which provide access to platform features and therefore include Java or Objective-C code as well.
+1. Regular packages, which are pure Dart. Packages can also be written and maintained by people outside the Flutter team.
 
-2. https://github.com/flutter/packages[Regular packages], which are pure Dart. Packages can also be written and maintained by people outside the Flutter team. Packages are published to https://pub.dartlang.org/[pub].
+2. Plugin packages, which provide access to platform features and therefore include native code (such as Java or Objective-C) as well as Dart.
 
-You can also consider making an independent package.
+You can also consider making an independent package. Packages are published to https://pub.dartlang.org/[pub].
 
 Often once we have made a package we find that that is actually sufficient to solve the problem that the code sets out to solve, and there ends up being no need to bring it into the framework at all.
