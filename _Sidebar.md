@@ -89,7 +89,7 @@ Flutter Wiki
 - [Multidex](https://github.com/flutter/flutter/wiki/Android-Multidex-support)
 - [[Testing Android Changes in the Devicelab on an Emulator]]
 
-## Plugins and packages repos
+## Packages repo
 
 - [[Setting up the Packages development environment]]
 - [[Plugins and Packages repository structure]]
