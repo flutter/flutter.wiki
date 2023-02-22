@@ -1,16 +1,15 @@
 As described in https://flutter.dev/go/flutter-plugins-repo-migration, the flutter/plugins repository is being merged into flutter/packages. Since there is no automatic way to move PRs to another repository, open PRs in flutter/plugins need to be re-created in flutter/packages. There are several possible ways to do this, but the following is our suggested process.
-1. Update the local branch corresponding to your PR (in your local clone of flutter/plugins) to the last version of flutter/plugins. For example, if assuming you have a local `main` branch tracking the upstream `main`, and your PR's branch is `my-branch`:
+1. Update the local branch corresponding to your PR (in your local clone of flutter/plugins) to the last version of flutter/plugins. For example, if your upstream remote is called `upstream` (as recommend in the setup instructions), and your PR's branch is `my-branch`:
     ```sh
-    git checkout main
-    git pull
+    git fetch upstream
     git checkout my-branch
-    git merge main
+    git merge 557d3284ac9dda32a1106bb75be8a23bdccd2f96
     ```
 
-    Resolve any conflicts as usual, so that you have a set of changes that apply cleanly to the last `main`.
+    Resolve any conflicts as usual, so that you have a set of changes that apply cleanly to the final state of flutter/plugins (which is what `557d3284ac9dda32a1106bb75be8a23bdccd2f96` corresponds to).
 2. Create a diff file corresponding to your changes:
     ```sh
-    git diff main > /tmp/my-branch.patch
+    git diff 557d3284ac9dda32a1106bb75be8a23bdccd2f96 > /tmp/my-branch.patch
     ```
 3. Ensure that your clone of flutter/**packages** is up to date (or if you don't have one yet, [set one up](https://github.com/flutter/flutter/wiki/Setting-up-the-Packages-development-environment)):
     ```sh
