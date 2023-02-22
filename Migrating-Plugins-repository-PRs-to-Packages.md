@@ -17,10 +17,8 @@ As described in https://flutter.dev/go/flutter-plugins-repo-migration, the flutt
     git fetch upstream
     ```
 4. Create a new branch from the hash where flutter/plugins was first imported into flutter/packages, to ensure that the code matches the base of the patch file you created above. Then make sure your branch is in a clean state with no local changes yet:
-    
-    **(TODO(stuartmorgan): Fill in the hash once the import happens)**
     ```sh
-    git checkout -b my-branch INSERT_HASH_HERE
+    git checkout -b my-branch 2e1673307ff7454aff40b47024eaed49a9e77e81
     git status
     ```
 5. Apply and commit the changes from your patch file. Make sure you are at the root of your flutter/plugins clone when running these commands:
