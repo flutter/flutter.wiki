@@ -419,7 +419,7 @@ Web issue triage is covered by two meetings. Urgent P0-P2 issues discussed at th
 * [P1 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-android+sort%3Aupdated-asc+label%3A%22P1%22)
 * [P2 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-android+sort%3Aupdated-asc+label%3A%22P2%22)
 * [Issues without priorities](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22platform-android%22+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3Ap5+-label%3Ap6+-label%3Aframework) (excluding framework issues)
-* PRs: [Engine](https://github.com/flutter/engine/pulls?q=is%3Aopen+draft%3Afalse+is%3Apr+label%3Aplatform-android+-label%3A%22Work+in+progress+%28WIP%29%22+sort%3Aupdated-asc), [Framework/Tool](https://github.com/flutter/flutter/pulls?q=is%3Aopen+draft%3Afalse+is%3Apr+label%3Aplatform-android+label%3Atool+-label%3A%22work+in+progress%3B+do+not+review%22+sort%3Aupdated-asc), [Plugins](https://github.com/flutter/plugins/pulls?q=is%3Aopen+draft%3Afalse+is%3Apr+label%3Aplatform-android+sort%3Aupdated-asc)
+* PRs: [Engine](https://github.com/flutter/engine/pulls?q=is%3Aopen+draft%3Afalse+is%3Apr+label%3Aplatform-android+-label%3A%22Work+in+progress+%28WIP%29%22+sort%3Aupdated-asc), [Framework/Tool](https://github.com/flutter/flutter/pulls?q=is%3Aopen+draft%3Afalse+is%3Apr+label%3Aplatform-android+label%3Atool+-label%3A%22work+in+progress%3B+do+not+review%22+sort%3Aupdated-asc), [Plugins](https://github.com/flutter/packages/pulls?q=is%3Aopen+draft%3Afalse+is%3Apr+label%3Aplatform-android+sort%3Aupdated-asc)
 * [Flakes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-android+sort%3Aupdated-asc+label%3A%22team%3A+flakes%22)
 * [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-android+sort%3Aupdated-asc+label%3A%22severe%3A+regression%22)
 * [Crash bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-android+sort%3Aupdated-asc+label%3A%22severe%3A+crash%22), especially [fatal crashes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-android+sort%3Aupdated-asc+label%3A%22severe%3A+crash%22+label%3A%22severe%3A+fatal+crash%22)
@@ -443,10 +443,10 @@ P4-P6 priority labels are not added as a part of iOS triage.  Most iOS issues ar
 
 Apple's https://developer.apple.com/news is periodically checked for updates that might affect us.
 
-PRs are reviewed weekly across the framework, plugins, and engine repositories.
+PRs are reviewed weekly across the framework, packages, and engine repositories.
 
 * [iOS Framework PRs](https://github.com/flutter/flutter/pulls?q=is%3Aopen+is%3Apr+label%3Aplatform-ios+sort%3Acreated-asc+-is%3Adraft)
-* [iOS Plugins PRs](https://github.com/flutter/plugins/pulls?q=is%3Aopen+is%3Apr+label%3Aplatform-ios+sort%3Acreated-asc+-is%3Adraft)
+* [iOS Plugins PRs](https://github.com/flutter/packages/pulls?q=is%3Aopen+is%3Apr+label%3Aplatform-ios+sort%3Acreated-asc+-is%3Adraft)
 * [iOS Engine PRs](https://github.com/flutter/engine/pulls?q=is%3Aopen+is%3Apr+label%3Aplatform-ios+sort%3Acreated-asc+-is%3Adraft)
 
 For each PR, the team ensures:
@@ -468,7 +468,7 @@ tag the person the PR is waiting on to remind them to update or review the PR.
     * Double-check the legacy `plugin` label as well: [P0](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplugin+sort%3Aupdated-asc+label%3A%22P0%22), [P1](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplugin+sort%3Aupdated-asc+label%3A%22P1%22), and [P2](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplugin+sort%3Aupdated-asc+label%3A%22P2%22)
 * [Issues without priorities](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3Ap5+-label%3Ap6)
     * Double-check [the legacy `plugin` label as well](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22plugin%22+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3Ap5+-label%3Ap6)
-* PRs: [Packages](https://github.com/flutter/packages/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-asc) and [Plugins](https://github.com/flutter/plugins/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-asc)
+* [PR](https://github.com/flutter/packages/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-asc)
 * Check on important categories of bugs for anything that needs follow-up:
     * [Flakes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage+sort%3Aupdated-asc+label%3A%22team%3A+flakes%22)
     * [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage+sort%3Aupdated-asc+label%3A%22severe%3A+regression%22)
