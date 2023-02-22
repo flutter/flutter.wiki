@@ -1,4 +1,4 @@
-This page covers additional information that is specific to contributing to flutter/plugins and flutter/packages. If you aren't already familiar with the general guidance on Flutter contribution, start with [Tree hygiene](https://github.com/flutter/flutter/wiki/Tree-hygiene).
+This page covers additional information that is specific to contributing to flutter/packages. If you aren't already familiar with the general guidance on Flutter contribution, start with [Tree hygiene](https://github.com/flutter/flutter/wiki/Tree-hygiene).
 
 ## Version and CHANGELOG updates
 
@@ -14,7 +14,7 @@ Any change that needs to be published in order to take effect must update the ve
 - PRs that only affect local development (e.g., changes to ignored lints).
 - Breaking change batching (see below).
 
-This is because the packages in flutter/plugins and flutter/packages use a continuous release model rather than a set release cadence. This model gets improvements to the community faster, makes regressions easier to pinpoint, and simplifies the release process.
+This is because the packages in flutter/packages use a continuous release model rather than a set release cadence. This model gets improvements to the community faster, makes regressions easier to pinpoint, and simplifies the release process.
 
 (The `override: no versioning needed` label can be added to skip this check, but only if the criteria above are met.)
 
@@ -134,7 +134,7 @@ On some platforms, there are multiple native languages that can be used to write
   - Swift if the plugin is entirely Swift.
   - Swift or Objective-C if the plugin is partially migrated.
   - Objective-C if the plugin is still entirely Objective-C.
-- Linux: C. Use of C++ constructs is strongly discouraged; see [repo style notes](https://github.com/flutter/plugins/blob/main/CONTRIBUTING.md#style) for details
+- Linux: C. Use of C++ constructs is strongly discouraged; see [repo style notes](https://github.com/flutter/packages/blob/main/CONTRIBUTING.md#style) for details
 - macOS: Swift only(\*).
   - In some cases an existing iOS implementation has been updated to support macOS, so is Objective-C (e.g., `in_app_purchase`). This is the only case where Objective-C is allowed for macOS plugins.
 - Windows: C++.
@@ -144,7 +144,7 @@ For all platforms, use of Dart for platform-specific features is both allowed an
 
 ## Changing federated plugins
 
-Many of the plugins in flutter/plugins are [federated](https://flutter.dev/docs/development/packages-and-plugins/developing-packages#federated-plugins). Because a logical plugin consists of multiple packages, and our CI tests using published package dependencies—in order to ensure that every PR can be published without breaking the ecosystem—changes that span multiple packages will need to be done in multiple PRs. This is common when adding new features.
+Most of the plugins in flutter/packages are [federated](https://flutter.dev/docs/development/packages-and-plugins/developing-packages#federated-plugins). Because a logical plugin consists of multiple packages, and our CI tests using published package dependencies—in order to ensure that every PR can be published without breaking the ecosystem—changes that span multiple packages will need to be done in multiple PRs. This is common when adding new features.
 
 We are investigating ways to streamline this, but currently the process for a multi-package PR is:
 
@@ -192,7 +192,7 @@ Because platform implementations are subclasses of the platform interface and ov
 The least disruptive way to make a parameter change is:
 
 1. Add a new method to the platform interface with the new parameters, whose default implementation calls the existing method. This is not a breaking change.
-    1. Strongly consider replacing some or all of the parameters with a parameter object (see [`AuthenticationOptions`](https://github.com/flutter/plugins/blob/2efdee1e7368cebdfccf88bbab6887156d2f4f7d/packages/local_auth/local_auth_platform_interface/lib/types/auth_options.dart) for [`authenticate`](https://github.com/flutter/plugins/blob/2efdee1e7368cebdfccf88bbab6887156d2f4f7d/packages/local_auth/local_auth_platform_interface/lib/local_auth_platform_interface.dart#L60) as an example), as this will allow adding other parameters in the future without breaking changes or new methods.
+    1. Strongly consider replacing some or all of the parameters with a parameter object (see [`AuthenticationOptions`](https://github.com/flutter/packages/blob/0ba896b35b2f33517c38ccbb1654ed646ad07af7/packages/local_auth/local_auth_platform_interface/lib/types/auth_options.dart#L7-L9) for [`authenticate`](https://github.com/flutter/packages/blob/0ba896b35b2f33517c38ccbb1654ed646ad07af7/packages/local_auth/local_auth_platform_interface/lib/local_auth_platform_interface.dart#L60) as an example), as this will allow adding other parameters in the future without breaking changes or new methods.
     2. Include a comment that the old method is deprecated, and will be removed in a future update. Don't actually mark it as `@Deprecated` since that will create unnecessary warnings, and consumers of a package shouldn't be directly using these methods anyways.
 
     Note: The delegation of this method will feel backwards, because the implementing the new method in terms of the old method will discard the information from the new parameters. This is correct though, because the goal is to allow the app-facing package to call the new method regardless of whether implementation packages have implemented it. By forwarding to the existing method by default, implementation packages that haven't been updated will continue to have the behavior they had before (which, by necessity, won't include support for the new parameters). Implementation packages that have been updated will override this implementation with their own that honors the new parameters.
@@ -215,7 +215,7 @@ This cleanup step is low priority though; deprecated methods in a platform inter
 
 ## Supported Flutter versions
 
-flutter/plugins and flutter/packages has a general policy of supporting the latest `stable` version of Flutter, as well as the current `master`. In practice, many packages often support older versions as well, as minimum version requirements are generally only updated when there is a specific need, such as using a new Flutter feature.
+flutter/packages has a general policy of supporting the latest `stable` version of Flutter, as well as the current `master`. In practice, many packages often support older versions as well, as minimum version requirements are generally only updated when there is a specific need, such as using a new Flutter feature.
 - One exception is new packages which require features that aren't yet available on `stable`. In this rare case, discuss with `#hackers-ecosystem` as it requires adding conditional logic to the CI scripts.
 
 Most CI only runs against those two version. There are only minimal tests of versions older that current `stable` (currently analysis only, for the previous two stable versions of Flutter).
@@ -242,7 +242,7 @@ Sometimes a change to a package accidentally breaks older version of Flutter; be
 
 ## Plugin architecture conventions
 
-The plugins in flutter/plugins should follow the following conventions. Note that existing plugins do not currently always follow those conventions because they predate them. PRs that update plugins to follow conventions are welcome.
+All plugins in flutter/packages should follow the following conventions. Note that existing plugins do not currently always follow those conventions because they predate them. PRs that update plugins to follow conventions are welcome.
 
 ### Federation
 
@@ -251,9 +251,11 @@ All plugins should be fully [federated](https://docs.flutter.dev/development/pac
   - Our development processes for federated plugins also helps ensure that we don't accidentally break any such implementations. For instance, our federated safety checks help ensure that we don't make breaking changes to the platform interface without changing the major version.
 - We are eating our own dogfood with federation. Federation adds non-trivial complexity to maintaining a plugin, and best practices for federation aren't always obvious. Using federation ourselves means that we are aware of potential issues, and encourages us to create documentation and tooling to improve the developer experience of using federation.
 
+The only exception to this policy is plugins that are inherently specific to a single platform, such as `espresso`.
+
 ### In-package platform channels
 
-All implementations should use in-package platform channels, for the reasons outlined in [the proposal document](https://flutter.dev/go/platform-channels-in-federated-plugins). Most plugins predate this policy and thus have a legacy "shared method channel" default implementation in the platform interface package, but it should not be used by any first-party implementations.
+All implementations should use in-package platform channels, for the reasons outlined in [the proposal document](https://flutter.dev/go/platform-channels-in-federated-plugins). Most plugins that predate this policy and have a legacy "shared method channel" default implementation in the platform interface package, but it is not be used by any first-party implementations.
 
 ### Platform exception handling
 
@@ -302,7 +304,7 @@ To add a new code block, or fix a legacy code block:
     <?code-excerpt path-base="excerpts/packages/{example project name}"?>
     ```
 
-    replacing `{example project name}` with the `name` from `example/pubspec.yaml`. For instance, for the `camera` plugin in flutter/plugins, [the example is named "camera_example"](https://github.com/flutter/plugins/blob/main/packages/camera/camera/example/pubspec.yaml#L1), so the tag would be:
+    replacing `{example project name}` with the `name` from `example/pubspec.yaml`. For instance, for the `camera` plugin, [the example is named "camera_example"](https://github.com/flutter/packages/blob/main/packages/camera/camera/example/pubspec.yaml#L1), so the tag would be:
 
     ```
     <?code-excerpt path-base="excerpts/packages/camera_example"?>
@@ -346,9 +348,9 @@ To reference code outside of the example's `lib` directory (code in a test file,
 
 1. Remove custom modulemap ([example](https://github.com/flutter/plugins/pull/6229/files)). This is due to a limitation in Cocoapods ([details](https://github.com/flutter/plugins/pull/6369#issue-1363961940)). This unfortunately means that we cannot use `Test` submodules, and all ObjC headers are exposed publicly during the migration. 
 
-2. Add Swift dependency in podspec ([example](https://github.com/hellohuanlin/plugins/blob/8cf61096b374ef14a2f933c403f6786213e68cc5/packages/quick_actions/quick_actions_ios/ios/quick_actions_ios.podspec#L17-L22)). Note that `.h` and `.m` should be removed from the `spec.source_files` after migration is done. 
+2. Add Swift dependency information to the podspec ([example](https://github.com/flutter/packages/blob/617f9d99954fe394dc91258c431c9a2626921e08/packages/quick_actions/quick_actions_ios/ios/quick_actions_ios.podspec#L17-L22)). Note that `.h` and `.m` should be removed from the `spec.source_files` after migration is done. 
 
-3. After the plugin class is migrated to Swift, update `pluginClass` in `pubspec.yaml` ([example](https://github.com/hellohuanlin/plugins/blob/8cf61096b374ef14a2f933c403f6786213e68cc5/packages/quick_actions/quick_actions_ios/pubspec.yaml#L16)). 
+3. After the plugin class is migrated to Swift, update `pluginClass` in `pubspec.yaml` ([example](https://github.com/flutter/packages/blob/617f9d99954fe394dc91258c431c9a2626921e08/packages/quick_actions/quick_actions_ios/pubspec.yaml#L16)). 
 
 ### Swift Formatter
 
