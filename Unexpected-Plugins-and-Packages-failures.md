@@ -1,4 +1,4 @@
-The flutter/plugin and flutter/packages repository are more prone to out-of-band failures—persistent failures that do not originate with a PR within the repository—than flutter/engine and flutter/flutter. These are more difficult to debug than most failures since the source may not be obvious, and can be difficult to resolve since there's not necessarily anything that can be reverted to fix them. This page collects information on sources of these failures to help debug and resolve them.
+The flutter/packages repository is more prone to out-of-band failures—persistent failures that do not originate with a PR within the repository—than flutter/engine and flutter/flutter. These are more difficult to debug than most failures since the source may not be obvious, and can be difficult to resolve since there's not necessarily anything that can be reverted to fix them. This page collects information on sources of these failures to help debug and resolve them.
 
 This page doesn't cover flakes. While these failures are easily confused with flakes at first, they can be distinguished by being persistent across retries, as well as showing up in in-progress PRs.
 
@@ -18,7 +18,7 @@ Potential failures include:
 
 #### Distinguishing features
 - Likely to have the same failures on `stable` and `master` runs.
-- May to affect many plugins, but only on one host platform.
+- May affect many packages, but only on one host platform.
 
 #### Investigation & resolution tips
 - When investigating failures with Cirrus, both Cirrus support and the Flutter infrastructure team may need to be involved to isolate the cause and to resolve the failure.
@@ -26,17 +26,17 @@ Potential failures include:
 
 ### LUCI
 
-LUCI tasks are run on Flutter-infrastructure-managed VMs, using an [out-of-repo recipe](https://flutter.googlesource.com/recipes/+/master/recipes/plugins/plugins.py). Since LUCI images are changed by infrastructure team rollouts, and recipes are out-of-repo, almost any LUCI change is out of band. Potential failure sources include:
+LUCI tasks are run on Flutter-infrastructure-managed VMs, using an [out-of-repo recipe](https://flutter.googlesource.com/recipes/+/main/recipes/packages/packages.py). Since LUCI images are changed by infrastructure team rollouts, and recipes are out-of-repo, almost any LUCI change is out of band. Potential failure sources include:
 - Images changes.
 - Recipe changes (very uncommon now that the recipe is generic).
 
 #### Distinguishing features
-- Only the Windows desktop tests are broken.
+- Only the LUCI tests, or one specific set of LUCI hosts, are broken.
 - Image changes generally result in builds not proceeding at all due to missing dependencies.
 - Recipe changes generally cause setup failures or failure to start the test.
 
 #### Distinguishing features
-- Usually easy to identify since LUCI is currently only used for Windows desktop tests, and the failures are generally before the tests even run.
+- Usually easy to identify since failures are generally before the tests even run.
 
 #### Investigation & resolution tips
 - File an [infrastructure ticket](https://github.com/flutter/flutter/wiki/Infra-Ticket-Queue).
@@ -44,7 +44,7 @@ LUCI tasks are run on Flutter-infrastructure-managed VMs, using an [out-of-repo 
 
 ### Firebase Test Lab (Also known as: "FTL")
 
-Integration tests on Android are run in real devices through the Firebase Test Lab infrastructure by the `firebase-test-lab` plugin tool. [Source](https://github.com/flutter/plugins/blob/master/script/tool/lib/src/firebase_test_lab_command.dart). From time to time, the Firebase Test Lab will change what devices are available for testing, and our tests will start timing out.
+Integration tests on Android are run in real devices through the Firebase Test Lab infrastructure by [the `firebase-test-lab` command in the repository tooling](https://github.com/flutter/packages/blob/main/script/tool/lib/src/firebase_test_lab_command.dart). From time to time, the Firebase Test Lab will change what devices are available for testing, and tests will start timing out.
 
 #### Distinguishing features
 - `firebase_test_lab` task starts timing out. The output is normally just: `Timed out!` ([Example](https://github.com/flutter/plugins/runs/3930255308).) 
@@ -52,34 +52,13 @@ Integration tests on Android are run in real devices through the Firebase Test L
   - `firebase_test_lab` timing out is almost always related to this. Either because of devices becoming unavailable, or by a temporary lack of resource availability.
 
 #### Investigation & resolution tips
-- Check the [Deprecation List](https://firebase.google.com/docs/test-lab/android/available-testing-devices#deprecated_devices) in the Firebase documentation, and see if it affects any of the devices used by the [script](https://github.com/flutter/plugins/blob/aae841aa5a7062f05e0aba4f9304dd605dbbc2b2/.cirrus.yml#L217).
+- Check the [Deprecation List](https://firebase.google.com/docs/test-lab/android/available-testing-devices#deprecated_devices) in the Firebase documentation, and see if it affects any of the devices used by the [script](https://github.com/flutter/packages/blob/aae841aa5a7062f05e0aba4f9304dd605dbbc2b2/.cirrus.yml#L217).
 - Pick another device that is more available and update the script. See a [sample PR](https://github.com/flutter/plugins/pull/4436).
   - It is likely that `flutter/engine` and `flutter/flutter` have had the same problem. Use the same devices picked by them.
 
-## Flutter
-
-The plugins and packages repository are moving toward a pin+roller system for Flutter, but the transition is still in process. Tests that haven't been migrated yet are run against the latest version of the `master` and/or `stable` channels, so can be unexpectedly broken by updates there ([#30446](https://github.com/flutter/flutter/issues/30446)). Potential failure sources include:
-- Breaking changes to framework features used by plugins.
-- Engine changes.
-- Changes to the `flutter` tool.
-- Dart tool changes, such as new analyzer behaviors or formatter changes.
-
-_The current status of the migration is:_
-- _flutter/plugins: Pinned, auto-rolled version of `master`, latest version of `stable`._
-- _flutter/packages: Latest version of `stable` and `master`_
-
-#### Distinguishing features
-- Will almost always affect only one of `master` or `stable` (usually `master`).
-  - If `stable`, the timing would correspond to a `stable` channel release.
-
-#### Investigation & resolution tips
-- To confirm or eliminate a Flutter change as the source of an error, update `cirrus.yml` to check out a specific (older) revision, either in general or for a specific task ([example](https://github.com/flutter/plugins/pull/3951)).
-  - This can be landed as a temporary mitigation, but it is *very important* that it be used that way only for very short periods of time to avoid hiding new issues.
-- Regressions due to changes on master can be either rolled back or fixed forward, depending on the ease of rollback.
-
 ## Publishing
 
-There are some interdependencies between packages in the plugin repository (notably federated plugins, but a few other cases as well, such as examples of one plugin that depend on another plugin). Inter-package dependencies are only tested with published versions ([#52115](https://github.com/flutter/flutter/issues/52115)), so publishing a package can potentially break other packages.
+There are some interdependencies between packages in the repository (notably federated plugins, but a few other cases as well, such as examples of one package that depend on another package). Inter-package dependencies are only tested with published versions ([#52115](https://github.com/flutter/flutter/issues/52115)), so publishing a package can potentially break other packages.
 
 #### Distinguishing features
 - Timing will correspond to a package being published. (With autorelease, this will be shortly after the version-updating PR lands, unless something goes wrong.)
