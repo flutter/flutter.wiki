@@ -82,7 +82,7 @@ _See also: [[What should I work on?]]_
 
 ## Tests
 
-Every change in the flutter/engine, flutter/flutter, flutter/plugins, and flutter/packages repos must be tested, except for PRs that:
+Every change in the flutter/engine, flutter/flutter, and flutter/packages repos must be tested, except for PRs that:
 
 * only remove code (no modified or added lines) to remove a feature or remove dead code. (Removing code to fix a bug still needs a test.)
 * only affect comments (including documentation).
