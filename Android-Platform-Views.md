@@ -236,13 +236,13 @@ that don't completely defer to Android. Within the `flutter_webview` plugin
 we've also needed to add extra workarounds in order to enable text input there.
 
 - [Set a proxy view that listens for input connections on the same thread as
-  WebView.](https://github.com/flutter/plugins/blob/27f3de3/packages/webview_flutter/android/src/main/java/io/flutter/plugins/webviewflutter/InputAwareWebView.java#L113).
+  WebView.](https://github.com/flutter/packages/blob/27f3de3/packages/webview_flutter/android/src/main/java/io/flutter/plugins/webviewflutter/InputAwareWebView.java#L113).
   Without this WebView would internally consume all `InputConnection` calls
   without the Flutter View proxy ever being notified.
 - [Within the proxy thread, refer back to the Flutter View for input
-  creation.](https://github.com/flutter/plugins/blob/27f3de3e1e6ed1c0f2cd23b0d1477ff3f0955aaa/packages/webview_flutter/android/src/main/java/io/flutter/plugins/webviewflutter/ThreadedInputConnectionProxyAdapterView.java#L67).
+  creation.](https://github.com/flutter/packages/blob/27f3de3e1e6ed1c0f2cd23b0d1477ff3f0955aaa/packages/webview_flutter/android/src/main/java/io/flutter/plugins/webviewflutter/ThreadedInputConnectionProxyAdapterView.java#L67).
 - [Reset the input connection back to the Flutter thread when the WebView is
-  unfocused](https://github.com/flutter/plugins/blob/27f3de3/packages/webview_flutter/android/src/main/java/io/flutter/plugins/webviewflutter/InputAwareWebView.java#L128).
+  unfocused](https://github.com/flutter/packages/blob/27f3de3/packages/webview_flutter/android/src/main/java/io/flutter/plugins/webviewflutter/InputAwareWebView.java#L128).
   This prevents the text input from being "stuck" inside of the WebView.
 
 ### Limitations
