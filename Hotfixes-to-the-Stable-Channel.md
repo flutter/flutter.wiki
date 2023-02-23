@@ -12,6 +12,16 @@ $ flutter upgrade
 ```
 
 ## Flutter 3.7 Changes
+### [3.7.5](https://github.com/flutter/flutter/releases/tag/3.7.5) (Feb 22, 2023)
+This hotfix release addresses the following issues:
+* [flutter/119180](https://github.com/flutter/flutter/issues/119180) - Apple pencil writes on Flutter apps instead of scrolling when outside of a text field.
+* [flutter/120220](https://github.com/flutter/flutter/issues/120220) - [Impeller] Flutter apps crash when some clip operations are used. 
+
+### [3.7.4](https://github.com/flutter/flutter/releases/tag/3.7.4) (Feb 21, 2023)
+This hotfix release addresses the following issues:
+* [flutter/116360](https://github.com/flutter/flutter/issues/116360) - Flutter web apps will not load if accessed through any other path than `/`. 
+* [flutter/119557](https://github.com/flutter/flutter/issues/119557) - Localization files incorrectly overridden stopping Flutter applications from running.
+* [flutter/116459](https://github.com/flutter/flutter/issues/116459) - Localization files do not parse when using numbers as select cases.
 
 ### [3.7.3](https://github.com/flutter/flutter/releases/tag/3.7.3) (Feb 9, 2023)
 This hotfix release addresses the following issues:
