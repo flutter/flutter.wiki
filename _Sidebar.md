@@ -35,6 +35,7 @@ Flutter Wiki
   - [[How to write a memory test for Flutter]]
   - [[Reducing test flakiness]]
   - [[Understanding a LUCI build failure]]
+  - [[Understanding google testing]]
 - [[Release process]]
   - [[Flutter build release channels]]
   - [[Where's my Commit?]]
