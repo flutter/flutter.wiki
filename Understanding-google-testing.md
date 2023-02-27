@@ -35,4 +35,4 @@ This is a rare race condition where your PR was submitted shortly after getting 
 
 ## My question isn't here, who can I ask?
 
-In #hackers-infra, please ping @xilaizhang.
+In [#hackers-infra](https://discord.com/channels/608014603317936148/608021351567065092), please ping @xilaizhang.
