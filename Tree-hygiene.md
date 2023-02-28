@@ -360,7 +360,7 @@ and let the auto-roller apply that revert. Once the revert is rolled into Flutte
 
 ## Avoid "Revert "Revert "Revert "Revert "Fix foo"""" commit messages
 
-Please limit yourself to one "Revert" per commit message, otherwise we won't
+Please limit yourself to one "Revert" (or "reland" or similar) per commit message, otherwise we won't
 have any idea what is actually landing. Is it putting us back to where we were before?
 Is it adding new code? Is it a controversial new feature that actually caused
 a regression before but is now fixed (we hope)?
