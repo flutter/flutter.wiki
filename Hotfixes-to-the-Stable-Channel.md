@@ -12,6 +12,13 @@ $ flutter upgrade
 ```
 
 ## Flutter 3.7 Changes
+### [3.7.6](https://github.com/flutter/flutter/releases/tag/3.7.6) (Mar 01, 2023)
+This hotfix release addresses the following issues:
+* [dart/50981](https://github.com/dart-lang/sdk/issues/50981) - Improves the performance of the Dart Analysis Server by limiting the analysis context to 1. 
+* [dart/51481](https://github.com/dart-lang/sdk/issues/51481) - Updates DDC test and builder configuration.
+* [flutter/114031](https://github.com/flutter/flutter/issues/114031) - Fixes a crash when using `flutter doctor --android-licenses` on macOS.
+* [flutter/106674](https://github.com/flutter/flutter/issues/106674) - Fixes an issue where Flutter is unable to find the current JDK in specific versions of Android Studio.
+
 ### [3.7.5](https://github.com/flutter/flutter/releases/tag/3.7.5) (Feb 22, 2023)
 This hotfix release addresses the following issues:
 * [flutter/119180](https://github.com/flutter/flutter/issues/119180) - Apple pencil writes on Flutter apps instead of scrolling when outside of a text field.
