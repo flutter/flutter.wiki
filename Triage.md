@@ -522,7 +522,7 @@ If you come across a bug that is unrelated to the testing infrastructure, remove
 * [Go router project](https://github.com/orgs/flutter/projects/17)
 * [Untriaged Go router issue](https://github.com/flutter/flutter/issues?q=is%3Aopen+label%3A%22p%3A+go_router%22+-project%3Aflutter%2F17)
 * [Untriaged Go router builder issue](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+-project%3Aflutter%2F17+label%3A%22p%3A+go_router_builder%22)
-* [Package PRs](https://github.com/flutter/packages/pulls)
+* [Package PRs](https://github.com/flutter/packages/pulls?q=is%3Apr+is%3Aopen+label%3A%22p%3A+go_router%22%2C%22p%3A+go_router_builder%22+)
 
 ## News Toolkit
 The Flutter News Toolkit (flutter.dev/news)is an application template for news and content application. It contains pre-built modules such as user onboarding, push notifications, content feeds/pages, ads integration, subscription, search, etc. Developers can use these pre-built modules out of the box, or modify/swap any components as needed. The Flutter News Toolkit aims to significantly reduce the amount of development time required to build a news or content application. 
