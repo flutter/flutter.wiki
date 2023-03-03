@@ -1,3 +1,68 @@
+## 2023-03-03
+
+### Notable issues
+[go_router] ShellRoute, builder function gets called only when called by context.go [#111842](https://github.com/flutter/flutter/issues/111842)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 165, closed 69 (41.82%).
+
+In total closed 142 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 23% |
+| Fixed | 34% |
+| Invalid | 31% |
+| Solved | 12% |
+
+Issues closed due to inactivity:  35
+
+#### Flutter/website
+
+New website issues triaged 6, closed 2 (33.33%)
+
+In total closed 5 issue during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Fixed | 80% |
+| Duplicate | 20% |
+
+
+#### dart-lang/site-www
+
+No issues triaged during the week
+
+No issues closed during the week
+
+#### Googleads-mobile-flutter
+
+New googleads issue triaged 2, closed 0 (0%)
+
+In total closed 1 issue during the week
+
+| Reason for closing | | 
+| -- | -- |
+| solved | 100% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 21, closed 7 (33.33%).
+
+In total closed 18 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 27.78% |
+| fixed | 11.11% |
+| invalid | 11.11% |
+| no-response | 38.89% |
+| solution-provided | 5.56% |
+| user issue | 5.56% |
+
 ## 2023-02-24
 
 ### Notable issues
