@@ -107,6 +107,8 @@ Note that:
 
 With this configured, set a breakpoint(s) inline in a source file, and start debugging from the menu with Run -> Start Debugging.
 
+For more on debugging, including detailed information on `launch.json`, in VS Code refer to the VS Code [documentation](https://code.visualstudio.com/docs/editor/debugging).
+
 ## Debugging the `flutter` command-line tool in Android Studio
 
 Developers are expected to be able to run `flutter` commands without needing in-depth knowledge of the tool. However, there are some cases in which you may find it useful to debug `flutter` commands, especially when it's difficult to reproduce your issue.
