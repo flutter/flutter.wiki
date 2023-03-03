@@ -33,6 +33,32 @@ If a Googler has verified the goldens are expected, the Googler can update inter
 
 This is a rare race condition where your PR was submitted shortly after getting approved. Due to the infra only scraping every 30 mins, you can submit without it ever running. We suggest using the "autosubmit" label as it'll ensure this check gets run before submitted.
 
+## FAQ
+
+### When does a premerge pull request need rebase?
+![1-webhook-Page-11 drawio (1)](https://user-images.githubusercontent.com/38773539/222856041-371def88-4b30-450f-8124-f83a0af18d3a.png)
+
+The Google Testing system maintains a cutoff
+commit. By comparing with this cutoff commit, Google Testing only processes commits that are AFTER
+the cutoff commit, and ignores commits BEFORE this cutoff commit. When flutter
+commits land in google's internal codebase from Github, the cutoff commit
+is also updated and moved to a more recent commit.
+
+Let's look at an example. Suppose the base commit of a flutter pull request
+branches off the main branch at "PR base commit" in the picture, and at this
+point the cutoff commit sits at "Google codebase commit cutoff 1". In this scenario,
+the Pull Request will be successfully processed by Google Testing because the base commit
+of the pull request is AFTER the commit cutoff in google codebase.
+
+Suppose later some flutter commits landed in google codebase from Github, and the commit cutoff moves to "Google 3
+commit cutoff 2" in the picture. In this scenario, this premerge pull request
+will be ignored because the base commit of the premerge pull request is now
+BEFORE the commit cutoff in google codebase.
+
+Therefore, Google Testing runs a check on the base commit of the premerge pull request,
+and compare it with the current google codebase cutoff commit. Google Testing will hint PR authors to
+rebase the pull request when the base commit is outdated.
+
 ## My question isn't here, who can I ask?
 
 In [#hackers-infra](https://discord.com/channels/608014603317936148/608021351567065092), please ping @xilaizhang.
