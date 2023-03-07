@@ -6,11 +6,11 @@ _This page used to give examples of version numbers for each channel. Our curren
 
 ### master
 
-The current tip-of-tree, absolute latest cutting edge build. Usually functional, though sometimes we accidentally break things.
+The current tip-of-tree, absolute latest cutting edge build. Usually functional, though sometimes we accidentally break things. We are planning to rename this channel to `main` soon; this work is tracked in [flutter#121564](https://github.com/flutter/flutter/issues/121564). 
 
 ### beta
 
-We will branch from master for a new beta release at the beginning of the month, usually the first Wednesday. This will include a branch for Dart, the Engine and the Framework. This branch will then be "stabilized" for the next couple of weeks, meaning we will accept [cherrypick](https://github.com/flutter/flutter/wiki/Flutter-Cherrypick-Process) requests for high impact issues. As we near the end of the month and the next beta branch, we will likely reduce the number of cherrypicks we are willing to do. Once a quarter, the beta branch will live on to become the next stable branch, as detailed below.
+We will branch from `master` for a new beta release at the beginning of the month, usually the first Wednesday. This will include a branch for Dart, the engine and the framework. This branch will then be "stabilized" for the next couple of weeks, meaning we will accept [cherrypick](https://github.com/flutter/flutter/wiki/Flutter-Cherrypick-Process) requests for high impact issues. As we near the end of the month and the next beta branch, we will likely reduce the number of cherrypicks we are willing to do. Once a quarter, the beta branch will live on to become the next stable branch, as detailed below.
 
 ### stable
 
