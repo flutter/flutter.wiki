@@ -15,7 +15,7 @@ $ flutter upgrade
 ### [3.7.7](https://github.com/flutter/flutter/releases/tag/3.7.7) (Mar 08, 2023)
 This hotfix release addresses the following issues:
 * [flutter/121256](https://github.com/flutter/flutter/issues/121256) Fix path name to discover debug apk on add2app builds.
-* [engine/39720](https://github.com/flutter/flutter/issues/120455)
+* [engine/120455](https://github.com/flutter/flutter/issues/120455)
 [CP] Cached DisplayList opacity inheritance fix.
 * [dart/121270](https://github.com/flutter/flutter/issues/121270) Fixes mobile devices vm crashes caused by particular use of RegExp.
 
