@@ -18,7 +18,7 @@ Any change that needs to be published in order to take effect must update the ve
 
 This is because the packages in flutter/packages use a continuous release model rather than a set release cadence. This model gets improvements to the community faster, makes regressions easier to pinpoint, and simplifies the release process.
 
-(The `override: no versioning needed` label can be added to skip this check, but only if the criteria above are met.)
+(The `override: no versioning needed` label can be added to skip this check, but only if the criteria above are met, or team members agree there is a compelling reason for a new exemption. Team members: please leave a comment when adding the `override` label explaining the reason for the override.)
 
 ### CHANGELOG
 
@@ -34,7 +34,7 @@ All version changes must have an accompanying CHANGELOG update. Even version-exe
 
 This policy exists because some changes (e.g., updates to examples) that do not need to be published may still be of interest to clients of a package.
 
-(The `override: no changelog needed` label can be added to skip this check, but only if they are actually exempt per the policy above.)
+(The `override: no changelog needed` label can be added to skip this check, but only if they are actually exempt per the policy above, or team members agree there is a compelling reason for a new exemption. Team members: please leave a comment when adding the `override` label explaining the reason for the override.)
 
 #### CHANGELOG style
 
