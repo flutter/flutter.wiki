@@ -14,13 +14,20 @@ To find out which Dart SDK sha is contained in a particular commit of the Flutte
 
 1. Let the engine commit be _ENGINE_COMMIT_
 
-1. Navigate to https://github.com/flutter/engine/blob/${ENGINE_COMMIT}/DEPS#L37 and search for the value corresponding to the _'dart_revision'_ key.
+1. Navigate to https://github.com/flutter/engine/blob/${ENGINE_COMMIT}/DEPS#L51 and search for the value corresponding to the _'dart_revision'_ key.
+
+***
 
 ### Finding the versions that contain Framework commit X
 
 To find the published Flutter versions that contain any given commit in `flutter/flutter`:
 
-1. Navigate to the page for that commit.  You can do this by either clicking on the commit from https://github.com/flutter/flutter/commits, or by constructing the URL manually.  The URL format is `https://github.com/flutter/flutter/commit/<sha>`.
+1. Navigate to the page for that commit.  You can do this by either:
+  - clicking on the merged commit on a PR page
+<img width="590" alt="merge commit message" src="https://user-images.githubusercontent.com/6655696/224093156-fc471f49-7724-4885-a85a-eae7da17ff70.png">
+
+  - clicking on the commit from https://github.com/flutter/flutter/commits
+  - constructing the URL manually: the URL format is `https://github.com/flutter/flutter/commit/<sha>`.
 
 1. Look in the lower left corner of the commit description box for a list of version tags.  For example:
 
@@ -39,6 +46,8 @@ To find the published Flutter versions that contain any given commit in `flutter
    Clicking on that ellipsis will expand the list out to show all version tags that contain the commit.  For example:
 
    <img src="https://user-images.githubusercontent.com/15253456/63285936-b413da80-c26b-11e9-9cc9-0d2754100a2e.png" alt="See all the version tags" width="65%;" />
+
+***
 
 ### Finding the Framework commit that contains Engine commit X
 
@@ -67,6 +76,8 @@ To find out when a given engine change rolled into the framework:
    <img src="https://user-images.githubusercontent.com/15253456/63279082-39dc5980-c25d-11e9-9c95-bc6ed1fd5082.png" alt="The commit sha" width="65%;" />
 
 1. To find the published Flutter versions that contain this commit, follow the process above for "Finding the versions that contain Framework commit X".
+
+***
 
 ### Finding the Engine commit that contains Dart SDK commit X
 
@@ -99,6 +110,8 @@ To find out when a given Dart SDK change rolled into the engine:
 1. Keep searching newer Dart SDK roll commits until you find the roll that contains your desired Dart SDK commit.  This roll commit is the engine commit that contains your Dart SDK change.
 
 1. To find out when this engine commit landed in the framework, follow the process above for "Finding the Framework commit that contains Engine commit X".
+
+***
 
 ### Finding the Skia commit that contains Dart SDK commit X
 
