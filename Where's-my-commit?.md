@@ -24,7 +24,8 @@ To find the published Flutter versions that contain any given commit in `flutter
 
 1. Navigate to the page for that commit.  You can do this by either:
   - clicking on the merged commit on a PR page
-<img width="590" alt="merge commit message" src="https://user-images.githubusercontent.com/6655696/224093156-fc471f49-7724-4885-a85a-eae7da17ff70.png">
+    
+    <img width="583" alt="merge commit message" src="https://user-images.githubusercontent.com/6655696/224098265-dd368be5-ae2c-4cb0-a30c-efc8c0503d6f.png">
 
   - clicking on the commit from https://github.com/flutter/flutter/commits
   - constructing the URL manually: the URL format is `https://github.com/flutter/flutter/commit/<sha>`.
