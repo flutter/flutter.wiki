@@ -1,3 +1,69 @@
+## 2023-03-10
+
+### Notable issues
+- [macOS][desktop]: Deleting emojis from textfield with obscured text causes crash [#122381](https://github.com/flutter/flutter/issues/122381)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 170, closed 65 (38.24%).
+
+In total closed 126 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 33% |
+| Fixed | 29% |
+| Invalid | 25% |
+| Solved | 12% |
+
+Issues closed due to inactivity:  36
+
+#### Flutter/website
+
+New website issues triaged 7, closed 1 (14.29%)
+
+In total closed 10 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Fixed | 70% |
+| Duplicate | 10% |
+| Invalid | 20% |
+
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 2, closed 0 (0%)
+
+No issues closed during the week
+
+#### Googleads-mobile-flutter
+
+New googleads issue triaged 4, closed 2 (50%)
+
+In total closed 3 issues during the week
+
+| Reason for closing | | 
+| -- | -- |
+| duplicate | 33% |
+| invalid | 33% |
+| solved | 33% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 11, closed 6 (54.55%).
+
+In total closed 11 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 9.1% |
+| invalid | 54.5% |
+| no-response | 18.2% |
+| user issue | 18.2% |
+
 ## 2023-03-03
 
 ### Notable issues
