@@ -17,11 +17,7 @@ Thanks to that, the `FlutterTest` font generally provides more precise and font-
 
 **Example** 
 
-In a paragraph with [`fontSize = 14.0`](https://master-api.flutter.dev/flutter/painting/TextStyle/fontSize.html), [`textScaleFactor = 1.0`](https://master-api.flutter.dev/flutter/painting/TextPainter/textScaleFactor.html), 
-and `FlutterTest` is the only typeface used, the lines will be 14 pixels tall each, and the ascend of each line will be `0.75 em * 14pt = 10.5pt`, the descent of each line will be `0.25 em * 14pt = 3.5pt`.
-
-In other words, you can expect this test to pass on all platforms (except the web HTML renderer):
-
+You can expect this test to pass on all platforms (currently with the exception of the web HTML renderer):
 ```dart
 final painter = TextPainter(
   text: const TextSpan(
@@ -34,9 +30,9 @@ final painter = TextPainter(
 final lineMetrics = textPainer.computeLineMetrics().first;
 
 expect(lineMetrics.height, 14.0);
-expect(lineMetrics.ascent, 10.5);
-expect(lineMetrics.descent, 3.5);
-// 'text' is 4 glyphs.
+expect(lineMetrics.ascent, 10.5); // 0.75em * 14.0pt
+expect(lineMetrics.descent, 3.5); // 0.25em * 14.0pt 
+// 'text' is 4 glyphs. Most glyphs are as wide as they are tall.
 expect(lineMetrics.width, 14.0 * 4);
 ```
 While with the `Ahem` font you would get [slightly different metrics on different platforms](https://github.com/flutter/flutter/issues/62819), since they use different font engines to scale the font.
