@@ -17,8 +17,8 @@ Thanks to that, the `FlutterTest` font generally provides more precise and font-
 
 **Example** 
 
-if [`fontSize = 14.0`](https://master-api.flutter.dev/flutter/painting/TextStyle/fontSize.html), [`textScaleFactor = 1.0`](https://master-api.flutter.dev/flutter/painting/TextPainter/textScaleFactor.html), 
-and `FlutterTest` is the only typeface used in the paragraph, then the lines will be 14 pixels tall each, and the ascend of each line will be `0.75 em * 14pt = 10.5pt`, the descent of each line will be `0.25 em * 14pt = 3.5pt`.
+In a paragraph with [`fontSize = 14.0`](https://master-api.flutter.dev/flutter/painting/TextStyle/fontSize.html), [`textScaleFactor = 1.0`](https://master-api.flutter.dev/flutter/painting/TextPainter/textScaleFactor.html), 
+and `FlutterTest` is the only typeface used, the lines will be 14 pixels tall each, and the ascend of each line will be `0.75 em * 14pt = 10.5pt`, the descent of each line will be `0.25 em * 14pt = 3.5pt`.
 
 In other words, you can expect this test to pass on all platforms (except the web HTML renderer):
 
