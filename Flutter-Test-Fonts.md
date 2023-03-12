@@ -52,7 +52,7 @@ The remaining glyphs (for example, **Full Advance**, **1/2 Advance**) are define
 
 ### Glyph Mapping
 
-Unmapped codepoints will be mapped to the **.notdef** glyph in the framework test environment.
+Unmapped codepoints will be mapped to the **.notdef** glyph in the test environment.
 
 |     \ Script <br />Glyph | DFLT | grek | hani | latn |
  | :---  | :----:  | :----:  | :----:  | :----: |
