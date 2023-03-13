@@ -45,7 +45,8 @@ We are increasingly confident that Impeller on iOS will meet the rendering needs
   * Fixed but not yet in stable.
 * ~~Support for the `textureCoordinates` argument to the `Vertices` constructor is not yet implemented ([docs](https://api.flutter.dev/flutter/dart-ui/Vertices-class.html)). ([#109956](https://github.com/flutter/flutter/issues/109956))~~
   * Fixed but not yet in stable.
-* Setting `Paint.shader` in text styles is not yet implemented. ([#120003](https://github.com/flutter/flutter/issues/120003))
+* ~~Setting `Paint.shader` in text styles is not yet implemented. ([#120003](https://github.com/flutter/flutter/issues/120003))~~
+  * Fixed but not yet in stable.
 
 We expect to close these gaps over the coming months. Users may also notice minor visual differences in rendering between Skia and Impeller. These minor differences may or may not be bugs, so please don’t hesitate to file issues.
 
