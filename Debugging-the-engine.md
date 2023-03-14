@@ -86,12 +86,22 @@ Then hit the "Attach debugger" button in Android Studio, click "Show all process
 Compiling the engine creates a Visual Studio solution file. You can use it to debug the engine:
 
 1. Launch your Flutter app using `flutter run --local-engine host_debug_unopt -d windows`
-2. Using Visual Studio, open the solution file `.\out\host_debug_unopt\all.sln`
-3. Open `Debug` > `Attach to Process...` (or press `CTRL+ALT+P`)
-4. Choose your Flutter app using either `Select Window`, or, the list of available processes.
-5. Press the `Attach` button
+2. Using Visual Studio, open the solution file `.\out\host_debug_unopt\my_project.sln`
 
-You should now be able to set breakpoints and debug. Have fun!
+You can attach Visual Studio to a running app:
+1. Open `Debug` > `Attach to Process...` (or press `CTRL+ALT+P`)
+2. Choose your Flutter app using either `Select Window`, or, the list of available processes.
+3. Press the `Attach` button
+
+Alternatively, you can launch your Flutter app using Visual Studio:
+1. Stop the app if it is running using `flutter run`.
+2. In the `Solution Explorer` pane, right click the project whose name matches your app, and select `Set as Startup Project`
+
+   ![Set as Startup Project example](https://user-images.githubusercontent.com/737941/215009513-d31c59fd-1f54-44d9-a702-6dd3fdf71492.png)
+
+3. Now run your app by pressing `F5` or `DEBUG` > `Start Debugging`. This will launch your app with Visual Studio's debugger attached.
+
+Read this guide to [learn how to debug C++ using Visual Studio](https://learn.microsoft.com/visualstudio/debugger/getting-started-with-the-debugger-cpp?view=vs-2022).
 
 ## Logging in the engine
 
