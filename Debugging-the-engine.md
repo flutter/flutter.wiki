@@ -91,16 +91,16 @@ Compiling the engine creates a Visual Studio solution file. You can use it to de
 4. Choose your Flutter app using either `Select Window`, or, the list of available processes.
 5. Press the `Attach` button
 
-Alternatively, you can launch your Flutter app using Visual Studio:
+Alternatively, you can also debug your Flutter app. This lets you debug your app's runner,
+its plugins, and the Flutter engine from a single Visual Studio solution:
 
-1. Build your Flutter app using a locally built engine using `flutter run --local-engine host_debug_unopt -d windows`
-2. Stop your Flutter app
-3. Using Visual Studio, open the Flutter app's `.\build\windows\project_name.sln`
-2. In the `Solution Explorer` pane, right click the project whose name matches your app, and select `Set as Startup Project`
+1. Build your Flutter app using a locally built engine using `flutter build windows --debug --local-engine host_debug_unopt`
+2. Using Visual Studio, open the Flutter app's `.\build\windows\<project_name>.sln`
+3. In the `Solution Explorer` pane, right click the project whose name matches your app, and select `Set as Startup Project`
 
    ![Set as Startup Project example](https://user-images.githubusercontent.com/737941/215009513-d31c59fd-1f54-44d9-a702-6dd3fdf71492.png)
 
-3. Now run your app by pressing `F5` or `DEBUG` > `Start Debugging`. This will launch your app with Visual Studio's debugger attached.
+4. Now run your app by pressing `F5` or `DEBUG` > `Start Debugging`. This will launch your app with Visual Studio's debugger attached.
 
 Read this guide to [learn how to debug C++ using Visual Studio](https://learn.microsoft.com/visualstudio/debugger/getting-started-with-the-debugger-cpp?view=vs-2022).
 
