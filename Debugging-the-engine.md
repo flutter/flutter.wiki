@@ -91,8 +91,8 @@ Compiling the engine creates a Visual Studio solution file. You can use it to de
 4. Choose your Flutter app using either `Select Window`, or, the list of available processes.
 5. Press the `Attach` button
 
-Alternatively, you can also debug your Flutter app. This lets you debug your app's runner,
-its plugins, and the Flutter engine from a single Visual Studio solution:
+Building a Flutter app also creates a Visual Studio solution file. You can use it to debug the
+engine, your app's runner, and your app's plugins:
 
 1. Build your Flutter app using a locally built engine using `flutter build windows --debug --local-engine host_debug_unopt`
 2. Using Visual Studio, open the Flutter app's `.\build\windows\<project_name>.sln`
