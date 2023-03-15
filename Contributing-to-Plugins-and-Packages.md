@@ -108,6 +108,19 @@ Because we prefer to minimize breaking changes to packages after 1.0, breaking c
 1. Land all of the breaking change PRs. This step should be done in a relatively short window of time (thus the advance preparation above) to avoid having the plugin be unpublishable for longer than necessary. The PRs will pass CI once rebased, since the version check is disabled for unpublishable packages.
 1. Once all breaking changes have landed, land a final PR to update the version and remove `publish_to: none`.
 
+## Dependencies
+
+We try to minimize external package dependencies as much as possible, where "external" means packages that are not generally within the control of the Flutter or Dart teams (Examples non-external packages include `sdk:` dependencies, packages in flutter/packages, and packages published by dart.dev). This is for several reasons:
+- Maintainability:
+    - We have a policy of always supporting Flutter `master`; if we can't guarantee that fixes for breaking changes can be landed immediately in dependencies, it can block our roller.
+    - If a package is abandoned by its authors, we will have to fork or migrate in order to unblock the entire repository.
+    - External packages increase our expose to out-of-band breakage (e.g., if breaking change is published without following semver).
+- Security: We cannot make any guarantees about the code in an external package. For example, if a package we depend on is later taken over by a malicious actor, our dependency would expose all clients of our own package to potential attack via the transitive dependency.
+
+If you are considering adding an external dependency:
+- Consider other options, and discuss with #hackers-ecosystem in Discord.
+- If you add a `dev_dependency` on an external package, pin it to a specific version if at all possible.
+
 ## Platform Support
 
 The goal is to have any plugin feature work on every platform on which that feature makes sense; having a lot of features that are only partially implemented across platforms is often confusing and frustrating for developers trying to use those plugins. However, a single developer will not always have the expertise to implement a feature across all supported platforms.
