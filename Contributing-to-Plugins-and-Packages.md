@@ -120,6 +120,7 @@ We try to minimize external package dependencies as much as possible, where "ext
 If you are considering adding an external dependency:
 - Consider other options, and discuss with #hackers-ecosystem in Discord.
 - If you add a `dev_dependency` on an external package, pin it to a specific version if at all possible.
+- If you add a `dependency` on an external package in an `example/`, pin it to a specific version if at all possible.
 
 ## Platform Support
 
