@@ -85,8 +85,8 @@ Then hit the "Attach debugger" button in Android Studio, click "Show all process
 
 Compiling the engine creates a Visual Studio solution file. You can use it to debug the engine:
 
-1. Launch your Flutter app using `flutter run --local-engine host_debug_unopt -d windows`
-2. Using Visual Studio, open the solution file `.\out\host_debug_unopt\all.sln`
+1. Launch your Flutter app using a locally built engine `flutter run -d windows --local-engine host_debug_unopt`
+2. Using Visual Studio, open the engine's solution file `.\out\host_debug_unopt\all.sln`
 3. Open `Debug` > `Attach to Process...` (or press `CTRL+ALT+P`)
 4. Choose your Flutter app using either `Select Window`, or, the list of available processes.
 5. Press the `Attach` button
