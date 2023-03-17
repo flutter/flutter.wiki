@@ -1,3 +1,66 @@
+## 2023-03-17
+
+### Notable issues
+- `ffx` hogging CPU on macOS [#121288](https://github.com/flutter/flutter/issues/121288)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 170, closed 73 (42.94%).
+
+In total closed 112 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 30.36% |
+| Fixed | 24.11% |
+| Invalid | 38.39% |
+| Solved | 7.14% |
+
+Issues closed due to inactivity:  36
+
+#### Flutter/website
+
+New website issues triaged 2, closed 0 (0%)
+
+In total closed 8 issue during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Fixed | 100% |
+
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 1, closed 0 (0%)
+
+No issues closed during the week
+
+#### Googleads-mobile-flutter
+
+New googleads issue triaged 4, closed 3 (75%)
+
+In total closed 3 issue during the week
+
+| Reason for closing | | 
+| -- | -- |
+| invalid | 100% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 15, closed 3 (20%).
+
+In total closed 15 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 13.3% |
+| fixed | 26.7% |
+| no-response | 40.0% |
+| solution provided | 13.3% |
+| user issue | 6.7% |
+
 ## 2023-03-10
 
 ### Notable issues
