@@ -44,7 +44,7 @@ paused state and wait for connection from a debugger. This option lets you set b
 before the test runs.
 
 To run analysis and all the tests for the entire Flutter repository, the same way that Cirrus
-runs them, run `dart dev/bots/test.dart` and `dart dev/bots/analyze.dart`.
+runs them, run `dart dev/bots/test.dart` and `dart --enable-asserts dev/bots/analyze.dart`.
 
 If you've built your own flutter engine (see [[Setting up the Engine development environment]]), you
 can pass `--local-engine` to change what flutter shell `flutter test` uses. For example,
