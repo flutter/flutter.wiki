@@ -26,7 +26,8 @@ The general process for submitting code to a Flutter repository is as follows:
    before it can land, having an issue means we have somewhere to point to the code when
    we close the PR without landing it, so other people can take it over.
 
-3. Discuss your design on the issue. You may find it useful to create a Google Doc to
+3. Discuss your design on the issue. See [[Design Documents]] for advice.
+   You may find it useful to create a Google Doc to
    solicit feedback (use the template at [flutter.dev/go/template](https://flutter.dev/go/template)).
    You may wish to e-mail the mailing list, or discuss the topic
    on our [[Chat]] channels. The more buy-in you get from the rest of the
