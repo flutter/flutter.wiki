@@ -544,7 +544,7 @@ The release team triage both internal issues and external issues on GitHub. The 
 [Flutter's GitHub](https://github.com/flutter/flutter/issues/new) with the label
 "team: release".
 * [blockers in better flutter releases](https://github.com/flutter/flutter/projects/153#column-16926711)
-* [remaining team:release bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+label%3A%22team%3A+release%22+-label%3A%22passed+secondary+triage%22)
+* [remaining team:release bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+label%3A%22team%3A+release%22+-label%3A%22passed+secondary+triage%22+-label%3A%22P0%22+-label%3A%22P1%22+-label%3A%22P2%22+-label%3A%22P3%22+-label%3A%22P4%22+-label%3A%22P5%22+)
 
 ## Adding a new team
 
