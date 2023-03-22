@@ -102,8 +102,23 @@ The following `launch.json` config will allow you to debug the Flutter tool:
 
 Note that:
 
-1. The current workspace directory is assumed to be https://github.com/flutter/flutter/tree/master/packages/flutter_tools.
+1. The current workspace directory is assumed to be the [root of the flutter_tools package](https://github.com/flutter/flutter/tree/master/packages/flutter_tools).
 2. Update `args` to be whatever arguments you want passed to the tool (i.e. which sub-command you want to debug).
+3. To debug the `flutter` command-line tool while running a `flutter` project, add `cwd` to the configuration with the path of the project.
+
+```
+"configurations": [
+        {
+            "name": "flutter_tools",
+            ...
+            "cwd": "/path/to/flutter/project",
+        }
+]
+```
+
+Also, ensure `flutter_tools (flutter)` is selected on the Debug tab.
+
+![Screenshot 2023-03-22 at 3 08 34 PM](https://user-images.githubusercontent.com/15619084/227027470-a50661bc-98fd-4b6d-afc6-8b6cc7e399ca.png)
 
 With this configured, set a breakpoint(s) inline in a source file, and start debugging from the menu with Run -> Start Debugging.
 
