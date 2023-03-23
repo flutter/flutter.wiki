@@ -102,6 +102,7 @@ Flutter Wiki
 - [[Flutter migrate]]
 
 ## Infrastructure Information
+- [[Autosubmit bot]]
 - [[Dashboards]]
 - [[Infra Ticket Queue]]
 - [[Autorollers]]
