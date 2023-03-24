@@ -1,0 +1,82 @@
+## How a frame begins
+
+All frames are born with a call to `Animator::RequestFrame` in the
+[Animator][animator].
+
+A frame may be requested for a variety of reasons, ranging from resizing the
+Flutter view, to lifecycle events like backgrounding or foregrounding an app, to
+requests from either the app (via dart:ui's
+[PlatformDispatcher.scheduleFrame][scheduleFrame]) or the embedder (via the
+[embedder API][embedderAPI]'s `FlutterEngineScheduleFrame`).
+
+Flutter does some minimal housekeeping when a frame is requested, primarily to
+ignore any duplicate requests to schedule a frame before the frame is actually
+produced.
+
+At this point, Flutter [waits for a vsync][vsyncWaiter] from the operating
+system.
+
+[animator]: https://github.com/flutter/engine/blob/main/shell/common/animator.h
+[scheduleFrame]: https://api.flutter.dev/flutter/dart-ui/PlatformDispatcher/scheduleFrame.html
+[embedderAPI]: https://github.com/flutter/engine/blob/main/shell/platform/embedder/embedder.h
+[vsyncWaiter]: https://github.com/flutter/engine/blob/main/shell/common/vsync_waiter.h
+
+
+## Building the frame
+
+At the heart of Flutter's graphics workflow is the frame [pipeline][pipeline].
+The pipeline is responsible for coordinating work between the UI thread, where
+the application code runs, and the Raster thread, where rasterization and
+compositing is performed.
+
+When a vsync occurs, Flutter begins the work of producing the frame in the
+aptly-named `Animator::BeginFrame`. At this point, the animator reserves a spot
+in the pipeline and notifies the framework to begin the process of producing a
+frame by triggering the [`PlatformDispatcher.onBeginFrame`][onBeginFrame]
+dart:ui callback.
+
+When using the engine with the Flutter framework, `onBeginFrame` is handled by
+[handleBeginFrame][handleBeginFrame] in the framework, whose job it is to kick
+off the production of a [Scene][scene] in the framework. A good overview of this
+process can be found in the documentation of
+[RendererBinding.drawFrame][drawFrame]. This process ultimately culminates in
+the production of a `Scene` which is handed back to the engine through a call to
+[`View.render(Scene)`][viewRender].
+
+On the engine side, a `Scene` is represented as a [`LayerTree`][layerTree]. Calling
+`View.render` hands the layer tree to the Animator in a call to
+`Animator::Render` which posts the layer tree to the pipeline and notifies the
+Rasterizer that it's time to start rasterizing the frame.
+
+[pipeline]: https://github.com/flutter/engine/blob/main/shell/common/pipeline.h
+[onBeginFrame]: https://api.flutter.dev/flutter/dart-ui/PlatformDispatcher/onBeginFrame.html
+[handleBeginFrame]: https://api.flutter.dev/flutter/scheduler/SchedulerBinding/handleBeginFrame.html
+[drawFrame]: https://api.flutter.dev/flutter/rendering/RendererBinding/drawFrame.html
+[scene]: https://api.flutter.dev/flutter/dart-ui/Scene-class.html
+[viewRender]: https://api.flutter.dev/flutter/dart-ui/FlutterView/render.html
+[layerTree]: https://github.com/flutter/engine/blob/main/flow/layers/layer_tree.h
+
+## Rasterizing the frame
+
+Rasterization is the process of converting the in-memory layer tree into pixels
+on a surface. All rasterization in Flutter happens on the Raster thread. On some
+platforms, the Raster thread and the Platform thread may be the same thread.
+
+Rasterization starts with a call to `Rasterizer::Draw` in the
+[Rasterizer][rasterizer]. At list point, the recently-produced `LayerTree` is
+pulled from the pipeline. The rasterizer does a quick check to see whether the app is
+running in headless mode (e.g. backgrounded) and if so, the frame is discarded; otherwise,
+rasterization proceeds.
+
+Rasterization begins with a request for a surface to which the GPU can draw via a call
+to `Surface::AcquireFrame`. This delegates to platform-specific code implemented in
+each embedder in response to callbacks configured in `FlutterRendererConfig`. 
+
+Once a surface is acquired, the layer tree is rasterized to the surface via recursive
+`LayerTree::Preroll` and `LayerTree::Paint` calls through the layers. Behavior of these
+calls is specific to each layer type, but in the end, generally resolves to drawing via
+either either Skia or Impeller.
+
+[rasterizer]: https://github.com/flutter/engine/blob/main/shell/common/rasterizer.h
+
+TODO(cbracken): Finish this page!
