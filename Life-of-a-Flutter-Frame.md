@@ -1,3 +1,5 @@
+This page attempts to describe the life of a Flutter Frame in the engine from initial trigger to rasterization, to presentation, and finally destruction/recycling. For an overview of the Framework side of this process, see the tech talk [Flutter's Rendering Pipeline](https://www.youtube.com/watch?v=UUfXWzp0-DU).
+
 ## How a frame begins
 
 All frames are born with a call to `Animator::RequestFrame` in the
