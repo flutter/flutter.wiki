@@ -1,4 +1,6 @@
-This page attempts to describe the life of a Flutter Frame in the engine from initial trigger to rasterization, presentation, and finally destruction/recycling. For an overview of the Framework side of this process, see the [Flutter's Rendering Pipeline][renderingPipelineTalk] tech talk.
+Flutter apps work by transforming the widget tree in an application to a render tree that describes how to graphically render the widgets onscreen, as well as by animating in response to input events or the passage of time. We refer to a single still image within the sequence of images composing an animation as a frame, similar to a frame in a movie filmstrip.
+
+This page attempts to describe the life of a Flutter frame in the engine from initial trigger to rasterization, presentation, and finally destruction/recycling. For an overview of the Framework side of this process, see the [Flutter's Rendering Pipeline][renderingPipelineTalk] tech talk.
 
 ## How a frame begins
 
@@ -13,7 +15,7 @@ Once a frame is scheduled, Flutter [waits for a vsync][vsyncWaiter] from the ope
 
 ## Building the frame
 
-At the heart of Flutter's graphics workflow is the frame [pipeline][pipeline]. The pipeline is responsible for coordinating work between the UI thread, where the application code runs, and the Raster thread, where rasterization and compositing is performed.
+At the heart of Flutter's graphics workflow is the frame [pipeline][pipeline]. The pipeline is responsible for coordinating work between the UI thread, where the application code runs, and the Raster thread, where rasterization and compositing is performed. See the [threading section][engineArchThreading] of the Engine Architecture wiki for more details on threading in the engine.
 
 When a vsync occurs, Flutter begins the work of producing the frame in the aptly-named `Animator::BeginFrame`. At this point, the animator reserves a spot in the pipeline and notifies the framework to begin the process of producing a frame by triggering the [`PlatformDispatcher.onBeginFrame`][onBeginFrame] dart:ui callback.
 
