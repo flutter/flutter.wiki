@@ -29,10 +29,9 @@ Rasterization starts with a call to `Rasterizer::Draw` in the [Rasterizer][raste
 
 Rasterization begins with a request for a surface to which the GPU can draw via a call to `Surface::AcquireFrame`. This delegates to platform-specific code implemented in each embedder in response to callbacks configured in `FlutterRendererConfig`. 
 
-Once a surface is acquired, the [LayerTree][layer_tree] is rasterized to the surface via recursive `Preroll` and `Paint` calls through the layers. Behavior of these calls is specific to each layer type, but in the end, generally resolves to drawing via either either Skia or Impeller.  Once the layer tree has been walked and all graphics operations have been collected, the frame is submitted to the GPU, and embedders are provided a callback to perform further platform-specific handling on their part.
+Once a surface is acquired, the [LayerTree][layer_tree] is rasterized to the surface via recursive `Preroll` and `Paint` calls through the layers. Behavior of these calls is specific to each layer type, but in the end, generally resolves to drawing via either either Skia or Impeller.  Once the layer tree has been walked and all graphics operations have been collected, the frame is submitted to the GPU, and embedders are provided a callback to perform further platform-specific handling on their part -- typically presenting the surface via the platform-specific view implementation.
 
 The above process is repeated until the pipeline is empty.
-
 
 TODO(cbracken): Finish this page!
 
