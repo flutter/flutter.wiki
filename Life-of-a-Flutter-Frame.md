@@ -25,9 +25,9 @@ On the engine side, a `Scene` is represented as a [`LayerTree`][layerTree]. Call
 
 Rasterization is the process of converting the in-memory layer tree into pixels on a surface. All rasterization in Flutter happens on the Raster thread. On some platforms, the Raster thread and the Platform thread may be the same thread.
 
-Rasterization starts with a call to `Rasterizer::Draw` in the [Rasterizer][rasterizer]. At list point, the recently-produced `LayerTree` is pulled from the pipeline. The rasterizer does a quick check to see whether the app is running in headless mode (e.g. backgrounded) and if so, the frame is discarded; otherwise, rasterization proceeds.
+Rasterization starts with a call to the `Draw` method in the [Rasterizer][rasterizer]. At list point, the recently-produced `LayerTree` is pulled from the pipeline. The rasterizer does a quick check to see whether the app is running in headless mode (e.g. backgrounded) and if so, the frame is discarded; otherwise, rasterization proceeds.
 
-Rasterization begins with a request for a surface to which the GPU can draw via a call to `Surface::AcquireFrame`. This delegates to platform-specific code implemented in each embedder in response to callbacks configured in `FlutterRendererConfig`. 
+Rasterization begins with a request for a surface to which the GPU can draw via a call to the `AcquireFrame` method of [Surface][surface]. This delegates platform-specific code implemented in each embedder in response to callbacks configured in `FlutterRendererConfig` which acquires an appropriate Metal, OpenGL, Vulkan, or software surface for use by the rasterizer.
 
 Once a surface is acquired, the [LayerTree][layer_tree] is rasterized to the surface via recursive `Preroll` and `Paint` calls through the layers. Behavior of these calls is specific to each layer type, but in the end, generally resolves to drawing via either either Skia or Impeller.  Once the layer tree has been walked and all graphics operations have been collected, the frame is submitted to the GPU, and embedders are provided a callback to perform further platform-specific handling on their part -- typically presenting the surface via the platform-specific view implementation.
 
@@ -47,6 +47,7 @@ TODO(cbracken): Finish this page!
 [rasterizer]: https://github.com/flutter/engine/blob/main/shell/common/rasterizer.h
 [renderingPipelineTalk]: https://www.youtube.com/watch?v=UUfXWzp0-DU
 [scene]: https://api.flutter.dev/flutter/dart-ui/Scene-class.html
+[surface]: https://github.com/flutter/engine/blob/main/flow/surface.h
 [scheduleFrame]: https://api.flutter.dev/flutter/dart-ui/PlatformDispatcher/scheduleFrame.html
 [viewRender]: https://api.flutter.dev/flutter/dart-ui/FlutterView/render.html
 [vsyncWaiter]: https://github.com/flutter/engine/blob/main/shell/common/vsync_waiter.h
