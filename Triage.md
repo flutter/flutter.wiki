@@ -548,7 +548,7 @@ Google's release team triages issues on GitHub and Google-internal issues. The g
 
 ## Google Testing
 
-Google Testing is currently supported by the release eng team. Most issues on GitHub relating to Google Testing are "umbrella bugs" that point to several Google-internal bugs with specific issues.
+Google Testing is currently supported by the release eng team. Most issues on GitHub relating to Google Testing are "umbrella bugs" that point to several Google-internal bugs with specific action items.
 
 * [team: google testing bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+label%3A%22team%3A+google%20testing%22+-label%3A%22passed+secondary+triage%22+-label%3A%22P0%22+-label%3A%22P1%22+-label%3A%22P2%22+-label%3A%22P3%22+-label%3A%22P4%22+-label%3A%22P5%22+)
 
