@@ -1,4 +1,4 @@
-This page attempts to describe the life of a Flutter Frame in the engine from initial trigger to rasterization, to presentation, and finally destruction/recycling. For an overview of the Framework side of this process, see the tech talk [Flutter's Rendering Pipeline](https://www.youtube.com/watch?v=UUfXWzp0-DU).
+This page attempts to describe the life of a Flutter Frame in the engine from initial trigger to rasterization, presentation, and finally destruction/recycling. For an overview of the Framework side of this process, see the tech talk [Flutter's Rendering Pipeline](https://www.youtube.com/watch?v=UUfXWzp0-DU).
 
 ## How a frame begins
 
@@ -32,6 +32,8 @@ Rasterization begins with a request for a surface to which the GPU can draw via 
 Once a surface is acquired, the [LayerTree][layer_tree] is rasterized to the surface via recursive `Preroll` and `Paint` calls through the layers. Behavior of these calls is specific to each layer type, but in the end, generally resolves to drawing via either either Skia or Impeller.  Once the layer tree has been walked and all graphics operations have been collected, the frame is submitted to the GPU, and embedders are provided a callback to perform further platform-specific handling on their part -- typically presenting the surface via the platform-specific view implementation.
 
 The above process is repeated until the pipeline is empty.
+
+## Cleaning up presented frames
 
 TODO(cbracken): Finish this page!
 
