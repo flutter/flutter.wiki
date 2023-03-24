@@ -42,6 +42,7 @@ TODO(cbracken): Finish this page!
 [animator]: https://github.com/flutter/engine/blob/main/shell/common/animator.h
 [drawFrame]: https://api.flutter.dev/flutter/rendering/RendererBinding/drawFrame.html
 [embedderAPI]: https://github.com/flutter/engine/blob/main/shell/platform/embedder/embedder.h
+[engineArchThreading]: https://github.com/flutter/flutter/wiki/The-Engine-architecture#threading
 [handleBeginFrame]: https://api.flutter.dev/flutter/scheduler/SchedulerBinding/handleBeginFrame.html
 [layerTree]: https://github.com/flutter/engine/blob/main/flow/layers/layer_tree.h
 [onBeginFrame]: https://api.flutter.dev/flutter/dart-ui/PlatformDispatcher/onBeginFrame.html
