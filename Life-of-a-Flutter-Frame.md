@@ -8,7 +8,7 @@ A frame may be requested for a variety of reasons, ranging from resizing the Flu
 
 Flutter does some minimal housekeeping when a frame is requested, primarily to ignore any duplicate requests to schedule a frame before the frame is actually produced.
 
-At this point, Flutter [waits for a vsync][vsyncWaiter] from the operating system.
+Once a frame is scheduled, Flutter [waits for a vsync][vsyncWaiter] from the operating system to proceed.
 
 
 ## Building the frame
