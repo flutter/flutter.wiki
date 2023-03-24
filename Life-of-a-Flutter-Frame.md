@@ -10,11 +10,6 @@ Flutter does some minimal housekeeping when a frame is requested, primarily to i
 
 At this point, Flutter [waits for a vsync][vsyncWaiter] from the operating system.
 
-[animator]: https://github.com/flutter/engine/blob/main/shell/common/animator.h
-[scheduleFrame]: https://api.flutter.dev/flutter/dart-ui/PlatformDispatcher/scheduleFrame.html
-[embedderAPI]: https://github.com/flutter/engine/blob/main/shell/platform/embedder/embedder.h
-[vsyncWaiter]: https://github.com/flutter/engine/blob/main/shell/common/vsync_waiter.h
-
 
 ## Building the frame
 
@@ -26,14 +21,6 @@ When using the engine with the Flutter framework, `onBeginFrame` is handled by [
 
 On the engine side, a `Scene` is represented as a [`LayerTree`][layerTree]. Calling `View.render` hands the layer tree to the Animator in a call to `Animator::Render` which posts the layer tree to the pipeline and notifies the Rasterizer that it's time to start rasterizing the frame.
 
-[pipeline]: https://github.com/flutter/engine/blob/main/shell/common/pipeline.h
-[onBeginFrame]: https://api.flutter.dev/flutter/dart-ui/PlatformDispatcher/onBeginFrame.html
-[handleBeginFrame]: https://api.flutter.dev/flutter/scheduler/SchedulerBinding/handleBeginFrame.html
-[drawFrame]: https://api.flutter.dev/flutter/rendering/RendererBinding/drawFrame.html
-[scene]: https://api.flutter.dev/flutter/dart-ui/Scene-class.html
-[viewRender]: https://api.flutter.dev/flutter/dart-ui/FlutterView/render.html
-[layerTree]: https://github.com/flutter/engine/blob/main/flow/layers/layer_tree.h
-
 ## Rasterizing the frame
 
 Rasterization is the process of converting the in-memory layer tree into pixels on a surface. All rasterization in Flutter happens on the Raster thread. On some platforms, the Raster thread and the Platform thread may be the same thread.
@@ -42,9 +29,22 @@ Rasterization starts with a call to `Rasterizer::Draw` in the [Rasterizer][raste
 
 Rasterization begins with a request for a surface to which the GPU can draw via a call to `Surface::AcquireFrame`. This delegates to platform-specific code implemented in each embedder in response to callbacks configured in `FlutterRendererConfig`. 
 
-Once a surface is acquired, the [layer tree][layer_tree] is rasterized to the surface via recursive `Preroll` and `Paint` calls through the layers. Behavior of these calls is specific to each layer type, but in the end, generally resolves to drawing via either either Skia or Impeller.
+Once a surface is acquired, the [LayerTree][layer_tree] is rasterized to the surface via recursive `Preroll` and `Paint` calls through the layers. Behavior of these calls is specific to each layer type, but in the end, generally resolves to drawing via either either Skia or Impeller.  Once the layer tree has been walked and all graphics operations have been collected, the frame is submitted to the GPU, and embedders are provided a callback to perform further platform-specific handling on their part.
 
-[rasterizer]: https://github.com/flutter/engine/blob/main/shell/common/rasterizer.h
-[layer_tree]: https://github.com/flutter/engine/blob/main/flow/layers/layer_tree.h
+The above process is repeated until the pipeline is empty.
+
 
 TODO(cbracken): Finish this page!
+
+[animator]: https://github.com/flutter/engine/blob/main/shell/common/animator.h
+[drawFrame]: https://api.flutter.dev/flutter/rendering/RendererBinding/drawFrame.html
+[embedderAPI]: https://github.com/flutter/engine/blob/main/shell/platform/embedder/embedder.h
+[handleBeginFrame]: https://api.flutter.dev/flutter/scheduler/SchedulerBinding/handleBeginFrame.html
+[layerTree]: https://github.com/flutter/engine/blob/main/flow/layers/layer_tree.h
+[onBeginFrame]: https://api.flutter.dev/flutter/dart-ui/PlatformDispatcher/onBeginFrame.html
+[pipeline]: https://github.com/flutter/engine/blob/main/shell/common/pipeline.h
+[rasterizer]: https://github.com/flutter/engine/blob/main/shell/common/rasterizer.h
+[scene]: https://api.flutter.dev/flutter/dart-ui/Scene-class.html
+[scheduleFrame]: https://api.flutter.dev/flutter/dart-ui/PlatformDispatcher/scheduleFrame.html
+[viewRender]: https://api.flutter.dev/flutter/dart-ui/FlutterView/render.html
+[vsyncWaiter]: https://github.com/flutter/engine/blob/main/shell/common/vsync_waiter.h
