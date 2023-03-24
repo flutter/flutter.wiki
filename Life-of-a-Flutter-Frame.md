@@ -2,7 +2,7 @@ This page attempts to describe the life of a Flutter Frame in the engine from in
 
 ## How a frame begins
 
-All frames are born with a call to `Animator::RequestFrame` in the [Animator][animator].
+All frames are born with a call to `RequestFrame` in the [Animator][animator].
 
 A frame may be requested for a variety of reasons, ranging from resizing the Flutter view, to lifecycle events like backgrounding or foregrounding an app, to requests from either the app (via dart:ui's [PlatformDispatcher.scheduleFrame][scheduleFrame]) or the embedder (via the [embedder API][embedderAPI]'s `FlutterEngineScheduleFrame`).
 
