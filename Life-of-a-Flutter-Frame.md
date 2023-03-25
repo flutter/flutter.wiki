@@ -41,9 +41,9 @@ Once a surface is acquired, the [LayerTree][layerTree] is rasterized to the surf
 
 The above process is repeated until the pipeline is empty.
 
-## Cleaning up presented frames
+## Cleaning up frame resources
 
-TODO(cbracken): Finish this page!
+TODO(cbracken): write this up using [this patch](https://github.com/flutter/engine/pull/38038) as a reference.
 
 [animator]: https://github.com/flutter/engine/blob/main/shell/common/animator.h
 [drawFrame]: https://api.flutter.dev/flutter/rendering/RendererBinding/drawFrame.html
