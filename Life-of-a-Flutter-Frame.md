@@ -27,7 +27,7 @@ When a vsync occurs, Flutter begins the work of producing the frame in [Animator
 
 When using the engine with the Flutter framework, `onBeginFrame` is handled by [handleBeginFrame][handleBeginFrame] in the framework, whose job it is to kick off the production of a [Scene][scene] in the framework. A good overview of this process can be found in the documentation of [RendererBinding.drawFrame][drawFrame] and the [Flutter's Rendering Pipeline][renderingPipelineTalk] tech talk. This process ultimately culminates in the production of a `Scene` which is handed back to the engine through a call to [View.render][viewRender].
 
-On the engine side, a `Scene` is represented as a [LayerTree][layerTree]. Calling `View.render` hands the layer tree to the Animator in a call to `Animator::Render` which posts the layer tree to the pipeline and notifies the Rasterizer that it's time to start rasterizing the frame.
+On the engine side, a `Scene` is represented as a [LayerTree][layerTree]. Calling `View.render` hands the layer tree to the Animator via a call its `Render` method, which posts the layer tree to the pipeline and notifies the Rasterizer that it's time to start rasterizing the frame.
 
 ## Rasterizing the frame
 
