@@ -33,7 +33,7 @@ On the engine side, a `Scene` is represented as a [`LayerTree`][layerTree]. Call
 
 Rasterization is the process of converting the in-memory layer tree into pixels on a surface. All rasterization in Flutter happens on the Raster thread. On some platforms, the Raster thread and the Platform thread may be the same thread.
 
-Rasterization starts with a call to the `Draw` method in the [Rasterizer][rasterizer]. At list point, the recently-produced `LayerTree` is pulled from the pipeline. The rasterizer does a quick check to see whether the app is running in headless mode (e.g. backgrounded) and if so, the frame is discarded; otherwise, rasterization proceeds.
+Rasterization starts with a call to the `Draw` method in the [Rasterizer][rasterizer]. At this point, the recently-produced `LayerTree` is pulled from the pipeline. The rasterizer does a quick check to see whether the app is running in headless mode (e.g. backgrounded) and if so, the frame is discarded; otherwise, rasterization proceeds.
 
 Rasterization begins with a request for a surface to which the GPU can draw via a call to the `AcquireFrame` method of [Surface][surface]. This delegates platform-specific code implemented in each embedder in response to callbacks configured in `FlutterRendererConfig` which acquires an appropriate Metal, OpenGL, Vulkan, or software surface for use by the rasterizer.
 
