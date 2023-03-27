@@ -645,6 +645,17 @@ image::https://user-images.githubusercontent.com/348942/28338544-2c3681b8-6bbe-1
 When creating diagrams, make sure to provide alternative text https://html.spec.whatwg.org/multipage/images.html#alt[as described in the HTML specification].
 
 
+### Link to Widget of the Week videos
+
+Link to a widget's Flutter Widget of the Week video if it has one:
+
+```dart
+/// {@youtube 560 315 https://www.youtube.com/watch?v=<id>}
+```
+
+The first two arguments are the video's width and height. These should be `560` and `315` respectively.
+
+
 ### Clearly mark deprecated APIs
 
 We have conventions around deprecation. See the https://github.com/flutter/flutter/wiki/Tree-hygiene#deprecation[Tree Hygiene] page for more details.
