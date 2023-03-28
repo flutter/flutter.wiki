@@ -3,7 +3,7 @@ Hybrid composition refers to the ability of composing native views alongside Flu
 ## Android
 *Requires API level 19*
 
-Starting from Flutter 1.20.0, hybrid composition can be used on Android. This new feature fixes [most of the issues](https://github.com/flutter/flutter/wiki/Android-Platform-Views#associated-problems-and-workarounds) with the existing platform view approach. In particular, accessibility and keyboard related issues.
+Starting from Flutter 1.20.0, hybrid composition can be used on Android. This new feature fixes most of the [issues with the preview platform view approach](https://github.com/flutter/flutter/wiki/Virtual-Display#associated-problems-and-workarounds) (Virtual Display); in particular, accessibility and keyboard related issues. See also [[Android Platform Views]] for an overview of modes.
 
 ### Dart side
 
@@ -362,16 +362,16 @@ For example, in a typical Flutter app, the Flutter UI is composed
 on a dedicated raster thread. This allows Flutter apps to be fast,
 as the main platform thread is rarely blocked.
 
-While a platform view is rendered, the Flutter UI is composed from
+While a platform view is rendered with Hybrid Composition, the Flutter UI is composed from
 the platform thread, which competes with other tasks like
 handling OS or plugin messages, etc.
 
-Prior to Android 10, Hybrid composition copies each Flutter frame
+Prior to Android 10, Hybrid Composition copies each Flutter frame
 out of the graphic memory into main memory and then copied back to
 a GPU texture. As this copy happens per frame, the performance of
 the entire Flutter UI may be impacted.
 
-On the other hand, Virtual display makes each pixel of the native view
+On the other hand, Virtual Display makes each pixel of the native view
 flow through additional intermediate graphic buffers, which cost graphic
 memory and drawing performance.
 
