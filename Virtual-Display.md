@@ -1,36 +1,12 @@
 # Background
 
-Flutter UIs function conceptually similar to a WebView on Android. The
-Flutter Framework takes a widget tree described by the app developer and
-translates that into an internal widget hierarchy, and then from that decides
-what pixels to actually render. Web developers can think of this as analogous
-to how a browser takes HTML/CSS, creates a Document Object Model ("DOM"), and
-then uses that DOM to actually render pixels each frame. Also like a WebView,
-Flutter UIs aren't translated to a set of Android View widgets and composited
-by the Android OS itself. Flutter controls a texture (generally through a
-[SurfaceView](https://developer.android.com/reference/android/view/SurfaceView))
-and uses Skia to render directly to the texture without ever using any kind of
-Android View hierarchy to represent its internal Flutter widget hierarchy or
-UI.
-
-This means that like a WebView, by default a Flutter UI could never contain
-an Android View within its widget hierarchy. Since the Flutter UI is just
-being drawn to a texture and its widget tree is entirely internal, there's no
-place for the View to "fit" within Flutter's internal model or render
-interleaved within Flutter widgets. That's a problem for developers that would
-like to include complex pre-existing Android views in their Flutter apps, like
-WebViews themselves, or maps.
-
-To solve this problem Flutter created an [AndroidView
-widget](https://api.flutter.dev/flutter/widgets/AndroidView-class.html) that
-Flutter developers can use to visually embed actual Android View components
-within their Flutter UI.
+Virtual Display is one of several modes for displaying platform views on Android. See [[Android Platform Views]] for an overview of modes.
 
 # The approach
 
 `AndroidView` widgets need to be composited within the Flutter UI and
 interleaved between Flutter widgets. However the entire Flutter UI is
-rendered to a single texture as mentioned in the previous section.
+rendered to a single texture.
 
 In order to solve this problem, Flutter inflates and renders `AndroidView`
 widgets inside of
@@ -46,10 +22,6 @@ texture associated with any other Flutter widget in its internal hierarchy.
 Then the `VirtualDisplay's` `Surface` output is composited with the rest of
 the Flutter widget hierarchy and rendered as part of Flutter's larger texture
 output on Android.
-
-# Are there any alternatives?
-
-Yes! See [Hybrid Composition](https://github.com/flutter/flutter/wiki/Hybrid-Composition).
 
 # Associated problems and workarounds
 
