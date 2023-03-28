@@ -46,6 +46,8 @@ some of our logic based on the runtime version of the OS.
 Some of our issues with this approach and extended workarounds are described
 below.
 
+To see all known issues specific to this mode, search for the [`vd-only` label](https://github.com/flutter/flutter/labels/vd-only).
+
 ## Touch events
 
 By default touch events would not work with PlatformViews. The Android View is
