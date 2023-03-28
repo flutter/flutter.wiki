@@ -1,0 +1,1 @@
+Texture Layer Hybrid Composition is one of the methods of displaying [[Android Platform Views]].
