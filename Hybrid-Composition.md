@@ -5,6 +5,8 @@ Hybrid composition refers to the ability of composing native views alongside Flu
 
 Starting from Flutter 1.20.0, hybrid composition can be used on Android. This new feature fixes most of the [issues with the preview platform view approach](https://github.com/flutter/flutter/wiki/Virtual-Display#associated-problems-and-workarounds) (Virtual Display); in particular, accessibility and keyboard related issues. See also [[Android Platform Views]] for an overview of modes.
 
+To see all known issues specific to this mode, search for the [`hc-only` label](https://github.com/flutter/flutter/labels/hc-only).
+
 ### Dart side
 
 To start using this feature, you would need to create a `Widget`, and add the following `build` implementation:
