@@ -15,46 +15,46 @@ User impact: An unknown number of users and potential new users were unable to u
 
 ### 2023-03-26
 
-??:?? - Microsoft deploys an update to Windows Defender **&lt;START OF OUTAGE&gt;**
-13:02 - We receive a message to security@flutter.dev reporting "Flutter Windows Installation WacAtac Trojan" from user S01.
-20:57 - A test [fails in CI](https://ci.chromium.org/ui/p/flutter/builders/prod/Windows_android%20hot_mode_dev_cycle_win__benchmark/9172/overview) with the message "the file contains a virus or potentially unwanted software".
-22:10 - @zanderso files [#123519](https://github.com/flutter/flutter/issues/123519) and marks it P0.
-12:51 - @andrewkolos files [#123525](https://github.com/flutter/flutter/issues/123525) after seeing multiple other CI failures.
-12:52 - @andrewkolos marks #123525 as a duplicate of #123519.
+??:?? - Microsoft deploys an update to Windows Defender **&lt;START OF OUTAGE&gt;**<br>
+13:02 - We receive a message to security@flutter.dev reporting "Flutter Windows Installation WacAtac Trojan" from user S01.<br>
+20:57 - A test [fails in CI](https://ci.chromium.org/ui/p/flutter/builders/prod/Windows_android%20hot_mode_dev_cycle_win__benchmark/9172/overview) with the message "the file contains a virus or potentially unwanted software".<br>
+22:10 - @zanderso files [#123519](https://github.com/flutter/flutter/issues/123519) and marks it P0.<br>
+12:51 - @andrewkolos files [#123525](https://github.com/flutter/flutter/issues/123525) after seeing multiple other CI failures.<br>
+12:52 - @andrewkolos marks #123525 as a duplicate of #123519.<br>
 
 ### 2023-03-27
 
-08:05 - @drewroengoogle begins investigating.
-08:40 - @drewroengoogle lowers the priority of the issue after being unable to reproduce the problem.
-09:02 - User Woo⛈ on Discord reports getting a Windows Defender warning for windows-x64.zip.
-10:03 - @MP00 reports on #123519 that Windows Defender quarantined windows-x64.zip on their machine at 10:42 in some unspecified time zone.
-10:27 - @godofredoc forwards the security e-mail from S01 to @sealesj and @drewroengoogle.
-10:59 - @Hixie replies to S01 by e-mail asking for more details.
-11:12 - S01 provides the specific URL that caused issues.
-11:45 - @Hixie asks S01 for even more details.
-11:47 - @Hixie flags this as a P0 to @godofredoc, @sealesj, and @drewroengoogle.
-11:53 - @godofredoc asks @drewroengoogle if #123519 is related.
-11:53 - @drewroengoogle marks #123519 as P0.
-12:03 - S01 provides the sha256 for flutter_windows_3.7.8-stable.zip.
-12:10 - @Hixie provides the reporter with the issue number.
-12:21 - @drewroengoogle verifies that the hash of flutter_windows_3.7.8-stable.zip in storage matches the hash reported by S01, confirming that the file was not corrupted or compromised during download by the reporter.
-12:34 - @Hixie attempts to upload the files to virustotal.com for independent verification of the file state. windows-x64.zip is marked as uncompromised and flutter_windows_3.7.8-stable.zip is too big to be uploaded.
-12:40 - @Hixie asks anyone on Discord who has a Windows machine whether they can reproduce the problem.
-12:52 - @gspencergoog reports getting the same message for gen_snapshot.exe.
-13:00 - @timsneath provides information on how to report this to Microsoft.
-13:04 - @Hixie creates an #incident-response channel on Discord to coordinate the response.
-13:48 - @gspencergoog successfully uploads windows-x64.zip to Microsoft for analysis. The instant report was that no malware was detected but the report was still pending.
-14:18 - @gspencergoog confirms that virustotal.com does not detect any malware in the affected files.
-??:?? - Microsoft deploys an update to Windows Defender **&lt;END OF OUTAGE&gt;**
-14:59 - @gspencergoog reports being unable to reproduce the problem for files that previously were affected.
-15:18 - @godofredoc attempts to rebuild the affected files.
+08:05 - @drewroengoogle begins investigating.<br>
+08:40 - @drewroengoogle lowers the priority of the issue after being unable to reproduce the problem.<br>
+09:02 - User Woo⛈ on Discord reports getting a Windows Defender warning for windows-x64.zip.<br>
+10:03 - @MP00 reports on #123519 that Windows Defender quarantined windows-x64.zip on their machine at 10:42 in some unspecified time zone.<br>
+10:27 - @godofredoc forwards the security e-mail from S01 to @sealesj and @drewroengoogle.<br>
+10:59 - @Hixie replies to S01 by e-mail asking for more details.<br>
+11:12 - S01 provides the specific URL that caused issues.<br>
+11:45 - @Hixie asks S01 for even more details.<br>
+11:47 - @Hixie flags this as a P0 to @godofredoc, @sealesj, and @drewroengoogle.<br>
+11:53 - @godofredoc asks @drewroengoogle if #123519 is related.<br>
+11:53 - @drewroengoogle marks #123519 as P0.<br>
+12:03 - S01 provides the sha256 for flutter_windows_3.7.8-stable.zip.<br>
+12:10 - @Hixie provides the reporter with the issue number.<br>
+12:21 - @drewroengoogle verifies that the hash of flutter_windows_3.7.8-stable.zip in storage matches the hash reported by S01, confirming that the file was not corrupted or compromised during download by the reporter.<br>
+12:34 - @Hixie attempts to upload the files to virustotal.com for independent verification of the file state. windows-x64.zip is marked as uncompromised and flutter_windows_3.7.8-stable.zip is too big to be uploaded.<br>
+12:40 - @Hixie asks anyone on Discord who has a Windows machine whether they can reproduce the problem.<br>
+12:52 - @gspencergoog reports getting the same message for gen_snapshot.exe.<br>
+13:00 - @timsneath provides information on how to report this to Microsoft.<br>
+13:04 - @Hixie creates an #incident-response channel on Discord to coordinate the response.<br>
+13:48 - @gspencergoog successfully uploads windows-x64.zip to Microsoft for analysis. The instant report was that no malware was detected but the report was still pending.<br>
+14:18 - @gspencergoog confirms that virustotal.com does not detect any malware in the affected files.<br>
+??:?? - Microsoft deploys an update to Windows Defender **&lt;END OF OUTAGE&gt;**<br>
+14:59 - @gspencergoog reports being unable to reproduce the problem for files that previously were affected.<br>
+15:18 - @godofredoc attempts to rebuild the affected files.<br>
 
 ### 2023-03-28
 
-05:38 - User @FusoraTech reports having a similar problem.
-08:47 - @godofredoc confirms using Google Cloud Storage audit logs that the affected artifact never changed while in storage.
-10:28 - @gpencergoog reports that Microsoft confirmed the submission did not contain malware.
-10:39 - @Hixie closes the issue as a transient Windows Defender issue.
+05:38 - User @FusoraTech reports having a similar problem.<br>
+08:47 - @godofredoc confirms using Google Cloud Storage audit logs that the affected artifact never changed while in storage.<br>
+10:28 - @gpencergoog reports that Microsoft confirmed the submission did not contain malware.<br>
+10:39 - @Hixie closes the issue as a transient Windows Defender issue.<br>
 
 ## Impact
 
