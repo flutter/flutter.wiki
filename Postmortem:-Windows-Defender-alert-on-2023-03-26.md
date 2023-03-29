@@ -25,7 +25,7 @@ User impact: An unknown number of users and potential new users were unable to u
 ### 2023-03-27
 
 08:05 - @drewroengoogle begins investigating.<br>
-08:40 - @drewroengoogle lowers the priority of the issue after being unable to reproduce the problem.<br>
+08:40 - @drewroengoogle was unable to reproduce the problem and lowers the priority of the issue after the previously failing tests passed on rerun.<br>
 09:02 - User Woo⛈ on Discord reports getting a Windows Defender warning for windows-x64.zip.<br>
 10:03 - @MP00 reports on #123519 that Windows Defender quarantined windows-x64.zip on their machine at 10:42 in some unspecified time zone.<br>
 10:27 - @godofredoc forwards the security e-mail from S01 to @sealesj and @drewroengoogle.<br>
