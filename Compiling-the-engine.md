@@ -5,7 +5,6 @@ _If you've never built the engine before, first see [Setting up the Engine devel
 Depending on the platform you are making changes for, you may be interested in all or only some of the sections below:
 
 * [General Compilation Tips](#general-compilation-tips)
-* [Using a pre-built Dart SDK](#using-a-pre-built-dart-sdk)
 * [Using a custom Dart SDK](#using-a-custom-dart-sdk)
 * [Compiling for Android](#compiling-for-android-from-macos-or-linux)
 * [Compiling for iOS (from macOS)](#compiling-for-ios-from-macos)
