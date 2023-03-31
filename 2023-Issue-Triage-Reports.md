@@ -8,16 +8,16 @@
 
 #### Flutter
 
-New Flutter issues triaged 151, closed 55 (36.42%).
+New Flutter issues triaged 151, closed 56 (37.09%).
 
-In total closed 107 issues during the week.
+In total closed 108 issues during the week.
 
 | Reason for closing  |  |
 | -- | -- |
-| Duplicate  | 25% |
-| Fixed | 29% |
-| Invalid | 33% |
-| Solved | 13% |
+| Duplicate  | 35.0% |
+| Fixed | 28.7% |
+| Invalid | 33.3% |
+| Solved | 13.0% |
 
 Issues closed due to inactivity:  31
 
