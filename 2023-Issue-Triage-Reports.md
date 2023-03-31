@@ -1,3 +1,70 @@
+## 2023-03-31
+
+### Notable issues
+- Input decoration vertical alignment is broken with `isDense: true` [#86093](https://github.com/flutter/flutter/issues/86093)
+- [Platform-Web] App crashes with `Expected a value of type 'FontCollectionNamespace', but got one of type 'Null'` [#123794](https://github.com/flutter/flutter/issues/123794)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 151, closed 55 (36.42%).
+
+In total closed 107 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 25% |
+| Fixed | 29% |
+| Invalid | 33% |
+| Solved | 13% |
+
+Issues closed due to inactivity:  31
+
+#### Flutter/website
+
+New website issues triaged 8, closed 0 (0%)
+
+In total closed 3 issue during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Fixed | 33% |
+| Invalid | 67% |
+
+
+#### dart-lang/site-www
+
+No issues triaged during the week
+
+No issues closed during the week
+
+#### Googleads-mobile-flutter
+
+New GoogleAds Flutter issues triaged 6, closed 4 (66.67%) 
+
+In total closed 4 issues during the week
+
+| Reason for closing | | 
+| -- | -- |
+| duplicate | 25% |
+| invalid | 75% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 20, closed 5 (25%).
+
+In total closed 13 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 7.7% |
+| fixed | 7.7% |
+| invalid | 23.1% |
+| no-response | 15.4% |
+| solution-provided | 15.4% |
+| user issue | 30.8% | 
+
 ## 2023-03-24
 
 ### Notable issues
