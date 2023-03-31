@@ -6,7 +6,7 @@
 
 1. Triggering google testing (30 minutes)
 
-   Google Testing does not start until a Flutter hacker has approved the PR.
+   Google Testing does not start until a Flutter hacker has approved the PR. (This rule applies regardless of who the author is.)
 After the PR is approved, it takes an average of 25 minutes for "Google Testing" to show up in the check runs.
 
 2. Running google testing (30 minutes)
