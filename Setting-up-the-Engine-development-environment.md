@@ -127,7 +127,7 @@ For adding IDE support to the Java code in the engine with VSCode, see ["Using V
 
 ## Zed Editor
 
-Zed can be used to edit C++ code in the Engine. To enable analysis and auto-completion, symlink `src/out/compile_commands.json` to the project root at `src`.
+[Zed](https://zed.dev/) can be used to edit C++ code in the Engine. To enable analysis and auto-completion, symlink `src/out/compile_commands.json` to the project root at `src`.
 
 ### cquery/ccls (multiple editors) [C/C++/Objective-C++]
 
