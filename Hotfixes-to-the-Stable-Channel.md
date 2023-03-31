@@ -17,6 +17,7 @@ This hotfix release addresses the following issues:
 * [flutter/122769](https://github.com/flutter/flutter/issues/122769) - Beta MacOS arm binaries not showing on docs.flutter.dev.
 * [flutter/123044](https://github.com/flutter/flutter/issues/123044) - Fix field cleared by TestWindow.clearGestureSettingsTestValue.
 * [flutter/123792](https://github.com/flutter/flutter/issues/123792) - Remove sksl benchmarks
+* [dart/51798](https://github.com/dart-lang/sdk/issues/51798) - Add missing promotion of Finalizer external size
 
 ### [3.7.8](https://github.com/flutter/flutter/releases/tag/3.7.8) (Mar 22, 2023)
 This hotfix release addresses the following issues:
