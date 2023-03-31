@@ -16,7 +16,6 @@ $ flutter upgrade
 This hotfix release addresses the following issues:
 * [flutter/122769](https://github.com/flutter/flutter/issues/122769) - Beta MacOS arm binaries not showing on docs.flutter.dev.
 * [flutter/123044](https://github.com/flutter/flutter/issues/123044) - Fix field cleared by TestWindow.clearGestureSettingsTestValue.
-* [flutter/40546](https://github.com/flutter/flutter/issues/40546) - Run windows_arm build only on main branch
 * [flutter/123792](https://github.com/flutter/flutter/issues/123792) - Remove sksl benchmarks
 
 ### [3.7.8](https://github.com/flutter/flutter/releases/tag/3.7.8) (Mar 22, 2023)
