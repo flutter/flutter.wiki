@@ -11,6 +11,20 @@ $ flutter channel stable
 $ flutter upgrade
 ```
 
+<!-- 
+INTERNAL NOTE: PLEASE DON'T JUST PASTE ISSUE TITLES! 
+
+Make sure that the text here helps customers understand 
+whether they are likely to be affected by the issue, 
+without them needing to read each issue individually. 
+Our goal is to make the list easy for them to scan.
+
+More information and tips: 
+https://github.com/flutter/flutter/wiki/Hotfix-Documentation-Best-Practices 
+
+INTERNAL NOTE
+--> 
+
 ## Flutter 3.7 Changes
 
 ### [3.7.10](https://github.com/flutter/flutter/releases/tag/3.7.10) (Apr 05, 2023)
@@ -30,19 +44,19 @@ This hotfix release addresses the following issues:
 * [flutter/121256](https://github.com/flutter/flutter/issues/121256) - Fixes an issue where Android users can not use add2app because it can not locate build/host/apk/app-debug.apk.
 * [engine/120455](https://github.com/flutter/flutter/issues/120455)
 Cached DisplayList opacity inheritance fix.
-* [dart/121270](https://github.com/flutter/flutter/issues/121270) - Fixes mobile devices vm crashes caused by particular use of RegExp on mobile devices.
+* [dart/121270](https://github.com/flutter/flutter/issues/121270) - Fixes mobile device VM crashes caused by particular use of RegExp on mobile devices.
 
 ### [3.7.6](https://github.com/flutter/flutter/releases/tag/3.7.6) (Mar 01, 2023)
 This hotfix release addresses the following issues:
-* [dart/50981](https://github.com/dart-lang/sdk/issues/50981) - Improves the performance of the Dart Analysis Server by limiting the analysis context to 1. 
-* [dart/51481](https://github.com/dart-lang/sdk/issues/51481) - Updates DDC test and builder configuration.
+* [dart/50981](https://github.com/dart-lang/sdk/issues/50981) - Improve performance of Dart Analysis Server by limiting the analysis context to 1. 
+* [dart/51481](https://github.com/dart-lang/sdk/issues/51481) - Update DDC test and builder configuration
 * [flutter/114031](https://github.com/flutter/flutter/issues/114031) - Fixes a crash when using `flutter doctor --android-licenses` on macOS.
 * [flutter/106674](https://github.com/flutter/flutter/issues/106674) - Fixes an issue where Flutter is unable to find the current JDK in specific versions of Android Studio.
 
 ### [3.7.5](https://github.com/flutter/flutter/releases/tag/3.7.5) (Feb 22, 2023)
 This hotfix release addresses the following issues:
-* [flutter/119180](https://github.com/flutter/flutter/issues/119180) - Apple pencil writes on Flutter apps instead of scrolling when outside of a text field.
-* [flutter/120220](https://github.com/flutter/flutter/issues/120220) - [Impeller] Flutter apps crash when some clip operations are used. 
+* [flutter/119180](https://github.com/flutter/flutter/issues/119180) - Apple Pencil writes on Flutter apps instead of scrolling when outside of a text field.
+* [flutter/120220](https://github.com/flutter/flutter/issues/120220) - [Impeller] Flutter apps may crash when some clip operations are used. 
 
 ### [3.7.4](https://github.com/flutter/flutter/releases/tag/3.7.4) (Feb 21, 2023)
 This hotfix release addresses the following issues:
