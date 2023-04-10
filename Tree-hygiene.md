@@ -51,7 +51,7 @@ The general process for submitting code to a Flutter repository is as follows:
    `clang-format` before submission (use `buildtools/<OS>/clang/bin/clang-format
    --style=file -i`).
 
-   Unfortunately we have been advised that we cannot currently accept code that was
+   Unfortunately we have been advised that we cannot currently accept code or other content that was
    written by tools such as ChatGPT, GitHub Co-pilot, Grammarly, or Bard.
 
 6. Submit this branch as a PR to the relevant Flutter repository.
