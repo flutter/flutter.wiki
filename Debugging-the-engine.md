@@ -124,7 +124,7 @@ To debug a Flutter app using GDB, first build the engine with `--no-stripped` as
 for file in {lib,exe}.unstripped/*; do echo $file; rm -f $(basename $file); ln -s $file ./$(basename $file); done
 ```
 
-Then, in your Flutter project, you then build your Flutter app using the local engine:
+Then, in your Flutter project, build your Flutter app using the local engine:
 
 ```shell
 flutter build linux --debug --local-engine=host_debug_unopt lib/main.dart
