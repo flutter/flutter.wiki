@@ -118,17 +118,15 @@ gdb out/host_debug_unopt/exe.unstripped/flutter_linux_unittests
 
 And then debug the test normally using GDB commands.
 
-To debug a Flutter app using GDB, the stripped binaries need to be replaced with the unstripped ones in the output directory. From the `out/host_debug_unopt` directory, run this shell command to remove all of the unstripped binaries and link them to the unstripped ones:
+To debug a Flutter app using GDB, the stripped flutter engine GTK library in the built application needs to be replaced with the unstripped one in the engine build output directory.
 
-```shell
-for file in {lib,exe}.unstripped/*; do echo $file; rm -f $(basename $file); ln -s $file ./$(basename $file); done
-```
-
-Then, in your Flutter project, build your Flutter app using the local engine:
+First, in your Flutter project, build your Flutter app using the local engine:
 
 ```shell
 flutter build linux --debug --local-engine=host_debug_unopt lib/main.dart
 ```
+
+Then, replace the library in your Flutter application's build directory: `build/linux/x64/debug/bundle/lib/libflutter_linux_gtk.so` with a copy or symbolic link to the engine build's output file `out/host_debug_unopt/lib.unstripped/libflutter_linux_gtk.so`.
 
 Then you can open it in the debugger with:
 ```shell
