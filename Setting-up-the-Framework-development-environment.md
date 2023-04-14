@@ -57,15 +57,6 @@
 > files so you can open the main flutter directory as a project and run examples
 > from within the IDE.
 
-> **Tip**
-> If you plan on using VS Code as your IDE, then you can turn off auto-formatting and trim whitespace by default by opening `Preferences: Open Workspace Settings (JSON)` and adding:
-> ```
-> {
->     "editor.formatOnSave": false,
->     "editor.formatOnPaste": false,
->     "files.trimTrailingWhitespace": true
-> }
-> ```
 
 Next steps:
 
