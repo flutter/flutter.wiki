@@ -55,10 +55,6 @@ Fixing this issue is non-trivial, as Flutter's architecture is one that is funda
 
 Work continues to implement the latest version of Material Design in Flutter's framework, we are making great progress here!
 
-## [Text overflow with ellipsis is weird and ugly by design](https://github.com/flutter/flutter/issues/18761) (#18761)
-
-Fixing this issue requires changes in Skia. We're working with the Skia team to get them an up to date list of issues people would like fixed, and this will be at the top of the list.
-
 ## [Apple CarPlay / Android Auto support?](https://github.com/flutter/flutter/issues/26801) (#26801)
 
 For Apple CarPlay, there is a package called [flutter_carplay](https://pub.dev/packages/flutter_carplay) by Oğuzhan Atalay that gives a Flutter API for controlling the CarPlay API. It's not clear that anything beyond that really makes sense for CarPlay, because Apple's API is template based and so Flutter (with its rendering engine, widgets framework, platform neutrality, etc) doesn't really provide any direct value.
