@@ -7,7 +7,7 @@ This best practice applies to the Flutter Engine which is built on C/C++. "\<Pla
 ### Memory sanitizers
 
 The Flutter Engine builds special versions called "\<Platform\> unopt" with [ASAN](https://clang.llvm.org/docs/AddressSanitizer.html)
-and [LSAN](https://clang.llvm.org/docs/LeakSanitizer.html) enabled. The purpose of this builds is to identify memory errors
+and [LSAN](https://clang.llvm.org/docs/LeakSanitizer.html) enabled. The purpose of these builds is to identify memory errors
 and leaks.
 
 ### Builds with sanitizers, tests and assertions enabled
