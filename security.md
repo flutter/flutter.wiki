@@ -2,7 +2,7 @@
 
 ### Runtime assertions
 
-This best practice applies to the Flutter Engine which is built on C/C++. "\<Platform\> unopt" configurations are built with Dart, SKIA, Wasm and embedder assertions enabled. These builds are used in combination unit and integration tests. 
+This best practice applies to the Flutter Engine which is built on C/C++. "\<Platform\> unopt" configurations are built with Dart, SKIA, Wasm and embedder assertions enabled. These builds are used in combination with unit and integration tests. 
 
 ### Memory sanitizers
 
