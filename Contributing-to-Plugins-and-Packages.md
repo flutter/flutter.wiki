@@ -352,6 +352,8 @@ To reference code outside of the example's `lib` directory (code in a test file,
 1. Ensure that the file captured by one of the `include` patterns in build.excerpt.yaml.
 1. Use a relative path in your `code-excerpt` block (`<?code-excerpt "../../test/my_test.dart (TestBlock)"?>`). Note that this path is **not** relative to the example's `lib` directory, but to the generated code. You can run `dart run build_runner build --config excerpt --output whatever_you_want --delete-conflicting-outputs` from your example directory to view the generated files.
 
+Note: There must be at least a single dart file in the `lib` folder for the `code-excerpt` command to complete.
+
 ## Swift Migration for 1P Plugins
 
 ### Preparation
