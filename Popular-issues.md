@@ -76,3 +76,8 @@ Shader warm-up is available on every platform. To automate the generation of sha
 Our medium-term efforts are around removing the need for shader warm-up entirely, and therefore we are not currently planning on working on further automating the creation of shader warm-up files (no point working on something that we want to make irrelevant).
 
 If we manage to remove the need for shader warm-up entirely, we will close issue #32170. If not, we will reconsider whether additional efforts to automate shader warm-up file generation are warranted.
+
+## [OpenContainer jank due to multiple frames of shader compilation](https://github.com/flutter/flutter/issues/76180)
+
+A huge area of focus for us right now is our new graphics backend, [Impeller](https://docs.flutter.dev/perf/impeller), which should remove all runtime shader compilation, thus entirely removing this source of jank.
+
