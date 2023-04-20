@@ -31,7 +31,7 @@ INTERNAL NOTE
 
 This hotfix release addresses the following issues:
 
-* [flutter#124838](https://github.com/flutter/flutter/issues/124838) - Support Gradle 8
+* [flutter/124838](https://github.com/flutter/flutter/issues/124838) - Support Gradle 8
 
 ### [3.7.11](https://github.com/flutter/flutter/releases/tag/3.7.11) (Apr 12, 2023)
 
