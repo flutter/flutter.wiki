@@ -1,3 +1,68 @@
+## 2023-04-21
+
+### Notable issues
+-  [tool_crash] _CastError: (#0 new WebPlugin.fromYaml (package:flutter_tools/src/platform_plugins.dart:548:34)) [#115738](https://github.com/flutter/flutter/issues/115738) (Reports of this issue are frequent)
+- Build crash if source code contains a nested record type and apply obfuscate [#125289](https://github.com/flutter/flutter/issues/125289)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 119, closed 48 (40.34%).
+
+In total closed 105 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 29.52% |
+| Fixed | 44.76% |
+| Invalid | 21.90% |
+| Solved | 3.81% |
+
+Issues closed due to inactivity:  29
+
+#### Flutter/website
+
+New website issues triaged 7, closed 1 (14.29%)
+
+In total closed 6 issue during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| Fixed | 83% |
+| invalid | 17% |
+
+#### dart-lang/site-www
+
+No issues triaged during the week
+
+No issues closed during the week
+
+#### Googleads-mobile-flutter
+
+New GoogleAds Flutter issues triaged 5, closed 1 (20%) 
+
+In total closed 2 issues during the week
+
+| Reason for closing | | 
+| -- | -- |
+| invalid | 100% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 20, closed 6 (30%).
+
+In total closed 19 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 26% |
+| fixed |21% |
+| invalid | 11% |
+| no-response |11% |
+| solution-provided | 16% |
+| user issue | 16% | 
+
 ## 2023-04-14
 
 ### Notable issues
