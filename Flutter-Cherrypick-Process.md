@@ -45,10 +45,10 @@ This is the perfect opportunity for you to learn and add cherry-picking to your 
 1. `git checkout <master/main>`
 2. `git fetch`
 3. `git pull` // ensure all changes from master/main have been pulled
-3. `git checkout -b <your local branch name for cherry-picking>`
-4. `git checkout <candidate branch you want to cherry-pick to>` 
-5. `git cherry-pick <your commit hash>`
-6. `git push --set-upstream origin <your branch name>`
+4. `git checkout <candidate branch you want to cherry-pick to>`
+5. `git checkout -b <your local branch name for cherry-picking>`
+6. `git cherry-pick <your commit hash>`
+7. `git push --set-upstream origin <your branch name>`
 
 ### What happens if my cherry-pick PR has merge conflicts?
 
