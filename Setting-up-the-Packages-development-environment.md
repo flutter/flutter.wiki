@@ -4,7 +4,7 @@
  * git (used for source version control).
  * An ssh client (used to authenticate with GitHub).
 
-## Getting the code and configuring your environment
+## Getting the code and configuring your repository
 
  * Ensure all the dependencies described in the previous section are installed.
  * Fork `https://github.com/flutter/packages` into your own GitHub account. If
@@ -22,11 +22,16 @@
 
 ## Setting up tools
 
+### Repository tools
+
 There are scripts for many common tasks (testing, formatting, etc.) that will likely be useful in preparing a PR.
 See [the tools README](https://github.com/flutter/packages/blob/main/script/tool/README.md) for more details.
 
-flutter/packages uses the in-repository copy of the tool, not the published copy.
-Set it up by running the following from the root of the repository:
-```bash
-cd ./script/tool && dart pub get && cd ../../
-```
+You will need to [set up the tools](https://github.com/flutter/packages/blob/main/script/tool/README.md#getting-started)
+before using them for the first time.
+
+### Android tooling
+
+The repository is configured to treat warnings as errors in most cases; on Android that includes enforcing many Java and Android lint options. Not all of these are configured to show up by default in Android Studio, so if you are working on Android plugin implementations consider [enabling all of the Android lint options in Android Studio](https://developer.android.com/studio/write/lint#cis) (by checking the box by Android > Lint).
+
+There are warnings that show up in Android Studio that are not enforced in CI, so it's not always necessary to fix every warning. You can check if warnings you see need to be addressed by running the `lint-android` repository tool command. (In general, we encourage fixing warnings that show up in Android Studio even when they are not enforced; the IDE has an extra linting options that unfortunately aren't accessible via CI. If you aren't sure if a specific unenforced warning needs to be addressed, please ask your reviewer.)
