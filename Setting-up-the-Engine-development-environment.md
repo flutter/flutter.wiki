@@ -1,48 +1,47 @@
 _If you've already built the engine and have the configuration set up but merely need a refresher on
 actually compiling the code, see [[Compiling the engine]]._
 
+# Getting dependencies
+
 Make sure you have the following dependencies available:
 
- * Linux, macOS, or Windows.
+ * A Linux, macOS, or Windows host
      * Linux supports cross-compiling artifacts for Android and Fuchsia, but not iOS.
      * macOS supports cross-compiling artifacts for Android and iOS.
      * Windows doesn't support cross-compiling artifacts for any of Android, Fuchsia, or iOS.
- * git (used for source version control).
- * An IDE. See also the section at the bottom of this page for advice on setting up syntax highlighting while editing the engine.
+ * `git` (used for source version control).
  * An ssh client (used to authenticate with GitHub).
+ * `python3` (used by many of our tools, including `gclient`).
  * **Chromium's
-   [depot_tools](https://commondatastorage.googleapis.com/chrome-infra-docs/flat/depot_tools/docs/html/depot_tools_tutorial.html#_setting_up)
-   (make sure it's in your path). We use the `gclient` tool from depot_tools.**
-   - Make sure to install gclient by running ./gclient in the command line.
- * Python (used by many of our tools, including `gclient`).
- * On macOS and Linux: curl and unzip (used by `gclient sync`).
+   [depot_tools](https://commondatastorage.googleapis.com/chrome-infra-docs/flat/depot_tools/docs/html/depot_tools_tutorial.html#_setting_up)**
+    * Add the `depot_tools` directory to the *front* of your `PATH`.
+ * On macOS and Linux: `curl` and `unzip` (used by `gclient sync`).
  * On Windows:
    - Visual Studio 2017 or later (required for non-Googlers only).
    - [Windows 10 SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-sdk/) (required for non-Googlers only). Be sure to install the "Debugging Tools for Windows" feature.
  * On macOS: 
    - Install the latest Xcode.
    - On Apple Silicon arm64 Macs, install the Rosetta translation environment by running `softwareupdate --install-rosetta`.
- * Recommended for Googlers: Goma for distributed builds. The [compiling page](https://github.com/flutter/flutter/wiki/Compiling-the-engine) has more information on how to set this up.
+ * Recommended for Googlers: Goma for distributed builds. See more on this below.
 
-You do not need [Dart](https://www.dartlang.org/downloads/linux.html) installed,
-as a Dart tool chain is automatically downloaded as part of the "getting the code"
-step. Similarly for the Android SDK, it's downloaded by the `gclient sync` step below.
+You do not need to install [Dart](https://www.dartlang.org/downloads/linux.html).
+A Dart toolchain is automatically downloaded as part of the "Getting the source"
+step. Similarly for the Android SDK, it is downloaded by the `gclient sync` step below.
+
+## Getting the source
 
 Run the following steps to set up your environment:
 
-1. Fork `https://github.com/flutter/engine` into your own GitHub account. If
-   you already have a fork, and are now installing a development environment on
-   a new machine, make sure you've updated your fork so that you don't use stale
-   configuration options from long ago. Do not clone this repo locally, scripts
-   will take care of that for you.
-1. If you haven't configured your machine with an SSH key that's known to github then
-   follow the directions here: https://help.github.com/articles/generating-ssh-keys/.
-1. Non-Googler Windows users should set the following environment variables to point `depot_tools` to their Visual Studio installation directory:
+1. Configure your machine with an SSH key that is known to github by
+   following the directions [here](https://help.github.com/articles/generating-ssh-keys/).
+1. Fork `https://github.com/flutter/engine` into your own GitHub account. Do not clone
+   it locally. `gclient` will do that for you in a later step.
+1. Non-Googler Windows users should set the following environment variables to point
+   `depot_tools` to their Visual Studio installation directory:
    * `DEPOT_TOOLS_WIN_TOOLCHAIN=0`
    * `GYP_MSVS_OVERRIDE_PATH=C:\Program Files\Microsoft Visual Studio\2022\Community` (use the path of your installation)
 1. Create an empty directory called `engine` for your copy of the repository and
-   `cd` into it. (It is possible to use a different name, but some tools assume this
-   name unless configured otherwise, so calling it `engine` will make thing easier.)
+   `cd` into it.
 1. Create a `.gclient` file in the `engine` directory with the
    following contents, replacing `<your_name_here>` with your GitHub
    account name:
@@ -105,7 +104,70 @@ Run the following steps to set up your environment:
     git remote add origin git@github.com:<your_name_here>/buildroot.git
     ```
 
-Next steps:
+## Setting up Goma
+
+For Googlers, Goma (go/ma) is a distributed compiler service that can vastly speed up build
+times. There are two ways to get Goma and use it in the Engine build:
+1. Download it directly from CIPD and manually install it.
+2. Set an additional variable in your `.gclient` file.
+
+### Manual
+
+The following one-time setup can be used to fetch and run a Goma client, which is
+preconfigured to use the correct RBE for building Flutter Engine:
+
+```bash
+    #!/bin/bash
+
+    # Customize this to where you would like Goma to be installed.
+    export GOMA_DIR="$HOME/flutter_goma"
+
+    # Download client. Assumes cipd from depot_tools is on path.
+    # NOTE: There is no arm64 Mac distribution of Goma, so you'll need to replace
+    #       `${platform}` with `mac-amd64` below if running an Apple Silicon Mac.
+    echo 'fuchsia/third_party/goma/client/${platform}  integration' | cipd ensure -ensure-file - -root "$GOMA_DIR"
+
+    # Authenticate
+    "$GOMA_DIR/goma_auth.py" login --browser
+
+    # Start Goma
+    "$GOMA_DIR/goma_ctl.py" ensure_start
+```
+
+### `.gclient` variable
+
+If you add the following to your `.gclient` file, `gclient sync` will download the
+correct version and ensure that `goma` has started when going a build.
+
+```python
+solutions = [
+  {
+    # Same as above...
+    "custom_vars": {
+      "use_cipd_goma": True,
+    },
+  },
+]
+```
+
+### Hints
+
+  - If you installed goma manually, you may need to update it manually when the Engine's clang
+    toolchain is updated.
+  - If you installed goma using the gclient variable, you may need to manually authenticate
+    by invoking the `gclient_auth.py` script.
+  - If you run into errors regarding too many open file handles, follow the directions in the
+    _How to install goma_ sections of [go/ma](http://go/ma).
+  - If you run into `compiler binary hash mismatch` errors and local fallback builds while
+    trying to build using Goma, then Goma is most likely using an RBE that doesn't host the
+    compiler binaries that Flutter Engine supports building with. Try setting the following
+    environment variables to use Fuchsia's RBE and then restart Goma:
+    ```bash
+    export GOMA_SERVER_HOST=rbe-prod1.endpoints.fuchsia-infra-goma-prod.cloud.goog
+    export GOMA_SERVER_PORT=443
+    ```
+
+## Next steps:
 
  * [[Compiling the engine]] explains how to actually get builds, now that you have the code.
  * [[The flutter tool]] has a section explaining how to use custom engine builds.
