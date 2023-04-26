@@ -32,51 +32,6 @@ Depending on the platform you are making changes for, you may be interested in a
 - Make sure to exclude the `out` directory from any backup scripts, as many large binary
   artifacts are generated. This is also generally true for all of the directories outside
   of the `engine/src/flutter` directory.
-- For Googlers: Goma (go/ma) is a distributed compiler service that can vastly speed up build
-  times. The variables to use Goma compilation are set by default if goma-related
-  environment variables are detected, and can be explicitly set via the `--goma/--no-goma`
-  flag to the `flutter/tools/gn` wrapper script.
-  - Flutter Engine requires Fuchsia's Goma RBE (as opposed to Chromium's `goma.chromium.org`
-    RBE) for remote building. This is due to Flutter Engine building with the same versions
-    of Clang that Fuchsia uses.
-
-    The following idempotent script can be used to fetch and run a Goma client which is
-    preconfigured to use the correct RBE for building Flutter Engine:
-    ```bash
-    #!/bin/bash
-
-    # Customize this to where you would like Goma to be installed.
-    export GOMA_DIR="$HOME/flutter_goma"
-
-    # Download client. Assumes cipd from depot_tools is on path.
-    # NOTE: There is no arm64 Mac distribution of Goma, so you'll need to replace
-    #       `${platform}` with `mac-amd64` below if running an Apple Silicon Mac.
-    echo 'fuchsia/third_party/goma/client/${platform}  integration' | cipd ensure -ensure-file - -root "$GOMA_DIR"
-
-    # Authenticate
-    "$GOMA_DIR/goma_auth.py" login --browser
-
-    # Start Goma
-    GOMA_LOCAL_OUTPUT_CACHE_DIR="$GOMA_DIR/.goma_cache" "$GOMA_DIR/goma_ctl.py" ensure_start
-
-    # On macOS, have the build access xcode through symlinks in the build root. Required for goma builds to work.
-    if [ "$(uname)" == "Darwin" ]; then export FLUTTER_GOMA_CREATE_XCODE_SYMLINKS=1; fi
-    ```
-  - Goma will fail remotely if it tries to access files that reside outside of the build
-    root. When building configurations for macOS or iOS (i.e. configurations that
-    require an Xcode-vended SDK or toolchain) locally, you can have the build create and
-    use symlinks by adding the `--xcode-symlinks` argument to the `flutter/tools/gn`
-    wrapper script or `export FLUTTER_GOMA_CREATE_XCODE_SYMLINKS=1` to your bash/zsh/whatever rc.
-  - If you run into errors regarding too many open file handles, follow the directions in the
-    _How to install goma_ sections of [go/ma](http://go/ma).
-  - If you run into `compiler binary hash mismatch` errors and local fallback builds while
-    trying to build using Goma, then Goma is most likely using an RBE that doesn't host the
-    compiler binaries that Flutter Engine supports building with. Try setting the following
-    environment variables to use Fuchsia's RBE and then restart Goma:
-    ```bash
-    export GOMA_SERVER_HOST=rbe-prod1.endpoints.fuchsia-infra-goma-prod.cloud.goog
-    export GOMA_SERVER_PORT=443
-    ```
 
 ## Using a custom Dart SDK
 
