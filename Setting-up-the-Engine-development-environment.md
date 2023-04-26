@@ -81,17 +81,11 @@ Run the following steps to set up your environment:
    your clone, when running `git fetch` et al.)
    - `cd ..` (Return to the `src` directory that `gclient sync` created
    in your `engine` directory.)
-1. If you're on Linux, the following may or may not help you install
-   required dependencies. **Note:** These scripts are
-    distro- and version-specific, so are not guaranteed to work on
-    any configuration. If they fail, you may need to find comparable
-    packages to the ones that weren't found. You are free to update
-    them if you wish for your distribution, but it is often easier to
-    just install the packages you need as you go, particularly for the
-    `install-build-deps.sh` script.
-    - `sudo ./build/install-build-deps-android.sh`
-    - `sudo ./build/install-build-deps.sh`
-    - `sudo ./flutter/build/install-build-deps-linux-desktop.sh`
+1. If you're on Linux, you may need to use your distro's package
+   manager to ensure these dependencies are installed:
+  `pkg-config`, and `freetype2-dev`. For example, on a system using
+   `apt`, you'd run:
+   - `sudo apt install pkg-config freetype2-dev`
 1. If you're on Mac:
     - install Oracle's Java JDK, version 1.8 or later
 1. If you're planning on working on the
