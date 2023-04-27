@@ -375,6 +375,7 @@ For each group of issues:
 
 PR review also happens weekly. The query used is https://github.com/flutter/flutter/pulls?q=is%3Aopen+is%3Apr+label%3Atool+sort%3Aupdated-asc+-is%3Adraft (open PRs with the `tool` label that are not marked drafts). For each PR, the team will ensure (in order):
 
+- There is a linked tracking issue (some trivial changes may not need tracking issues)
 - its author has signed the CLA
 - CI tests are passing
 - any changed behavior is tested
