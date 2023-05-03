@@ -542,14 +542,14 @@ If you come across a bug that is unrelated to the Flutter News Toolkit, remove t
 
 Google's release team triages issues on GitHub and Google-internal issues. The goal is to support Google-internal customers, give visibility to high priority bugs, and unblock members of the team. For issues with Flutter releases or LUCI infrastructure, file issues on
 [Flutter's GitHub](https://github.com/flutter/flutter/issues/new) with the label "team: release".
-* [blockers in better flutter releases](https://github.com/flutter/flutter/projects/153#column-16926711)
-* [team: release bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+label%3A%22team%3A+release%22+-label%3A%22passed+secondary+triage%22+-label%3A%22P0%22+-label%3A%22P1%22+-label%3A%22P2%22+-label%3A%22P3%22+-label%3A%22P4%22+-label%3A%22P5%22+)
+* [blockers in better flutter releases](https://github.com/orgs/flutter/projects/29/views/4)
+* [team: release bugs](https://github.com/orgs/flutter/projects/29/views/5)
 
 ## Google Testing
 
 Google Testing is currently supported by the release eng team. Most issues on GitHub relating to Google Testing are "umbrella bugs" that point to several Google-internal bugs with specific action items.
 
-* [team: google testing bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+label%3A%22team%3A+google%20testing%22+-label%3A%22passed+secondary+triage%22+-label%3A%22P0%22+-label%3A%22P1%22+-label%3A%22P2%22+-label%3A%22P3%22+-label%3A%22P4%22+-label%3A%22P5%22+)
+* [team: google testing bugs](https://github.com/orgs/flutter/projects/29/views/5)
 
 ## Adding a new team
 
