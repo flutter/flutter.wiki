@@ -1,22 +1,22 @@
-## Best Practices(WIP)
+## Best Practices
 
 ### Runtime assertions
 
-This best practice applies to the Flutter Engine which is built on C/C++. "\<Platform\> unopt" configurations are built with Dart, SKIA, Wasm and embedder assertions enabled. These builds are used in combination with unit and integration tests.
+Unopt builds use [FML_DCHECK](https://cs.opensource.google/flutter/engine/+/master:fml/logging.h;l=86?q=FML_DCHECK&ss=flutter%2Fengine) to enable assertion checks across the engine repository. Assertions on dependencies like Dart VM or Skia are not enabled because local and CI builds would be extremely slow.
+Unopt builds are not published or consumed by the flutter/flutter CI to run integration tests or benchmarks.
 
-Unopt builds use [FML_DCHECK](https://cs.opensource.google/flutter/engine/+/master:fml/logging.h;l=86?q=FML_DCHECK&ss=flutter%2Fengine)
-to enable additional checks across the engine repository. 
+### Sanitizers
 
-### Memory sanitizers
+[flutter/engine](https://github.com/flutter/engine) supports thread, address, memory, undefined behavior and leak sanitizers. Sanitizers are not enabled by default but they can be enabled on local builds following the [sanitizers with the flutter engine](https://github.com/flutter/flutter/wiki/Using-Sanitizers-with-the-Flutter-Engine) instructions.
 
-The Flutter Engine builds special versions called "\<Platform\> unopt" with [ASAN](https://clang.llvm.org/docs/AddressSanitizer.html)
-and [LSAN](https://clang.llvm.org/docs/LeakSanitizer.html) enabled. The purpose of these builds is to identify memory errors
-and leaks.
+### Builds with sanitizers, and tests with assertions enabled
 
-### Builds with sanitizers, tests and assertions enabled
+[flutter/engine](https://github.com/flutter/engine) runs automated builds with sanitizers and testing with assertions. Testing with assertions is enabled in all the supported platforms and sanitizers are enabled only on the Linux platform.
+Sanitizer builds:
 
-This is the list of Flutter Engine builds enabling runtime assertions and memory sanitizer
-in combinations with tests:
+* [Linux unopt](https://ci.chromium.org/p/flutter/builders/prod/Linux%20Unopt)
+
+Tests with assertions enabled:
 
 * [Linux unopt](https://ci.chromium.org/p/flutter/builders/prod/Linux%20Unopt)
 * [Mac unopt](https://ci.chromium.org/p/flutter/builders/prod/Linux%20mac_unopt)
