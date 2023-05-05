@@ -95,10 +95,10 @@ Flutter Wiki
 
 - [[Setting up the Packages development environment]]
 - [[Plugins and Packages repository structure]]
-- [[Plugin Tests]]
 - [[Contributing to Plugins and Packages]]
+- [[Understanding Packages tests]]
+- [[Plugin Tests]]
 - [[Releasing a Plugin or Package]]
-- [[Unexpected Plugins and Packages failures]]
 - [[Flutter migrate]]
 
 ## Infrastructure Information
