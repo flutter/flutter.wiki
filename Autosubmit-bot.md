@@ -39,18 +39,20 @@ The Autosubmit bot gets it configuration from a configuration file in the Orgs `
 ### Configuration Values
 | Config Name | Optional | Type | Default Value | Explanation |
 | --- | --- | --- | --- | --- |
-| default_branch | Yes | String | 'main' | the default branch of the repository where pull requests are merged into. This can be provided in the configuration but if it is not, the bot will collect this from a call to the Github API. |
-| auto_approval_accounts | Yes | Array of String | [ ] | the accounts that can submit pull requests automatically with automatic review approval. The values here should be reserved for trusted entities such as dependabot or org created accounts. |
-| approving_reviews | Yes | integer | 2 | Integer, the number of reviews required before Auto-submit will merge a pull request upon approval. |
-| approval_group | No | String | | the group a pull request author must get approval from in order to merge their pull request into the repository. See the rules on Approvals above. |
+| `default_branch` | Yes | String | 'main' | the default branch of the repository where pull requests are merged into. This can be provided in the configuration but if it is not, the bot will collect this from a call to the Github API. |
+| `allow_config_override` | Yes | boolean | false | flag to allow specific repositories to override the values defined at the Org level for Autosubmit. See below. |
+| `auto_approval_accounts` | Yes | Array of String | [ ] | the accounts that can submit pull requests automatically with automatic review approval. The values here should be reserved for trusted entities such as dependabot or org created accounts. |
+| `approving_reviews` | Yes | integer | 2 | Integer, the number of reviews required before Auto-submit will merge a pull request upon approval. |
+| `approval_group` | No | String | | the group a pull request author must get approval from in order to merge their pull request into the repository. See the rules on Approvals above. |
+| `run_ci_checks` | Yes | boolean | true | a flag to determine whether or not to run target checks from ci.yaml or not. Not all repositories may want to do this initially. It is strongly recommended that this be set to True always. |
+| `support_no_review_revert` | Yes | boolean | true | flag to toggle condition of reviews required on revert requests. Flutter does not require an initial review but other repos may not want this. |
+| `required_checkruns_on_revert` | Yes | Array of String | [ ] | a list of check runs that Auto-submit will require to complete before merging a revert pull request regardless of what `support_no_review_revert` is set to. |
 
 ### Configuration File Examples
 Here is an example of a full Autosubmit bot configuration file:
 ```
+default_branch: main
 allow_config_override: false
-issues_repository:
-  owner: flutter
-  repo: flutter
 auto_approval_accounts:
   - skia-flutter-autoroll
   - engine-flutter-autoroll
@@ -62,6 +64,65 @@ approval_group: flutter-hackers
 run_ci: true
 support_no_review_revert: true
 required_checkruns_on_revert:
-  - "ci.yaml validation"
+  - ci.yaml validation
 ```
 
+An example of the minimum configuration file
+```
+approval_group: flutter-hackers
+```
+
+### Allowing Configuration Overrides
+All repositories within an Org need not follow the same rules. Some may want more Approvals for a review, some may not want to allow Reverts without a review. Autosubmit allows this by allowing an override configuration file to be defined in the repositories .github directory. This is different than the Org .github repository.
+
+In order to override the configuration at the Org level, the `allow_config_override` flag must be set to `true`. This tells Autosubmit that it will need to look in the local repositories .github directory for an autosubmit.yml file. Specifically that file will need to be places here: `<repo>/.github/autosubmit/autosubmit.yml`.
+
+The following rules will apply to override values:
+* Non array values will overwrite the Org level config.
+* Array values will be additive, meaning that anything specified in the local config will be 'in addition to' what is defined in the Org level config.
+* The number of approving reviews may not be set lower than what is defined in the Org level config.
+
+An example of Config Override:
+
+The Org level config is defined as follows:
+```
+allow_config_override: true
+auto_approval_accounts:
+  - skia-flutter-autoroll
+  - engine-flutter-autoroll
+approving_reviews: 2
+approval_group: flutter-hackers
+run_ci: true
+support_no_review_revert: true
+required_checkruns_on_revert:
+  - ci.yaml validation
+```
+
+At the repository level the team would like to add a few more accounts to the `auto_approval_accounts` for automation purposes and required 1 more review but also would like revert requests to require reviews. So the repository level config would define the new values as follows:
+```
+auto_approval_accounts:
+  - dependabot[bot]
+  - dependabot
+  - DartDevtoolWorkflowBot
+approving_reviews: 3
+support_no_review_revert: false
+```
+
+The final merged configuration for the repository would then become:
+```
+auto_approval_accounts:
+  - skia-flutter-autoroll
+  - engine-flutter-autoroll
+  - dependabot[bot]
+  - dependabot
+  - DartDevtoolWorkflowBot
+approving_reviews: 3
+approval_group: flutter-hackers
+run_ci: true
+support_no_review_revert: false
+required_checkruns_on_revert:
+  - ci.yaml validation
+```
+
+# Where it Lives
+The code for the Autosubmit bot is part of the flutter infra tools and can be found here: https://github.com/flutter/cocoon
