@@ -3,7 +3,7 @@ The Flutter autosubmit bot is a tool that helps developers submit changes to the
 
 # The Autosubmit Workflow
 ## Submitting a Pull Request
-When a developer opens a pull request against any of the currently supported repositories the cocoon backend will schedule tests and checks against that pull request. Rather than have the developer wait around to make sure all these tests and validations have completed they can add a label and the Autosubmit bot will then queue that pull request for merge upon successfully passing all checks and validations. It will look something like this:
+When a developer opens a pull request against any of the currently supported repositories, the cocoon backend will schedule tests and checks against that pull request. Rather than have the developer wait around to make sure all these tests and validations have completed, they can add a label and the Autosubmit bot will then queue that pull request for merge upon successfully passing all checks and validations. It will look something like this:
 
 1. You have a change you would like to contribute to flutter so you open a pull request.
 2. Dozens of tests will start in the background against your changes.
@@ -13,8 +13,8 @@ When a developer opens a pull request against any of the currently supported rep
 ## What Validations does the Autosubmit Bot Perform
 ### Code Reviews
 The following are the rules for code reviews:
-* If the author is a member of the GitHub `flutter-hackers` org then they will need at **least 1 other review** from a member of the `flutter-hackers` org, preferable a code owner from that repository.
-* If the author is not a member of the GitHub `flutter-hackers` org then they will need at **least 2 other reviews** from members of the `flutter-hackers` org.
+* If the author is a member of the GitHub `flutter-hackers` org then they will need **at least 1 other review** from a member of the `flutter-hackers` org, preferable a code owner from that repository.
+* If the author is not a member of the GitHub `flutter-hackers` org then they will need **at least 2 other reviews** from members of the `flutter-hackers` org.
 * If any reviewer requests changes then regardless of the number of approvals you have the pull request will not be merged by the Autosubmit bot and the `autosubmit` label will be removed until the reviewer who requested changes has approved the pull request.
 
 ### Check Runs and Statuses
@@ -34,7 +34,7 @@ If an event contains a new pull request we look at it for the 'autosubmit' label
 A cron job will then call the Autosubmit service which will pull messages from the topic for processing and validation. If the pull request has passed the validations outlined above then the it will be merged and the PubSub message acknowledged. Autosubmit will no longer process that pull request. 
 
 ## Configuration
-The Autosubmit bot gets it configuration from a configuration file in the Orgs `.github` repository, specifically at `.github/autosubmit/autosubmit.yml`. These configurations govern the validations that the Autosubmit will perform and can be updated on the fly. These configs can also be overridden in other repositories so that the configuration can be tuned according to the repositories code owners liking.
+The Autosubmit bot gets its configuration from a configuration file in the Orgs `.github` repository, specifically at `.github/autosubmit/autosubmit.yml`. These configurations govern the validations that the Autosubmit will perform and can be updated on the fly. These configs can also be overridden in other repositories so that the configuration can be tuned according to the repositories code owners liking.
 
 ### Configuration Values
 | Config Name | Optional | Type | Default Value | Explanation |
