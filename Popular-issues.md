@@ -77,7 +77,7 @@ Our medium-term efforts are around removing the need for shader warm-up entirely
 
 If we manage to remove the need for shader warm-up entirely, we will close issue #32170. If not, we will reconsider whether additional efforts to automate shader warm-up file generation are warranted.
 
-## [OpenContainer jank due to multiple frames of shader compilation](https://github.com/flutter/flutter/issues/76180)
+## [OpenContainer jank due to multiple frames of shader compilation](https://github.com/flutter/flutter/issues/76180) (#76180)
 
 A huge area of focus for us right now is our new graphics backend, [Impeller](https://docs.flutter.dev/perf/impeller), which should remove all runtime shader compilation, thus entirely removing this source of jank.
 
