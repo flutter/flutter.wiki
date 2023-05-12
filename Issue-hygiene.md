@@ -125,66 +125,6 @@ Very rarely, an issue gets locked because discussion has become
 unproductive and has repeatedly violated the [Code of Conduct](https://github.com/flutter/flutter/blob/master/CODE_OF_CONDUCT.md).
 
 
-## Labels
-
-We use [many labels](https://github.com/flutter/flutter/labels).
-
-The `severe:` prefix indicates labels regarding a level of severity (e.g. regressions, new features, crashes). Severity in and of itself does not say how fast we will fix the bug; rather it provides clues as to the nature of the defect, just as other labels do. A bug may have the `severe: crash` label, but e.g. if it relates to the `flutter` tool crashing when run with the system date set to 1998, we are not likely to consider it a high priority.
-
-### Adding labels
-
-Labels are more or less free, so we can add them pretty easily. Please mention it to other team members first, so that they know what you are planning and can give feedback. Please make sure labels use a consistent color and naming scheme (e.g. all the framework-related labels are blue and start with `f:`).
-
-Labels should be used for adding information to a bug. If you plan to use a label to find all instances of a particular topic (e.g. finding all PRs where someone wrote a design doc), be aware that there's no way to force people to label issues or PRs. You can, however, rely on automation to do it, for example you could write a script that labels all PRs that affect the framework.
-
-### Naming conventions
-
-Common naming conventions for labels include:
-- **`a: *`** - The `a` ("area") prefix is used for labels that are about a specific topic that could span different layers of Flutter's implementation (for example "accessibility" or "text input").
-- **`e: *`** - The `e` ("engine") prefix is for subsets of the Flutter engine ([flutter/engine](https://github.com/flutter/engine)).
-- **`f: *`** - The `f` ("framework") prefix is for subsets of the Flutter framework ([flutter/flutter's packages/flutter/](https://github.com/flutter/flutter/tree/master/packages/flutter)).
-- **`t: *`** - The `t` ("tool") prefix is for subsets of the Flutter tool ([flutter/flutter's packages/flutter_tools/](https://github.com/flutter/flutter/tree/master/packages/flutter_tools)).
-- **`p: *`** - The `p` ("package") prefix is for specific packages ([flutter/packages](https://github.com/flutter/packages)).
-- **`platform-*`** - The `platform` prefix is for bugs that are specific to one or more platforms.
-
-### Customers
-
-The Flutter team is formed of engineers from many sources, including dedicated volunteers and employees of companies like Google. Each of these may have different ideas of who their customers are. For example, Google engineers consider some Google teams to be their customers, but someone who contributes on a code-for-hire basis may have their own customers.
-
-Some teams using Flutter have a special relationship with some members of the Flutter team (e.g. they're collaborating with us on a new feature, or they're working with us on a product demo for an upcoming event). This is usually a fairly short-term arrangement for a specific business purpose. We provide such customers with a label (`customer: ...`) in our GitHub issue tracker. When these customers are working closely with members of the Flutter team, we may consider them "top-tier customers" for the purposes of prioritization.
-
-Priorities `P1` and `P2` (see below) are reserved for bugs that affect these top-tier customers.
-
-#### Coordinating between bug systems
-
-Some customers have their own separate bug systems, in which they track Flutter
-issues. We consider our GitHub issue list to be canonical. However, if there
-is a link from the issue in our bug system to the customer's issue in their bug
-system, and we have been granted access, we will follow that link and may
-communicate in that separate bug system when attempting to track down the issue.
-
-#### Special customer labels
-
-The `customer: product` label is used to bring issues that product management
-and senior leads want resolved to the attention of the appropriate engineering
-team.
-
-The `customer: crowd` label is used to represent bugs that are affecting large
-numbers of people; during initial [[Triage]], high-profile bugs get labeled in
-this way to bring them to the attention of the engineering team. "Large numbers"
-is a judgement call. If dozens of people independently run into the same issue
-and file a bug and we end up realizing that they're all duplicates of each other,
-then that would be a good candidate. On the other hand, if there is an active
-campaign to get people to comment on a bug, then it's probably not legitimately
-a `customer: crowd` bug, because people generally report bugs without having to
-be convinced to do so.
-
-In general, a bug should only be marked `customer: crowd` `P1` if it
-is so bad that it is literally causing large numbers of people to consider changing
-careers. Similarly, a bug should only be marked `customer: crowd` `P2`
-if people are considering never upgrading to the next release because of this bug.
-
-
 ## Priorities
 
 The [`P0`](https://github.com/flutter/flutter/labels/P0) label indicates a critically dire issue such as a build break, regression, or failure in existing features that keeps us from shipping the current build. We look at issues with this label frequently. If you find yourself assigning a `P0` label to an issue, please be sure that there's a positive handoff between filing and a prospective owner for the issue. P0 bugs should be rare. Normally there should be zero open P0 bugs. "The world is on fire."
@@ -247,6 +187,67 @@ See also:
  * [Bugs by thumbs-up](https://github.com/flutter/flutter/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc+-label%3A%22new+feature%22+)
 
 We ignore other emoji reactions.
+
+
+
+## Labels
+
+We use [many labels](https://github.com/flutter/flutter/labels).
+
+The `severe:` prefix indicates labels regarding a level of severity (e.g. regressions, new features, crashes). Severity in and of itself does not say how fast we will fix the bug; rather it provides clues as to the nature of the defect, just as other labels do. A bug may have the `severe: crash` label, but e.g. if it relates to the `flutter` tool crashing when run with the system date set to 1998, we are not likely to consider it a high priority.
+
+### Adding labels
+
+Labels are more or less free, so we can add them pretty easily. Please mention it to other team members first, so that they know what you are planning and can give feedback. Please make sure labels use a consistent color and naming scheme (e.g. all the framework-related labels are blue and start with `f:`).
+
+Labels should be used for adding information to a bug. If you plan to use a label to find all instances of a particular topic (e.g. finding all PRs where someone wrote a design doc), be aware that there's no way to force people to label issues or PRs. You can, however, rely on automation to do it, for example you could write a script that labels all PRs that affect the framework.
+
+### Naming conventions
+
+Common naming conventions for labels include:
+- **`a: *`** - The `a` ("area") prefix is used for labels that are about a specific topic that could span different layers of Flutter's implementation (for example "accessibility" or "text input").
+- **`e: *`** - The `e` ("engine") prefix is for subsets of the Flutter engine ([flutter/engine](https://github.com/flutter/engine)).
+- **`f: *`** - The `f` ("framework") prefix is for subsets of the Flutter framework ([flutter/flutter's packages/flutter/](https://github.com/flutter/flutter/tree/master/packages/flutter)).
+- **`t: *`** - The `t` ("tool") prefix is for subsets of the Flutter tool ([flutter/flutter's packages/flutter_tools/](https://github.com/flutter/flutter/tree/master/packages/flutter_tools)).
+- **`p: *`** - The `p` ("package") prefix is for specific packages ([flutter/packages](https://github.com/flutter/packages)).
+- **`platform-*`** - The `platform` prefix is for bugs that are specific to one or more platforms.
+
+### Customers
+
+The Flutter team is formed of engineers from many sources, including dedicated volunteers and employees of companies like Google. Each of these may have different ideas of who their customers are. For example, Google engineers consider some Google teams to be their customers, but someone who contributes on a code-for-hire basis may have their own customers.
+
+Some teams using Flutter have a special relationship with some members of the Flutter team (e.g. they're collaborating with us on a new feature, or they're working with us on a product demo for an upcoming event). This is usually a fairly short-term arrangement for a specific business purpose. We provide such customers with a label (`customer: ...`) in our GitHub issue tracker. When these customers are working closely with members of the Flutter team, we may consider them "top-tier customers" for the purposes of prioritization.
+
+Priorities `P1` and `P2` (see below) are reserved for bugs that affect these top-tier customers.
+
+#### Coordinating between bug systems
+
+Some customers have their own separate bug systems, in which they track Flutter
+issues. We consider our GitHub issue list to be canonical. However, if there
+is a link from the issue in our bug system to the customer's issue in their bug
+system, and we have been granted access, we will follow that link and may
+communicate in that separate bug system when attempting to track down the issue.
+
+#### Special customer labels
+
+The `customer: product` label is used to bring issues that product management
+and senior leads want resolved to the attention of the appropriate engineering
+team.
+
+The `customer: crowd` label is used to represent bugs that are affecting large
+numbers of people; during initial [[Triage]], high-profile bugs get labeled in
+this way to bring them to the attention of the engineering team. "Large numbers"
+is a judgement call. If dozens of people independently run into the same issue
+and file a bug and we end up realizing that they're all duplicates of each other,
+then that would be a good candidate. On the other hand, if there is an active
+campaign to get people to comment on a bug, then it's probably not legitimately
+a `customer: crowd` bug, because people generally report bugs without having to
+be convinced to do so.
+
+In general, a bug should only be marked `customer: crowd` `P1` if it
+is so bad that it is literally causing large numbers of people to consider changing
+careers. Similarly, a bug should only be marked `customer: crowd` `P2`
+if people are considering never upgrading to the next release because of this bug.
 
 
 ## Milestones
