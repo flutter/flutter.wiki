@@ -18,6 +18,115 @@ We assume that Flutter, like all non-trivial software, has an infinite number of
 Within the bug database we try to make sure each issue is actionable and discoverable. We do this by carefully updating the issue subject line, making sure every issue has steps to reproduce, and using labels to categorize the issue in ways that can be found by GitHub search.
 
 
+## Comments
+
+### Do not add "me too" or "same" or "is there an update" comments to bugs
+
+The Flutter team prioritizes issues in part based on the number of +1 (thumbs
+up) reactions on the top level comment of the bug. Adding comments like "me
+too" or "same here" is generally distracting and makes it harder to find
+other more meaningful content in the bug. If you have no new details to add,
+consider just thumbs up-ing the issue.  If you wish to subscribe to the issue,
+click the "subscribe" button in the right hand column of the GitHub UI.
+
+Adding comments explaining how a bug is dire and how you will stop using Flutter
+if it is not fixed is upsetting for the engineers working on Flutter (many of
+whom are volunteers, not that being paid to work on Flutter makes such comments
+any less upsetting). Out of a respect for the team, and as required by our [code
+of conduct](https://github.com/flutter/flutter/blob/master/CODE_OF_CONDUCT.md), we
+ask that you avoid adding comments that are not actively helpful. There are other
+venues if you want to complain without being constructive.
+
+Asking for updates is also not generally helpful, because it just leads to issues
+being full of comments asking for updates and that makes finding useful information
+in a bug harder (an exception might be if you are participating in the triage process,
+but even then consider reaching out to people directly if possible). If you believe
+there could be information that has not been posted, ask on our Discord server instead
+(see [[Chat]]).
+
+See also: _[[Why was my comment marked "duplicate" or "off topic"?]]_
+
+### Issues are not always the best venue for discussions
+
+Discussions within an issue should remain focused on the topic, specifically about what the filed issue is and how to solve it. Broader discussions are best suited to happen on Discord (see [[Chat]]) or in design docs using Google Docs (see [[Design Documents]]). This is because GitHub hides comments, doesn't have threading, notifications get lost in the swamp of other GitHub e-mails, etc.
+
+If you move to another tool for part of the discussion, remember to add a summary of the discussion and document any decisions that took place. This allows people following the issue to keep updated and continue to participate.
+
+Issues are never an appropriate venue for asking for help with your code. Issues are also not a good venue for discussing project direction.
+
+### Comments providing workarounds
+
+Providing workarounds for issues can be helpful for developers using Flutter and finding a bug, 
+but please keep such comments to a minimum so as to avoid disrupting the engineers trying to
+fix the issue. Rather than discussing workarounds, provide a pointer to another forum
+(e.g. Stack Overflow) where workarounds and temporary solutions are more appropriate. Thanks. 
+However, when a workaround has been identified, consider applying the `workaround available` label to make that info readily available. 
+
+### Avoid posting screenshots of text
+
+If you want to show code, quote someone, or show a string of text that does
+not render properly with Flutter, please avoid sharing it via an image or
+screenshot. Text in images cannot be copied, and cannot be automatically
+translated via services like Google Translate. This makes it harder for team
+members who do not speak that language to participate in the issue.
+
+It is perfectly fine to share a screenshot of text rendering invalidly, but
+also include the actual string or character(s) that lead to it so that they
+can be copied and pasted into a test case.
+
+### Provide reduced test cases
+
+To debug a problem, we will need to be able to reproduce it. The best way
+to help us do that is to provide code, licensed according to [the BSD license
+used by Flutter](https://github.com/flutter/flutter/blob/master/LICENSE), that
+has been reduced as far as possible (such that removing anything further stops
+showing the bug). Attach such a file or files to the issue itself.
+
+For legal reasons, we cannot debug problems that require looking at proprietary
+code or, generally, code that is not publicly available.
+
+### Consider posting issues in English
+
+If you are able to read and write English clearly, consider posting your issue
+in English, even if it is about a language specific issue (like the way text
+renders in some non-English language).
+
+It is fine to post issues in languages other than English, but consider that
+many readers will rely on automatic translation services to read your issue.
+Please avoid using screenshots in languages other than English, as services like
+Google Translate will not translate the text in images, and the pool of people
+able to assist you will be reduced.
+
+
+## Locking an issue
+
+Closed issues that haven't received any activity in a [few weeks](https://github.com/flutter/flutter/blob/master/.github/lock.yml#L4)
+are automatically locked by a [bot](https://github.com/apps/lock). This is
+done to encourage developers to file new bugs, instead of piling comments
+on old ones.
+
+Under normal circumstances, open issues should not regularly be locked. The most
+common reason for manually locking an open issue is that issue is well
+understood by the engineers working on it,
+is believed to be appropriately prioritized, has a clear 
+path to being fixed, and is otherwise attracting
+a lot of off-topic or distracting comments like "me too" or
+"when will this be fixed" or "I have a similar issue that might
+or might not be the same as this one".
+
+If you are concerned that such an issue is not receiving its due
+attention, see Escalating an Issue, described above. If you are
+not already a contributor but would like to work on that issue,
+consider reaching out on an appropriate [chat](https://github.com/flutter/flutter/wiki/Chat).
+
+If you have a similar issue and are not sure if it is the same,
+it is fine to file a new issue and linking it to the other issue.
+Please avoid intentionally filing duplicates.
+
+Very rarely, an issue gets locked because discussion has become 
+unproductive and has repeatedly violated the [Code of Conduct](https://github.com/flutter/flutter/blob/master/CODE_OF_CONDUCT.md).
+
+
 ## Labels
 
 We use [many labels](https://github.com/flutter/flutter/labels).
@@ -214,113 +323,6 @@ Please close issues that are not actionable. See [[Triage]] for more details.
 Every issue should have a clear description of the steps to reproduce the problem, the expected results, and the actual results.
 
 If an issue is lacking this information, request it from the commenter and close the issue if information is not forthcoming.
-
-## Comments
-
-### Consider posting issues in English
-
-If you are able to read and write English clearly, consider posting your issue
-in English, even if it is about a language specific issue (like the way text
-renders in some non-English language).
-
-It is fine to post issues in languages other than English, but consider that
-many readers will rely on automatic translation services to read your issue.
-Please avoid using screenshots in languages other than English, as services like
-Google Translate will not translate the text in images, and the pool of people
-able to assist you will be reduced.
-
-### Do not add "me too" or "same" or "is there an update" comments to bugs
-
-The Flutter team prioritizes issues in part based on the number of +1 (thumbs
-up) reactions on the top level comment of the bug. Adding comments like "me
-too" or "same here" is generally distracting and makes it harder to find
-other more meaningful content in the bug. If you have no new details to add,
-consider just thumbs up-ing the issue.  If you wish to subscribe to the issue,
-click the "subscribe" button in the right hand column of the GitHub UI.
-
-Adding comments explaining how a bug is dire and how you will stop using Flutter
-if it is not fixed is upsetting for the engineers working on Flutter (many of
-whom are volunteers, not that being paid to work on Flutter makes such comments
-any less upsetting). Out of a respect for the team, and as required by our [code
-of conduct](https://github.com/flutter/flutter/blob/master/CODE_OF_CONDUCT.md), we
-ask that you avoid adding comments that are not actively helpful. There are other
-venues if you want to complain without being constructive.
-
-Asking for updates is also not generally helpful, because it just leads to issues
-being full of comments asking for updates and that makes finding useful information
-in a bug harder (an exception might be if you are participating in the triage process,
-but even then consider reaching out to people directly if possible). If you believe
-there could be information that has not been posted, ask on our Discord server instead
-(see [[Chat]]).
-
-See also: _[[Why was my comment marked "duplicate" or "off topic"?]]_
-
-### Issues are not always the best venue for discussions
-
-Discussions within an issue should remain focused on the topic, specifically about what the filed issue is and how to solve it. Broader discussions are best suited to happen on Discord (see [[Chat]]) or in design docs using Google Docs (see [[Design Documents]]). This is because GitHub hides comments, doesn't have threading, notifications get lost in the swamp of other GitHub e-mails, etc.
-
-If you move to another tool for part of the discussion, remember to add a summary of the discussion and document any decisions that took place. This allows people following the issue to keep updated and continue to participate.
-
-Issues are never an appropriate venue for asking for help with your code. Issues are also not a good venue for discussing project direction.
-
-### Comments providing workarounds
-
-Providing workarounds for issues can be helpful for developers using Flutter and finding a bug, 
-but please keep such comments to a minimum so as to avoid disrupting the engineers trying to
-fix the issue. Rather than discussing workarounds, provide a pointer to another forum
-(e.g. Stack Overflow) where workarounds and temporary solutions are more appropriate. Thanks. 
-However, when a workaround has been identified, consider applying the `workaround available` label to make that info readily available. 
-
-### Avoid posting screenshots of text
-
-If you want to show code, quote someone, or show a string of text that does
-not render properly with Flutter, please avoid sharing it via an image or
-screenshot. Text in images cannot be copied, and cannot be automatically
-translated via services like Google Translate. This makes it harder for team
-members who do not speak that language to participate in the issue.
-
-It is perfectly fine to share a screenshot of text rendering invalidly, but
-also include the actual string or character(s) that lead to it so that they
-can be copied and pasted into a test case.
-
-### Provide reduced test cases
-
-To debug a problem, we will need to be able to reproduce it. The best way
-to help us do that is to provide code, licensed according to [the BSD license
-used by Flutter](https://github.com/flutter/flutter/blob/master/LICENSE), that
-has been reduced as far as possible (such that removing anything further stops
-showing the bug). Attach such a file or files to the issue itself.
-
-For legal reasons, we cannot debug problems that require looking at proprietary
-code or, generally, code that is not publicly available.
-
-## Locking an issue
-
-Closed issues that haven't received any activity in a [few weeks](https://github.com/flutter/flutter/blob/master/.github/lock.yml#L4)
-are automatically locked by a [bot](https://github.com/apps/lock). This is
-done to encourage developers to file new bugs, instead of piling comments
-on old ones.
-
-Under normal circumstances, open issues should not regularly be locked. The most
-common reason for manually locking an open issue is that issue is well
-understood by the engineers working on it,
-is believed to be appropriately prioritized, has a clear 
-path to being fixed, and is otherwise attracting
-a lot of off-topic or distracting comments like "me too" or
-"when will this be fixed" or "I have a similar issue that might
-or might not be the same as this one".
-
-If you are concerned that such an issue is not receiving its due
-attention, see Escalating an Issue, described above. If you are
-not already a contributor but would like to work on that issue,
-consider reaching out on an appropriate [chat](https://github.com/flutter/flutter/wiki/Chat).
-
-If you have a similar issue and are not sure if it is the same,
-it is fine to file a new issue and linking it to the other issue.
-Please avoid intentionally filing duplicates.
-
-Very rarely, an issue gets locked because discussion has become 
-unproductive and has repeatedly violated the [Code of Conduct](https://github.com/flutter/flutter/blob/master/CODE_OF_CONDUCT.md).
 
 ## Flaky tests
 
