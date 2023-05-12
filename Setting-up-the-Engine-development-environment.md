@@ -131,7 +131,7 @@ preconfigured to use the correct RBE for building Flutter Engine:
 ### `.gclient` variable
 
 If you add the following to your `.gclient` file, `gclient sync` will download the
-correct version and ensure that `goma` has started when going a build.
+correct version and ensure that `goma` has started when doing a build.
 
 ```python
 solutions = [
