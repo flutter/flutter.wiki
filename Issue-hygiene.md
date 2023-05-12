@@ -255,6 +255,8 @@ but even then consider reaching out to people directly if possible). If you beli
 there could be information that has not been posted, ask on our Discord server instead
 (see [[Chat]]).
 
+See also: _[[Why was my comment marked "duplicate" or "off topic"?]]_
+
 ### Issues are not always the best venue for discussions
 
 Discussions within an issue should remain focused on the topic, specifically about what the filed issue is and how to solve it. Broader discussions are best suited to happen on Discord (see [[Chat]]) or in design docs using Google Docs (see [[Design Documents]]). This is because GitHub hides comments, doesn't have threading, notifications get lost in the swamp of other GitHub e-mails, etc.
