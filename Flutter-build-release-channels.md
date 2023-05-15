@@ -25,7 +25,7 @@ We do not host the API documentation for the current `beta` branch. The document
 
 Roughly speaking, every third `beta` is promoted to `stable`. This is essentially the same as the `beta` branch but with less frequent updates.
 
-We recommend using this channel for production app releases.
+We recommend using this channel for new users and for production app releases.
 
 In case of high severity, high impact or security issues, we may do a hotfix release for the `stable` channel just like we do for `beta`. This will follow the same [cherrypick](https://github.com/flutter/flutter/wiki/Flutter-Cherrypick-Process) process.
 
