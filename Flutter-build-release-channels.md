@@ -2,20 +2,37 @@
 
 Flutter has the following channels, in increasing order of stability.
 
-_This page used to give examples of version numbers for each channel. Our current policy for versioning isn't well established. We intend to redefine our policies on this front in the near future._
+### `master` (aka `main`)
 
-### master
+The current tip-of-tree, absolute latest cutting edge build. Usually functional, though sometimes we accidentally break things. We do not run the entirety of our testing before allowing patches to land on this branch. We do not
+recommend using this branch unless [you are contributing to Flutter](https://github.com/flutter/flutter/blob/master/CONTRIBUTING.md).
 
-The current tip-of-tree, absolute latest cutting edge build. Usually functional, though sometimes we accidentally break things. We are planning to rename this channel to `main` soon; this work is tracked in [flutter#121564](https://github.com/flutter/flutter/issues/121564). 
+The API documentation for the most recent commit on `master` is staged at: <https://master-api.flutter.dev>
 
-### beta
+The Flutter team's plugins and packages are regularly tested against the `master` branch.
 
-We will branch from `master` for a new beta release at the beginning of the month, usually the first Wednesday. This will include a branch for Dart, the engine and the framework. This branch will then be "stabilized" for the next couple of weeks, meaning we will accept [cherrypick](https://github.com/flutter/flutter/wiki/Flutter-Cherrypick-Process) requests for high impact issues. As we near the end of the month and the next beta branch, we will likely reduce the number of cherrypicks we are willing to do. Once a quarter, the beta branch will live on to become the next stable branch, as detailed below.
+_We are planning to rename this channel to `main` soon; this work is tracked in [flutter#121564](https://github.com/flutter/flutter/issues/121564)._
 
-### stable
+### `beta`
 
-Roughly once a quarter, a branch that has been stabilized on beta will become our next stable branch and we will create a stable release from that branch.  We recommend that you use this channel for all production app releases.  
-In case of high severity, high impact or security issues, we may do a hotfix release for the stable channel.  This will follow the same [cherrypick](https://github.com/flutter/flutter/wiki/Flutter-Cherrypick-Process) process.
+The latest stable release. If you want to be using the latest and greatest, the `beta` branch is the right choice. That's the most recent version of Flutter that we have heavily tested. On average it takes about two weeks for a fix to end up in the beta branch after they land in our repository. The beta branch has passed all our public testing, has been verified against test suites for Google products that use Flutter, and has been vetted against [contributed private test suites](https://github.com/flutter/tests).
+
+We branch from `master` for a new beta release at the beginning of the month, usually the first Wednesday. This includes a branch for Dart, the engine and the framework. These branches are then "stabilized" for the next couple of weeks, meaning we accept [cherrypick](https://github.com/flutter/flutter/wiki/Flutter-Cherrypick-Process) requests for high impact issues. Once a quarter, the beta branch lives on to become the next stable branch, as detailed below.
+
+We do not host the API documentation for the current `beta` branch. The documentation for the `stable` branch at <https://api.flutter.dev> is usually correct, but may be missing new features. The documentation for the `master` branch at <https://master-api.flutter.dev> is likely to be more up to date but may mention features that are not yet on the `beta` branch.
+
+### `stable`
+
+Roughly speaking, every third `beta` is promoted to `stable`. This is essentially the same as the `beta` branch but with less frequent updates.
+
+We recommend using this channel for production app releases.
+
+In case of high severity, high impact or security issues, we may do a hotfix release for the `stable` channel just like we do for `beta`. This will follow the same [cherrypick](https://github.com/flutter/flutter/wiki/Flutter-Cherrypick-Process) process.
+
+The `stable` version of Flutter is the one documented by our API documentation at: <https://api.flutter.dev> 
+
+The Flutter team's plugins and packages are continually tested against the latest `stable` branch.
+
 
 ## How to change channels
 
@@ -30,16 +47,6 @@ Flutter channels:
 ```
 
 To switch channels, run `flutter channel [<channel-name>]`, and then run `flutter upgrade` to ensure you're on the latest.
-
-## Which channel should I use?
-
-We recommend using the `stable` branch. This version of Flutter is the one documented by our API documentation. The team's own Flutter plugins are always tested against the latest `stable` branch.
-
-If you want to be using the latest and greatest, the `beta` branch is the right choice. That's the most recent version of Flutter that we have heavily tested. On average it takes about two weeks for a fix to end up in the beta branch after they land in our repository. The beta branch has passed all our public testing, has been verified against test suites for Google products that use Flutter, and has been vetted against [contributed private test suites](https://github.com/flutter/tests).
-
-If you want to make contributions to Flutter itself, then the `master` branch is the right choice. However, this branch may be broken since we do not run the entirety of our testing before allowing patches to land on this branch.
-
-There used to be a `dev` branch as well. We no longer update this branch, but you may occasionally see references to it.
 
 ## Will a particular bug fix be provided in a hotfix release?
 
