@@ -73,13 +73,11 @@ Below are descriptions of many of the less self-evident CI tests, and common sol
     - Accidentally making a breaking change without making a major version change to the plugin.
         - **Solution**: Fix the versioning.
     - Deprecating something that is still in use by another package within the repository.
-        - **Solution**: Usually we handle this by separating adding new API from deprecating old API, so that we can add the new API, publish it, update our own packages to use it, and then deprecate the old API.
+        - **Solution**: Suppress the warnings with `// ignore: deprecated_member_use` annotations in the other packages using that method, [with a comment](https://github.com/flutter/flutter/wiki/Style-guide-for-Flutter-repo#comment-all--ignores) linking to the issue that tracks updating it. Once it lands, do a follow-up PR to update the calls and remove the `ignore`s.
     - Adding a new enum value. We generally do not consider this breaking, but use your judgement and discuss with your reviewer; consider whether it is likely that clients have critical logic that depends on exhaustively handling all enum values, and what the effects are likely to be for those use cases if a new value is added.
         - **Solution**: If it's not treated as breaking, then temporary disable that analyzer warning while adding the value:
-            1. Either:
-                - in the PR that adds the value, temporarily disable that warning at the plugin group level, or
-                - in a prequel PR, annotate the individual `switch`es with `// ignore: exhaustive_cases`.
-            2. In the follow-up PR that picks up the new enum value and uses it, remove the override.
+            * In the PR that adds the value, suppress the warnings with `// ignore: exhaustive_cases` annotations, [with a comment](https://github.com/flutter/flutter/wiki/Style-guide-for-Flutter-repo#comment-all--ignores) linking to the issue that tracks updating it.
+            * In the follow-up PR that picks up the new enum value and uses it, remove the `ignore`.
 - **`legacy_version_analyze`**: Runs `analyze` with older versions of Flutter than the current `stable` on any package that claims to support them; see [the supported version policy](https://github.com/flutter/flutter/wiki/Contributing-to-Plugins-and-Packages#supported-flutter-versions) for details.
     - **Solution**: Unless you have a specific need to keep support for the old version (unlikely), just update the Flutter constraint in `pubspec.yaml` to exclude the failing version(s) of Flutter.
 - **`downgraded_analyze`**: Runs `analyze` after running a `pub downgrade`, to ensure that minimum constraints are correct (e.g., that you don't add usage of an API from version `x.1` of a dependency that is specified as `^x.0` in `pubspec.yaml`).
