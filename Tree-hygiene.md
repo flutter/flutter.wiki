@@ -42,7 +42,8 @@ The general process for submitting code to a Flutter repository is as follows:
    who will be happy to loop in one of our engineers who explicitly focus on privacy issues
    so that they're able to give feedback on the work you plan to do.
 
-5. Create a branch off master on your GitHub fork of the repository, and implement
+5. Create a branch off of `main` (or if the repository has not yet switched to
+   having a `main` branch, from `master`) on your GitHub fork of the repository, and implement
    your change. Make sure it is tested (see the next section for details).
 
    You must follow the guidelines described in the [[Style guide for Flutter repo]].
@@ -112,12 +113,13 @@ Feel free to update the bot's logic to catch more cases that should be automatic
 ## Using git
 
 Assuming your environment has been configured according to the instructions in
-[[Setting up the Engine development environment]] or
-[[Setting up the Framework development environment]],
+[[Setting up the Engine development environment]],
+[[Setting up the Framework development environment]], or
+[[Setting up the Packages development environment]],
 follow these steps to start working on a patch:
 
  * `git fetch upstream`
- * `git checkout upstream/master -b name_of_your_branch`
+ * `git checkout upstream/main -b name_of_your_branch`
  * `flutter update-packages`
  * Hack away.
  * `git commit -a -m "<your informative commit message>"`
@@ -127,7 +129,7 @@ GitHub provides you with a link for submitting the pull request in the message o
 
 Because `git pull` will often miss tags that are used to define the release of the flutter tool, it is recommended to use `git fetch` typically to avoid version mismatches when running `flutter update-packages`.
 
-Use `git fetch upstream; git rebase upstream/master; git push origin your_branch_name` to update your PRs, rather than using merge, because that way our tooling will recognize your PR as being up to date. (Otherwise it'll try testing against the tests at the time you originally branched.)
+Use `git fetch upstream; git rebase upstream/main; git push origin your_branch_name` to update your PRs, rather than using merge, because that way our tooling will recognize your PR as being up to date. (Otherwise it'll try testing against the tests at the time you originally branched.)
 
 Please make sure all your patches have detailed commit messages explaining what the problem was and
 what the solution is.
