@@ -1,3 +1,71 @@
+## 2023-05-19
+### Notable issues
+- [Impeller] [Flutter 3.10]: Codec failed to produce an image [#126768](https://github.com/flutter/flutter/issues/126768)
+- Intermittent VM Heap crash during hot-reload since Flutter 3.10/Dart 3.0 [#126884](https://github.com/flutter/flutter/issues/126884)
+- [Flutter 3.10+]`RenderRepaintBoundary.toImage` does not work [#126976](https://github.com/flutter/flutter/issues/126976)
+- [Web] Image.network stopped loading progress indicator Flutter 3.10 [#127127](https://github.com/flutter/flutter/issues/127127)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 213, closed 64 (30.05%).
+
+In total closed 121 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 31% |
+| Fixed | 26% |
+| Invalid | 29% |
+| Solved | 14% |
+
+Issues closed due to inactivity:  28
+
+#### Flutter/website
+
+New website issues triaged 3, closed 1 (33.33%)
+
+In total closed 8 issues during the week.
+
+| Reason for closing | | 
+| -- | -- |
+| Fixed | 62.5% |
+| Invalid | 37.5% |
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 1, closed 0 (0%)
+
+No issues closed during the week.
+
+#### Googleads-mobile-flutter
+
+New GoogleAds Flutter issues triaged 3, closed 0 (0%) 
+
+In total closed 2 issues during the week
+
+| Reason for closing | | 
+| -- | -- |
+| invalid | 50% |
+| solved | 50% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 31, closed 6 (19.35%).
+
+In total closed 14 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 28.57% |
+| fixed |14.29% |
+| invalid | 7.14% |
+| no-response | 14.29% |
+| solution-provided | 21.43% |
+| user issue | 14.29% |
+
+
 ## 2023-05-12
 
 ### Notable issues
