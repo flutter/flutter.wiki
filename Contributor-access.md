@@ -134,4 +134,4 @@ Some branches are protected to avoid accidents. Only people in the specific bran
 
 To join one of these teams, request members be added/deleted, or change any settings, ping @Hixie on Discord. Members must be a member of the Flutter Hackers group (as documented at the top of this page).
 
-The following groups have been defined for these purposes: pushers-beta, pushers-dev, pushers-fuchsia
+The following groups have been defined for these purposes: pushers-beta, pushers-fuchsia
