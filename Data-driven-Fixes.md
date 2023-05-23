@@ -227,6 +227,7 @@ The `kind` key is required. The value of the `kind` key is a string indicating t
 - [removeParameter](#removeParameter)
 - [rename](#rename)
 - [renameParameter](#renameParameter)
+- [changeParameterType](#changeParameterType)
 
 Individual kinds of changes are described in the section below, titled by the kind.
 
@@ -337,6 +338,29 @@ kind: 'renameParameter'
 oldName: 'a'
 newName: 'b'
 ```
+
+#### changeParameterType
+
+A _changeParameterType_ change can be used to indicate that a parameter has been made non nullable. It has five keys: `kind`, `index`, `name`, `nullability` and `argumentValue`.
+
+The `index` key is required unless the `name` key is provided, and isn't allowed if a `name` key is provided. The `index` key specifies that the position of the parameter that was changed.
+
+The `name` key is required unless the `index` key is provided, and isn't allowed if an `index` key is provided. The `name` key specifies the name of the parameter that has the type change.
+
+The `nullability` key is required and indicates the type of change made to the parameter. Currently `non_null` is the only type change that is supported.
+
+The `argumentValue` key is optional and if provided will be used as the default value of the parameter. The value of the argumentValue key is a [code template](https://github.com/flutter/flutter/wiki/Data-driven-Fixes#code-template) object.
+
+For eg, changing the parameter `a` to non null with a default value you would write:
+
+```yaml
+kind: 'changeParameterType'
+name: 'a'
+nullability: 'non_null'
+argumentValue:
+  expression: "'newValue'"
+```
+
 
 #### replacedBy
 
