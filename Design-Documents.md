@@ -41,3 +41,13 @@ Maybe you are asking the wrong people. Consider the suggestions in the earlier s
 Maybe everyone agrees. Consider leaving some intentionally sketchy details in your proposal to encourage people to engage! (This is a risky strategy, sometimes people end up _liking_ your "bad" ideas...)
 
 Maybe your proposal is too obvious or uninteresting. Sometimes, a change is so uncontroversial and simple that frankly it would be better just to write the PR and submit it.
+
+## Content in design docs
+
+### Screen captures
+
+The easiest way to capture videos for design docs is using macOS. Press Command+Shift+5 for a while bunch of options.
+
+### Diagrams
+
+As we use Google Docs for the text portion of design docs, the easiest way to draw diagrams is using Google Diagrams. Select `Insert` > `Drawing` > `New` to create a new diagram.
