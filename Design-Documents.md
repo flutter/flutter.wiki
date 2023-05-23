@@ -46,7 +46,7 @@ Maybe your proposal is too obvious or uninteresting. Sometimes, a change is so u
 
 ### Screen captures
 
-The easiest way to capture videos for design docs is using macOS. Press Command+Shift+5 for a while bunch of options.
+The easiest way to capture videos for design docs is using macOS. Press Command+Shift+5 for a whole bunch of options.
 
 ### Diagrams
 
