@@ -1,3 +1,93 @@
+## 2023-05-26
+### Notable issues
+
+No major issues to report this week.
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 179, closed 72 (40.22%).
+
+In total closed 113 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 44% |
+| Fixed | 25% |
+| Invalid | 21% |
+| Solved | 8% |
+
+Issues closed due to inactivity:  20
+
+#### Flutter/website
+
+New website issues triaged 5, closed 0 (0%)
+
+In total closed 13 issues during the week.
+
+| Reason for closing | | 
+| -- | -- |
+| Fixed | 92.31% |
+| Duplicate | 7.69% |
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 1, closed 0 (0%)
+
+No issues closed during the week.
+
+#### Googleads-mobile-flutter
+
+New GoogleAds Flutter issues triaged 6, closed 2 (33.33%) 
+
+In total closed 2 issues during the week
+
+| Reason for closing | | 
+| -- | -- |
+| invalid | 50% |
+| solved | 50% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 26, closed 2 (7.69%).
+
+In total closed 33 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 3.03% |
+| fixed |15.15% |
+| invalid | 15.15% |
+| solution-provided | 51.52% |
+| user issue | 15.15% |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2023-05-19
 ### Notable issues
 - [Impeller] [Flutter 3.10]: Codec failed to produce an image [#126768](https://github.com/flutter/flutter/issues/126768)
