@@ -50,7 +50,7 @@ Run the following steps to set up your environment:
      {
        "managed": False,
        "name": "src/flutter",
-       "url": "git@github.com:flutter/engine.git",
+       "url": "git@github.com:<your_name_here>/engine.git",
        "custom_deps": {},
        "deps_file": "DEPS",
        "safesync_url": "",
