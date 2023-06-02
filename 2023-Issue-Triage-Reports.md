@@ -30,6 +30,7 @@ In total closed 7 issues during the week.
 | -- | -- |
 | Fixed | 57.14% |
 | Duplicate | 28.57% |
+| Wont Fix | 14.29% |
 
 #### dart-lang/site-www
 
