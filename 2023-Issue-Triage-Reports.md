@@ -1,3 +1,69 @@
+## 2023-06-02
+### Notable issues
+
+Android build fails with certain plugins if project is in a different drive (from sdk) [#105395](https://github.com/flutter/flutter/issues/105395)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 157, closed 57 (36.31%).
+
+In total closed 82 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 35.37% |
+| Fixed | 30.49% |
+| Invalid | 30.49% |
+| Solved | 3.66% |
+
+Issues closed due to inactivity:  25
+
+#### Flutter/website
+
+New website issues triaged 5, closed 1 (20%)
+
+In total closed 7 issues during the week.
+
+| Reason for closing | | 
+| -- | -- |
+| Fixed | 57.14% |
+| Duplicate | 28.57% |
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 3, closed 0 (0%)
+
+No issues closed during the week.
+
+#### Googleads-mobile-flutter
+
+New GoogleAds Flutter issues triaged 2, closed 2 (100%) 
+
+In total closed 2 issues during the week
+
+| Reason for closing | | 
+| -- | -- |
+| duplicate | 100% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 21, closed 3 (14.29%).
+
+In total closed 6 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate  | 16.67% |
+| fixed | 16.67% |
+| invalid | 16.67% |
+| solution-provided | 33.33% |
+| user issue | 16.67% |
+
+
+
+
 ## 2023-05-26
 ### Notable issues
 
