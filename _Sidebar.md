@@ -111,6 +111,7 @@ Flutter Wiki
 - [Flutter's Build Infrastructure](https://github.com/flutter/flutter/blob/master/dev/bots/README.md)
 - [[Flutter Installation Bundles]]
 - [[GitHub Action Workflows]]
+- [[Labeling PRs]]
 
 ## Release Information
 - [Release notes](https://flutter.dev/docs/development/tools/sdk/release-notes)
