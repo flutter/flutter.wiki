@@ -27,6 +27,12 @@ INTERNAL NOTE
 
 ## Flutter 3.10 Changes
 
+### [3.10.4](https://github.com/flutter/flutter/releases/tag/3.10.4) (June 07, 2023)
+
+* [flutter/126403](https://github.com/flutter/flutter/issues/126403) - [add-to-app] Fixes error : Namespace not specified
+* [flutter/127836](https://github.com/flutter/flutter/issues/127836) - Fixes SliverAppBar's FlexibleSpaceBar overlaps
+
+
 ### [3.10.3](https://github.com/flutter/flutter/releases/tag/3.10.3) (June 02, 2023)
 
 * [flutter/126435](https://github.com/flutter/flutter/issues/126435) - Fixes the position of `SearchAnchor` when used in a nested navigator.
