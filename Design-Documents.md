@@ -10,6 +10,14 @@ Googlers: Design docs must be created by non-corp accounts! See [Contributor Acc
 
 When you implement a design, document it in the source code in detail. The API documentation is the usual place where we document our designs. It's perfectly reasonable for API docs to be multiple pages long with subheadings (e.g. see the docs for [RenderBox](https://master-api.flutter.dev/flutter/rendering/RenderBox-class.html)!). Do not assume that anyone will ever read your design doc after the discussion has finished. Similarly, do not assume that anyone will look at closed GitHub issues or PR discussions.
 
+## Purpose of design docs
+
+The Flutter project uses design docs as a tool for guiding discussions.
+
+Decisions are made in PRs, not in design docs.
+
+Approvals are given in PRs, not in design docs.
+
 ## Soliciting feedback
 
 If you wish to get feedback on your design doc, you have many options for doing so, depending on how much feedback you want:
