@@ -130,7 +130,7 @@ required_checkruns_on_revert:
 The code for the Autosubmit bot is part of the flutter infra tools and can be found here: https://github.com/flutter/cocoon
 
 # Onboarding with Autosubmit {WIP}
-## Installing the App
-## Adding the Configuration
-## Configuring the Repository
-## Usage
+### Installing the App
+### Adding the Configuration
+### Configuring the Repository
+### Usage
