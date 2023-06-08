@@ -29,7 +29,6 @@ INTERNAL NOTE
 
 ### [3.10.4](https://github.com/flutter/flutter/releases/tag/3.10.4) (June 07, 2023)
 
-* [flutter/126403](https://github.com/flutter/flutter/issues/126403) - [add-to-app] Fixes error : Namespace not specified
 * [flutter/127836](https://github.com/flutter/flutter/issues/127836) - Fixes SliverAppBar's FlexibleSpaceBar overlaps
 
 
