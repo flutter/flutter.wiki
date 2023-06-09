@@ -135,8 +135,9 @@ Currently the bot is not available from the Github marketplace so the flutter te
 ### Adding the Configuration
 After the app is installed you will need to place a configuration file into your ORGs .github repository. If you do not have one then you will need to create once in your ORG space.
 
-Once the repository is created then you will need to add the config file at .github/autosubmit/autosubmit.yml. This is the primary location that Autosubmit will check. Repositories in your ORG can override the ORG level configs by placing a configuration file at repo/.github/autosubmit/autosubmit.yml. See above
+Once the repository is created then you will need to add the config file at .github/autosubmit/autosubmit.yml. This is the primary location that Autosubmit will check. Repositories in your ORG can override the ORG level configs by placing a configuration file at repo/.github/autosubmit/autosubmit.yml. See the section on [configuration](https://github.com/flutter/flutter/wiki/Autosubmit-bot#configuration) above on the fields you may want to include in your configuration.
 
-
+Make sure that the App has read write access to the ORG level .github repository.
 ### Configuring the Repository
+In order for the Autosubmit bot to merge pull requests it will need write access on the repository and it will need to be added to the branch protection section on who can push to the repository.
 ### Usage
