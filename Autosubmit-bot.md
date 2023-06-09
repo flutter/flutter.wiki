@@ -130,14 +130,29 @@ required_checkruns_on_revert:
 The code for the Autosubmit bot is part of the flutter infra tools and can be found here: https://github.com/flutter/cocoon
 
 # Onboarding with Autosubmit {WIP}
-### Installing the App
-Currently the bot is not available from the Github marketplace so the flutter team will need to install the App.
-### Adding the Configuration
-After the app is installed you will need to place a configuration file into your ORGs .github repository. If you do not have one then you will need to create once in your ORG space.
+### Installing the Autosubmit App
+Currently the bot is not available from the Github marketplace so it is only available to support internal Google Repositories.
+In order to install the App you will need to:
+1. Open a request with the Flutter Infrastructure team and request 'Autosubmit Support for ORG/REPO' in the title.
+2. A Flutter Infrastructure Admin will then install the App on that repository so you must look out for a request from Autosubmit for the installation.
+3. Next the bot will need to be added as a Pusher to the repository it will be servicing. This is done in the Branch Protections section of the repository.
 
-Once the repository is created then you will need to add the config file at .github/autosubmit/autosubmit.yml. This is the primary location that Autosubmit will check. Repositories in your ORG can override the ORG level configs by placing a configuration file at repo/.github/autosubmit/autosubmit.yml. See the section on [configuration](https://github.com/flutter/flutter/wiki/Autosubmit-bot#configuration) above on the fields you may want to include in your configuration.
+### Adding the Configuration
+After the app is installed you will need to place a configuration file into your ORGs .github repository. If you do not have one then you will need to create onc in your ORG level .github repository.
+
+Once the repository is created then you will need to add the Autosubmit configuration file at .github/autosubmit/autosubmit.yml. This is the primary location that Autosubmit will check first for the configuration. Repositories in your ORG can override the ORG level configs by placing a configuration file at repo/.github/autosubmit/autosubmit.yml. See the section on [configuration](https://github.com/flutter/flutter/wiki/Autosubmit-bot#configuration) above on the fields you may want to include in your configuration.
 
 Make sure that the App has read write access to the ORG level .github repository.
+
 ### Configuring the Repository
 In order for the Autosubmit bot to merge pull requests it will need write access on the repository and it will need to be added to the branch protection section on who can push to the repository.
+
+An 'autosubmit' label will also need to be created for the supported repository. You can visit this [page](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels#creating-a-label) to view instructions on creating the label.
+
 ### Usage
+Once the Autosubmit app has been installed in the repository, the configuration has been added and the target repository has been configured for write access you are ready to utilize the Autosubmit bot. In order to use the Autosubmit on pull requests in the target repository, follow these steps:
+1. Open a pull request for review.
+2. Make sure the pull request has tests as the bot will warn about this.
+3. Get at least 1 other team member to review your pull request.
+4. Once you have a review add the 'autosubmit' label.
+5. Autosubmit will validate the pull request and if everything is okay it will automatically merge the pull request for you. No need to wait around to merge it!
