@@ -116,3 +116,21 @@ If the crash is in AOT Dart code (in `--release` or `--profile` builds) on iOS, 
   * Build again. The results should end up in the file.
   * Look for the function name (by substring match) in this file and copy out that information to the bug.
 * Ping someone on dart-lang/sdk.
+
+
+### Android Local Engine Builds
+
+When running with a local engine build, the symbolization workflow can be cumbersome and unecessary. Instead, it is possible to build the engine itself with symbols and disable Gradle's automatic symbol stripping. This is also required to see symbol names in Android Studio CPU profiles.
+
+1. In the android engine configuration, provide a --no-stripped argument to gn. For example: `gn --android --android-cpu=arm64 --unopt --no-stripped`
+
+2. In the flutter project file `android/app/build.gradle`, add the following line under the `android` block:
+
+```
+    packagingOptions{
+        doNotStrip "*/armeabi/*.so"
+        doNotStrip "*/armeabi-v7a/*.so"
+        doNotStrip "*/x86/*.so"
+    }
+
+```
