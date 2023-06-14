@@ -126,7 +126,7 @@ Run the following steps, from the `src` directory created in the steps above:
 
 4. `./flutter/tools/gn --unoptimized` to prepare the build files for host-side executables.
   * Add the `--xcode-symlinks` argument when using goma.
-  * Add the `--mac-cpu=arm64` argument on an arm64 Mac.
+  * Add the `--mac-cpu=arm64` argument on an arm64 Mac. (Note: If you use this argument, you'll also need to run without the argument to prevent "No Flutter engine build found" errors when running the flutter tool against the local engine.)
 
 5. `ninja -C out/ios_debug_unopt && ninja -C out/host_debug_unopt` to build all artifacts (use `out/ios_debug_sim_unopt` for Simulator).
     * For Googlers, consider also using the `--goma` flag with gn, then building with `autoninja` to parallelize the build using Goma.
