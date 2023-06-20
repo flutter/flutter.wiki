@@ -128,9 +128,7 @@ When running with a local engine build, the symbolization workflow can be cumber
 
 ```
     packagingOptions{
-        doNotStrip "*/armeabi/*.so"
-        doNotStrip "*/armeabi-v7a/*.so"
-        doNotStrip "*/x86/*.so"
+        doNotStrip "**/*.so"
     }
 
 ```
