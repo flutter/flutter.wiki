@@ -323,6 +323,22 @@ Every issue should have a clear description of the steps to reproduce the proble
 
 If an issue is lacking this information, request it from the commenter and close the issue if information is not forthcoming.
 
+## Closing issues
+
+An issue should be closed if:
+
+* it is fixed!
+* it is not [actionable](https://github.com/flutter/flutter/wiki/Triage#what-makes-an-issue-actionable) and do not [have unusual symptoms](https://github.com/flutter/flutter/wiki/Triage#unactionable-bugs-with-unusual-symptoms). This covers a wide variety of cases, such as invalid bugs, bugs without steps to reproduce, bugs that have become irrelevant, or bugs that are unclear and which the reporter has not offered more details for.
+* it is a [duplicate](https://github.com/flutter/flutter/wiki/Triage#duplicates).
+* we would not accept a fix even if one were to be offered ([e.g. support for platforms at level of support 4](https://github.com/flutter/flutter/wiki/Values#levels-of-support)).
+* it is an issue regarding internal processes, tooling, or infrastructure (i.e. something that our users are not affected by), that we have no plans to get to (e.g. that would be marked P5 or P6).
+
+The following are poor reasons for closing an issue:
+
+* it has not been updated for a long time. This is fine; if the issue has not changed, then it is normal for it to not be updated.
+* it is a low-priority user-facing issue. We would prefer to have one long-lived open bug with a single conversation, than many short-lived closed bugs with many independent conversations.
+
+
 ## Flaky tests
 
 When a test flakes, a P1 bug is automatically filed with the label [`team: flakes`](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+flakes%22+sort%3Aupdated-asc). This issue should be investigated with all due haste, and a priority level should then be assigned to the issue. At any particular time, the most flaky tests should remain P1. However, flakes that are hard to pin down may be downgraded in priority (e.g. to P3 or P4). Please do not ignore the issue entirely, however, and make sure to close bugs once they are resolved, even if it's by magic.
