@@ -51,7 +51,7 @@ This mode directly displays the native Android [`View`](https://developer.androi
 
 Because the native view is being displayed directly, just as it would be in non-Flutter application, this mode is the least likely to have compatibility issues with the platform view. However, the rendering changes can significantly impact Flutter's performance. In addition, on versions of Android before SDK 29 (Android 10) Flutter frames have a GPU->CPU->GPU round trip that further impacts performance.
 
-This display mode requires SDK 19 or later.
+This display mode requires SDK 19 or later, and uses the FlutterImageView based renderer.
 
 ## Texture Layer Hybrid Composition
 
