@@ -36,6 +36,7 @@ Flutter Wiki
   - [[Reducing test flakiness]]
   - [[Understanding a LUCI build failure]]
   - [[Understanding google testing]]
+  - [[How to download a timeline from a benchmark]]
 - [[Release process]]
   - [[Flutter build release channels]]
   - [[Where's my Commit?]]
