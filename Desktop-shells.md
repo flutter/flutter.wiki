@@ -7,7 +7,7 @@ environment, see [the flutter.dev documentation](https://flutter.dev/desktop)
 
 A high-level overview of the status of each platform is provided below. For details see
 [the list of desktop-related bugs](https://github.com/flutter/flutter/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22a%3A+desktop%22),
-as well as [the embedding source](https://github.com/flutter/engine/tree/master/shell/platform/).
+as well as [the embedding source](https://github.com/flutter/engine/tree/main/shell/platform/).
 
 ### Windows
 
