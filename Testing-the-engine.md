@@ -8,7 +8,7 @@ This guide describes how to write and run various types of tests in the engine.
 
 ## C++ - core engine
 
-If you edit `.cc` files in https://github.com/flutter/engine/tree/master,
+If you edit `.cc` files in https://github.com/flutter/engine/tree/main,
 you're working on the core, portable Flutter engine.
 
 ### Unit tests
@@ -53,7 +53,7 @@ mocks for all other dependencies.
 
 ## Java - Android embedding
 
-If you edit `.java` files in the https://github.com/flutter/engine/tree/master/shell/platform/android
+If you edit `.java` files in the https://github.com/flutter/engine/tree/main/shell/platform/android
 directory, you're working on the Android embedding which connects the core C++
 engine to the Android SDK APIs and runtime.
 
@@ -61,7 +61,7 @@ engine to the Android SDK APIs and runtime.
 
 For testing logic within a class at a unit level, create or add to a JUnit test.
 
-Existing Java unit tests are located at https://github.com/flutter/engine/tree/master/shell/platform/android/test
+Existing Java unit tests are located at https://github.com/flutter/engine/tree/main/shell/platform/android/test
 and follow the Java package directory structure. Files in the `shell/platform/android/io/flutter/`
 package tree can have a parallel file in the `shell/platform/android/test/io/flutter/`
 package tree. Files in matching directories are considered [package visible](https://docs.oracle.com/javase/tutorial/java/javaOO/accesscontrol.html)
@@ -71,7 +71,7 @@ When editing production files in `shell/platform/android/io/flutter/`,
 the easiest step to add tests is to look for a matching `...Test.java` file in
 `shell/platform/android/test/io/flutter/`.
 
-See the [Java unit test README](https://github.com/flutter/engine/blob/master/shell/platform/android/test/README.md)
+See the [Java unit test README](https://github.com/flutter/engine/blob/main/shell/platform/android/test/README.md)
 for details.
 
 The engine repo has a unified build system to build C, C++, Objective-C,
@@ -154,7 +154,7 @@ a real Android runtime in an emulator. It's an integration test ensuring that
 the engine as a whole on Android is functioning correctly.
 
 The project containing the Android end-to-end engine test is at
-https://github.com/flutter/engine/tree/master/testing/scenario_app/android.
+https://github.com/flutter/engine/tree/main/testing/scenario_app/android.
 
 This test project is build similarly to a normal Flutter app. The Dart code is
 compiled into AOT and the Android part is compiled via Gradle with a dependency
@@ -162,7 +162,7 @@ on the prebuilt local engine. The built app then installed and executed on an
 emulator.
 
 Unlike a normal Flutter app, the Flutter framework on the Dart side is a
-lightweight fake at https://github.com/flutter/engine/tree/master/testing/scenario_app/lib
+lightweight fake at https://github.com/flutter/engine/tree/main/testing/scenario_app/lib
 that implements some of the basic functionalities of `dart:ui` Window rather
 than using the real Flutter framework at `flutter/flutter`.
 
@@ -172,11 +172,11 @@ The end-to-end test can be executed by running:
 testing/scenario_app/run_android_tests.sh
 ```
 
-Additional end-to-end instrumented tests can be added to https://github.com/flutter/engine/tree/master/testing/scenario_app/android/app/src/androidTest/java/dev/flutter/scenarios.
+Additional end-to-end instrumented tests can be added to https://github.com/flutter/engine/tree/main/testing/scenario_app/android/app/src/androidTest/java/dev/flutter/scenarios.
 
 If supporting logic is needed for the test case, it can be added to the
-Android app under-test in https://github.com/flutter/engine/tree/master/testing/scenario_app/android/app/src/main/java/dev/flutter/scenarios
-or to the fake Flutter framework under-test in https://github.com/flutter/engine/tree/master/testing/scenario_app/lib.
+Android app under-test in https://github.com/flutter/engine/tree/main/testing/scenario_app/android/app/src/main/java/dev/flutter/scenarios
+or to the fake Flutter framework under-test in https://github.com/flutter/engine/tree/main/testing/scenario_app/lib.
 
 As best practice, favor adding unit tests if possible since instrumented tests
 are, by nature, non-hermetic, slow and flaky.
@@ -185,7 +185,7 @@ End-to-end tests on Android are run on presubmit for flutter/engine PRs.
 
 ## Objective-C - iOS embedding
 
-If you edit `.h` or `.mm` files in the https://github.com/flutter/engine/tree/master/shell/platform/darwin/ios
+If you edit `.h` or `.mm` files in the https://github.com/flutter/engine/tree/main/shell/platform/darwin/ios
 directory, you're working on the iOS embedding which connects the core C++
 engine to the iOS SDK APIs and runtime.
 
@@ -194,19 +194,19 @@ engine to the iOS SDK APIs and runtime.
 For testing logic within a class in isolation, create or add to a XCTestCase.
 
 The iOS unit testing infrastructure is split in 2 different locations. The
-`...Test.mm` files in https://github.com/flutter/engine/tree/master/shell/platform/darwin/ios
+`...Test.mm` files in https://github.com/flutter/engine/tree/main/shell/platform/darwin/ios
 contain the unit tests themselves. The
-https://github.com/flutter/engine/tree/master/testing/ios/IosUnitTests directory
+https://github.com/flutter/engine/tree/main/testing/ios/IosUnitTests directory
 contains an Xcode container project to execute the test.
 
-See the [iOS unit test README](https://github.com/flutter/engine/blob/master/testing/ios/IosUnitTests/README.md)
+See the [iOS unit test README](https://github.com/flutter/engine/blob/main/testing/ios/IosUnitTests/README.md)
 for details on adding new test files.
 
 The engine repo has a unified build system to build C, C++, Objective-C,
 Objective-C++, and Java files using [GN](https://gn.googlesource.com/gn/) and
 [Ninja](https://ninja-build.org/). Since GN and Ninja has to build the C++
 dependencies that the Objective-C classes reference, the tests aren't built by
-the Xcode project in https://github.com/flutter/engine/tree/master/testing/ios/IosUnitTests.
+the Xcode project in https://github.com/flutter/engine/tree/main/testing/ios/IosUnitTests.
 
 Instead, the engine provides the script:
 
@@ -262,7 +262,7 @@ a headless iOS simulator. It's an integration test ensuring that
 the engine as a whole on iOS is functioning correctly.
 
 The project containing the iOS end-to-end engine test is at
-https://github.com/flutter/engine/tree/master/testing/scenario_app/ios.
+https://github.com/flutter/engine/tree/main/testing/scenario_app/ios.
 
 This test project is build similarly to a normal debug Flutter app. The Dart
 code is bundled in JIT mode and is brought into Xcode with a `.framework`
@@ -270,7 +270,7 @@ dependency on the prebuilt local engine. It's then installed and executed on a
 simulator via Xcode.
 
 Unlike a normal Flutter app, the Flutter framework on the Dart side is a
-lightweight fake at https://github.com/flutter/engine/tree/master/testing/scenario_app/lib
+lightweight fake at https://github.com/flutter/engine/tree/main/testing/scenario_app/lib
 that implements some of the basic functionalities of `dart:ui` Window rather
 than using the real Flutter framework at `flutter/flutter`.
 
@@ -280,11 +280,11 @@ The end-to-end test can be executed by running:
 testing/scenario_app/run_ios_tests.sh
 ```
 
-Additional end-to-end instrumented tests can be added to https://github.com/flutter/engine/tree/master/testing/scenario_app/ios/Scenarios/ScenariosTests.
+Additional end-to-end instrumented tests can be added to https://github.com/flutter/engine/tree/main/testing/scenario_app/ios/Scenarios/ScenariosTests.
 
 If supporting logic is needed for the test case, it can be added to the
-Android app under-test in https://github.com/flutter/engine/tree/master/testing/scenario_app/ios/Scenarios/Scenarios
-or to the fake Flutter framework under-test in https://github.com/flutter/engine/tree/master/testing/scenario_app/lib.
+Android app under-test in https://github.com/flutter/engine/tree/main/testing/scenario_app/ios/Scenarios/Scenarios
+or to the fake Flutter framework under-test in https://github.com/flutter/engine/tree/main/testing/scenario_app/lib.
 
 As best practice, favor adding unit tests if possible since end-to-end tests
 are, by nature, non-hermetic, slow and flaky.
@@ -294,14 +294,14 @@ submitting PRs to the `flutter/engine` repository.
 
 ## Dart - dart:ui
 
-If you edit `.dart` files in https://github.com/flutter/engine/tree/master/lib/ui,
+If you edit `.dart` files in https://github.com/flutter/engine/tree/main/lib/ui,
 you're working on the 'dart:ui' package which is the interface between
 the C++ engine and the Dart Flutter framework.
 
 ### Unit tests
 
-Dart classes in https://github.com/flutter/engine/tree/master/lib/ui have matching
-unit tests at https://github.com/flutter/engine/tree/master/testing/dart.
+Dart classes in https://github.com/flutter/engine/tree/main/lib/ui have matching
+unit tests at https://github.com/flutter/engine/tree/main/testing/dart.
 
 When editing production files in the 'dart:ui' package, add to or create a
 test file in `testing/dart`.
@@ -339,4 +339,4 @@ Assuming your `flutter` and `engine` working directories are siblings, you can r
 
 ## Web engine
 
-Web tests are run via the `felt` command. More details can be found in [lib/web_ui/README.md](https://github.com/flutter/engine/blob/master/lib/web_ui/README.md#hacking-on-the-web-engine).
+Web tests are run via the `felt` command. More details can be found in [lib/web_ui/README.md](https://github.com/flutter/engine/blob/main/lib/web_ui/README.md#hacking-on-the-web-engine).
