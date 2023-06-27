@@ -38,7 +38,7 @@ If an issue is closed, there will be a grace period of 15 days before the automa
 Figuring out how and why a set of tests is failing can be tricky. Here are a few tips to help kickstart the process.
 
 ## Use the generated ticket
-The auto-generated ticket will provide links to:
+The [auto-generated ticket](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+author%3Afluttergithubbot+label%3A%22severe%3A+flake%22) will provide links to:
 
 * An example of recent flakes on the same commit with a link to its Luci build page if available
 * A list of flaky builds with links to their Luci build page
@@ -54,18 +54,28 @@ Things not directly related to the tests being run can be difficult to determine
 * At the bottom of these logs, look for non-zero exit codes
   * If you find a non-zero exit code, reach out on the [infrastructure discord channel](https://discord.com/channels/608014603317936148/608021351567065092) for further guidance
 
+Some other common infra issues:
+* Device not found: [`adb: device 'ZY223CXXGL' not found`](https://logs.chromium.org/logs/flutter/buildbucket/cr-buildbucket/8777723365016202673/+/u/run_flutter_gallery__transition_perf_with_semantics/test_stdout)
+* [Device disappeared](https://github.com/flutter/flutter/issues/120802) in the middle of test
+* Firebase test flakes due to [firebase regression](https://github.com/flutter/flutter/issues/124217)
+* [Polluted xcode cache](https://github.com/flutter/flutter/issues/118328)
+* [Transient network issue](https://github.com/flutter/flutter/issues/99007)
+
 ## Identify failing tests
 Sometimes, the reported error is not immediately obvious as to what test has failed. In these cases, digging into the `test_stdout` for clues can be helpful. From the Luci build page:
 
-* The failing step should have a red icon with an exclamation point and be expanded
+* The failing step should have a red icon with an exclamation point and be expanded, e.g. step [`run flutter_view_ios__start_up`](https://ci.chromium.org/ui/p/flutter/builders/prod/Mac_ios%20flutter_view_ios__start_up/6939/overview).
 * Click on the `test_stdout` link
-* Search for "ERROR:" in the logs (don't skip the ":")
-* There will be a "RUNNING:" above any "ERROR:"s that are found, between the preceding "RUNNING:" and the "ERROR:" there are a few different things that could point to a test failure:
-  * Keep an eye out for "Failed assertion:" which points to specific failures in dart/flutter tests
-  * For non-dart/flutter tests, the output between "RUNNING:" and "ERROR:" can vary greatly, but is usually shorter and should provide some guidance as to what the failure was and how to address it
+  * [Example 1](https://logs.chromium.org/logs/flutter/buildbucket/cr-buildbucket/8798110684145503985/+/u/run_flutter_view_ios__start_up/test_stdout)
+    * Search for "ERROR:" in the logs (don't skip the ":")
+    * There will be a "RUNNING:" above any "ERROR:"s that are found, between the preceding "RUNNING:" and the "ERROR:" there are a few different things that could point to a test failure:
+      * Keep an eye out for "Failed assertion:" which points to specific failures in dart/flutter tests
+      * For non-dart/flutter tests, the output between "RUNNING:" and "ERROR:" can vary greatly, but is usually shorter and should provide some guidance as to what the failure was and how to address it
+  * [Example 2](https://logs.chromium.org/logs/flutter/buildbucket/cr-buildbucket/8778092604637310577/+/u/run_test.dart_for_web_tests_shard_and_subshard_2/test_stdout)
+    * Search for "[E]" for shard tests flaking on a unit test
 
 ## Identifying a pattern
-Flakes, by their nature, are inconsistent. Determining a pattern can be very helpful in figuring out what causes the issue, and may help in identifying a fix or workaround. The most useful tool for this is the flutter dashboard link provided by the ticket under "Recent test runs" which will filter to just the relevant flaky test set.
+Flakes, by their nature, are inconsistent. Determining a pattern can be very helpful in figuring out what causes the issue, and may help in identifying a fix or workaround. The most useful tool for this is the flutter dashboard link provided by the ticket under "Recent test runs" which will filter to just the relevant flaky test set. E.g. [Linux_android flutter_gallery__transition_perf_with_semantics](https://flutter-dashboard.appspot.com/#/build?taskFilter=Linux_android+flutter_gallery__transition_perf_with_semantics)
 
 ### Verify repeating failures
 Flakes are reported on the set of tests run, not specific test failures. This can mean that the issue raising us above our 2% threshold is actually more than one issue. This is pretty rare, but does happen on occasion. There's no need to waste a lot of time verifying that _every_ failure is the same, but taking some time to verify _some_ of the failures can save time in the long run. The list of "Flaky builds:" on the automated ticket is very useful for this, and you can often find additional flaky builds in the flutter dashboard.
@@ -90,6 +100,9 @@ Sometimes it can be easier to identify patterns of what's different between test
   * If you notice that the failing builds fail tests in a certain order, also validate that the successful builds do not fail in that same order
 * Do the tests tend to flake at certain times?
   * If the test isn't using something like DateTime.now(), then this may be a coincidence, but it's a good thing to check if you're stumped
+  * If the test flakes the first build on a VM each day, it is likely due to the daily fresh provisioning of the bots.
+* Do the tests flake on same bot/device?
+  * If yes, it is most likely due to hardware issues, and can be routed to infra team for help.
 
 # Fixing flaky tests
 The TL will help triage, reassign, and attempt to fix the flakiness.
