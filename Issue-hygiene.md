@@ -1,6 +1,6 @@
 ## tl;dr
                            
-- `P4` means "important bug", and each level above `P4` (from `P3` to `P0`) is an order of magnitude higher importance.
+- Avoid asking about the status of an issue; if we have an update, we'll post it.
 - If you have permission, assign bugs to yourself if you're working on them.
 - Unassign bugs that you are not working on soon.
 - If an issue is not assigned, assume it is available to be worked on.
