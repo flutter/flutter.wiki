@@ -127,11 +127,16 @@ unproductive and has repeatedly violated the [Code of Conduct](https://github.co
 
 ## Priorities
 
-The [`P0`](https://github.com/flutter/flutter/labels/P0) label indicates a critically dire issue such as a build break, regression, or failure in existing features that keeps us from shipping the current build. We look at issues with this label frequently. If you find yourself assigning a `P0` label to an issue, please be sure that there's a positive handoff between filing and a prospective owner for the issue. P0 bugs should be rare. Normally there should be zero open P0 bugs. "The world is on fire."
+The [`P0`](https://github.com/flutter/flutter/labels/P0) The P0 label indicates that the issue is one of the following:
+* a build break, regression, or failure in an existing feature that prevents us from shipping the current build.
+* an important item of technical debt that we want to fix promptly because it is impacting team velocity.
+* an issue blocking, or about to block, a top-tier customer. (See [above](https://github.com/flutter/flutter/wiki/Issue-hygiene#customers) under "customers" for a definition of "top-tier customer".)
+There are generally less than twenty-five P0 bugs (one GitHub search results page). If you find yourself assigning a P0 label to an issue, please be sure that there's a positive handoff between filing and a prospective owner for the issue.
+Issues at this level should be resolved in a matter of weeks and should have weekly updates on GitHub.
 
-The [`P1`](https://github.com/flutter/flutter/labels/P1) label indicates that the issue deserves immediate attention, such as one actively blocking a top-tier customer who is trying to ship. (See below under "customers" for a definition of "top-tier customer".) There are generally only one or two such P1 bugs at a time, and we aim for there to be none. "A customer is on fire." We also use this as the initial priority for critical infrastructure problems like flaky tests.
+The [`P1`](https://github.com/flutter/flutter/labels/P1) label is obsolete and will shortly be deleted.
 
-The [`P2`](https://github.com/flutter/flutter/labels/P2) label indicates that the issue is about to block a top-tier customer or is an important item of technical debt that we want to fix as soon as possible. There are generally less than twenty-five P2 bugs (one GitHub search results page). These may not be worked on immediately (sometimes some P3 issues are handled first, e.g. when they affect a lot of people, or are particularly egregious), but are top-of-mind and we explicitly consider them weekly. "A customer is about to be on fire."
+The [`P2`](https://github.com/flutter/flutter/labels/P2) label is obsolete and will shortly be deleted.
 
 The [`P3`](https://github.com/flutter/flutter/labels/P3) label indicates high-priority issues that are at the top of the work list. This is the highest priority level a bug can have if it isn't affecting a top-tier customer or breaking the build. Bugs marked P3 are generally actively being worked on unless the assignee is dealing with a P0-P2 bug (or another P3 bug).
 
