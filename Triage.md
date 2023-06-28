@@ -91,19 +91,6 @@ Issues tagged with `d: intellij` will be reviewed by the Flutter IntelliJ team a
 
 Bugs relating to the website should be moved to the `flutter/website` repo.
 
-#### Priority labels
-
-Provide an initial priority for the issue. In general, the priorities you should consider are:
-  * `P4` for bona fide bugs in current functionality (including regressions)
-  * `P5` for feature requests.
-  * `P6` for feature requests we're unlikely to work on in the immediate future, according to our [Roadmap](https://github.com/flutter/flutter/wiki/Roadmap).
-
-If it looks like it's critical (something that stops further builds or is a major regression in core functionality affecting all users) consider the `P0` label. If you assign the `P0` label to a bug, you _must_ reach out to a prospective owner to pass the baton for investigation. Try the `#hackers` channel on the Discord if you don't know someone who can help, or reach out to @Hixie. The `P0` bug is reserved for things that "stop the presses", as they also block further rolls to customers.
-
-Like `P0`, we reserve `P1` and `P2` labels for things that should surface in our weekly critical triage meeting. In general, `P1` issues are bugs blocking top-tier customers from shipping immediately or breaks in core functionality affecting all users, and `P2` issues are bugs that block top-tier customers from shipping soon, or breaks in core functionality affecting most users.
-
-`P3` issues are issues that have been triaged up from `P4` by team triage.
-
 #### Additional labels
 
 Once the main labels above are added, consider what additional labels could be added, in particular:
@@ -160,9 +147,7 @@ We should (but currently do not) regularly check that the following PRs are not 
 
 During our weekly critical triage meeting, we check the following lists:
 
-* [P0](https://github.com/flutter/flutter/issues?q=is%3Aopen+label%3AP0+sort%3Aupdated-asc): all bugs should be assigned, and progress should be happening actively. If no progress is happening and owner cannot work on it immediately (e.g. they're on vacation, they're busy with their day job, family reasons, etc), find a new owner.
-* [P1](https://github.com/flutter/flutter/issues?q=is%3Aopen+label%3AP1+sort%3Aupdated-asc): all bugs should be assigned. There should be a recent (last few days) update on the issue. Blockers to addressing the issue should be identified. If no progress is happening and owner is not working on a P0 or other P1 but cannot work on it immediately, find a new owner.
-* [P2](https://github.com/flutter/flutter/issues?q=is%3Aopen+label%3AP2+sort%3Aupdated-asc): all bugs should be assigned. There should be a recent (last couple of weeks) update on the issue. Blockers to addressing the issue should be identified. If no progress is happening and owner is not working on another P0-P2 but cannot work on this one immediately, find a new owner.
+* [P0](https://github.com/flutter/flutter/issues?q=is%3Aopen+label%3AP0+sort%3Aupdated-asc): all bugs should be assigned, and progress should be happening actively. There should be an update within the last week. If no progress is happening and owner cannot work on it immediately (e.g. they're on vacation, they're busy with their day job, family reasons, etc), find a new owner.
 * [Bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+label%3A%22will+need+additional+triage%22+sort%3Aupdated-asc) flagged for additional triage: figure out what should be done with the bug, then remove the `will need additional triage` label.
 * [The stale PRs](https://github.com/pulls?q=is%3Aopen+is%3Apr+archived%3Afalse+user%3Aflutter+sort%3Aupdated-asc+-label%3Abacklog): examine the 25 least-recently updated PRs, if the least recently updated one was updated more than 2 months ago. Until early 2022, this ignores PRs with the `backlog` label, to allow teams time to catch up.
 * [The oldest PRs](https://github.com/pulls?q=is%3Aopen+is%3Apr+archived%3Afalse+user%3Aflutter+sort%3Acreated-asc+): examine the 25 oldest PRs regardless of when they were updated, to make sure that they are not falling into the trap of asking for updates every month, thus getting them marked as recently-updated.
@@ -173,7 +158,6 @@ Occasionally, when time allows, the following are worth taking a look at also:
 * [PRs](https://github.com/flutter/flutter/pulls?utf8=%E2%9C%93&q=is%3Aopen+label%3A%22will+need+additional+triage%22+sort%3Aupdated-asc+) needing additional triage.
 * [Flakes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"team%3A+flakes"+sort%3Aupdated-asc): Check a few of the oldest flakes: are they still a problem (or is the test enabled and working now?). Is anyone looking at them?
 * [Most requested issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+sort%3Areactions-%2B1-desc): none of the top 20ish bugs are new, and they've all been considered before and have appropriate priorities.
-* [Most requested bugs (not new features)](https://github.com/flutter/flutter/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Areactions-%2B1-desc+-label%3A%22new+feature%22+-label%3A%22severe%3A+new+feature%22): nothing surprising in the list; consider adding `customer: crowd` `P2` labels. <!-- yes we have to specify both "new feature" and "severe: new feature" due to a github bug -->
 * [Oldest bugs](https://github.com/flutter/flutter/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Aupdated-asc+); see if they can be closed or updated.
 
 In addition, a bot takes care of these, but it's good to check on them:
@@ -193,7 +177,7 @@ Within each meeting, the links below provide the order in which issues should be
 
 Teams can use a variety of tools to prioritize bugs.
 
-* Teams should use the priority labels `P0`...`P6`.
+* Teams should use the priority labels `P0`...`P5`.
 * Another tool is the [Projects](https://github.com/flutter/flutter/projects) page on GitHub. Feel free to create new projects as desired, and use it as you see fit.
 * If you like using milestones, we can create new milestones. Contact @Hixie if that's interesting to you.
 * The priority labels assigned to an issue indicate that the issue has been triaged by the relevant team.
