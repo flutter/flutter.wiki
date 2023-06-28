@@ -28,7 +28,7 @@ On a weekly basis, [an automation script](https://github.com/flutter/cocoon/blob
 * If there are any test builders whose Flaky Ratio >= 2%
   * Create a tracking bug if not existing in the [bug pool](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+project%3Aflutter%2Fflutter%2F189+label%3A%22team%3A+flakes%22).
     * The sub-team TL will be assigned by default for further triage/re-assign.
-    * P1 will be labeled
+    * P0 will be labeled
   * If it is not a shard test, the script marks the tests as flaky by updating the entry in [.ci.yaml](https://github.com/flutter/flutter/blob/master/.ci.yaml).
     * Add a `# TODO(username): github issue url` above the `bringup: true` line
 
