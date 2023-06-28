@@ -2,7 +2,6 @@ This page attempts to be a one-stop shop for figuring out what the most importan
 
 1. Build breakage. Check the [dashboard](https://flutter-dashboard.appspot.com/build.html).
 1. [P0 issues](https://github.com/flutter/flutter/labels/P0) (e.g. serious regressions).
-1. [P1 issues](https://github.com/flutter/flutter/labels/P1) (e.g. customer blockers).
 1. Mentoring promising new contributors.
 1. [Flaky tests](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+flakes%22+sort%3Aupdated-asc).
 1. Performance regressions. Check the [dashboard](https://flutter-dashboard.appspot.com/benchmarks.html) for new unreported regressions and see GitHub for the list of [reported performance regressions](https://github.com/flutter/flutter/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3A%22severe%3A+performance%22+label%3A%22severe%3A+regression%22+).
@@ -10,7 +9,6 @@ This page attempts to be a one-stop shop for figuring out what the most importan
 1. [Code review of open PRs](https://github.com/pulls?utf8=%E2%9C%93&q=is%3Aopen+is%3Apr+archived%3Afalse+user%3Aflutter+).
 1. Reducing technical debt. (For example, increasing [our test coverage](https://github.com/flutter/flutter/wiki/Test-coverage-for-package%3Aflutter) by [writing new tests](https://github.com/flutter/flutter/wiki/Running-and-writing-tests), or fixing TODOs.)
 1. The priorities described on our [[roadmap]], which may include:
-    * [P2 issues](https://github.com/flutter/flutter/labels/P2).
     * Bugs marked as [annoyances](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+annoyance%22+sort%3Areactions-%2B1-desc).
     * Bugs labeled as issues of [quality](https://github.com/flutter/flutter/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3A%22a%3A+quality%22+sort%3Areactions-%2B1-desc+).
     * Bugs with the [crash](https://github.com/flutter/flutter/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3A%22severe%3A+crash%22+sort%3Areactions-%2B1-desc+) label.
@@ -19,9 +17,9 @@ This page attempts to be a one-stop shop for figuring out what the most importan
 
 Bugs in other bug systems should be tracked with bugs in GitHub. OKRs should be reflected in the items listed above. For example, OKRs should reflect what the roadmap covers, expected customer blockers, and so forth. Work that is unique to a particular quarter would be represented by a filed bug with a milestone and assignee.
 
-During [[triage]], bugs should be prioritized according to the [P0-P6 labels](https://github.com/flutter/flutter/wiki/Issue-hygiene#priorities) so as to fit the order described above.
+During [[triage]], bugs should be prioritized according to the [P0-P5 labels](https://github.com/flutter/flutter/wiki/Issue-hygiene#priorities) so as to fit the order described above.
 
-Sometimes, items in the list above escalate. For example, a performance regression might get filed as a P0 bug and thus start trumping a P1 issue.
+Sometimes, items in the list above escalate. For example, a bug might get filed as a P4 issue, then be recognized as a critical regression and upgraded to P0.
 
 See also:
 
