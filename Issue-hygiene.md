@@ -140,9 +140,11 @@ The [`P1`](https://github.com/flutter/flutter/labels/P1) label is obsolete and w
 
 The [`P2`](https://github.com/flutter/flutter/labels/P2) label is obsolete and will shortly be deleted. It was merged into P0.
 
-The [`P3`](https://github.com/flutter/flutter/labels/P3) label indicates high-priority issues that are at the top of the work list. This is the highest priority level a bug can have if it isn't affecting a top-tier customer or breaking the build. Bugs marked P3 are generally actively being worked on unless the assignee is dealing with a P0-P2 bug (or another P3 bug).
+The [`P3`](https://github.com/flutter/flutter/labels/P3) label indicates high-priority issues that are at the top of the work list. This is the highest priority level a bug can have if it isn't affecting a top-tier customer or breaking the build. Bugs marked P3 are generally actively being worked on unless the assignee is dealing with a P0 bug (or another P3 bug).
 
-The [`P4`](https://github.com/flutter/flutter/labels/P4) label indicates issues that we agree are important to work on, but not at the top of the work list. This is the default level for bugs. A bug at this priority level may not be fixed for a long time. Sometimes a bug at this level will first migrate to P3 before we work on them, but that is not required.
+Issues at this level should be resolved in a matter of months and should have monthly updates on GitHub.
+
+The [`P4`](https://github.com/flutter/flutter/labels/P4) label indicates issues that we agree are important to work on, but not at the top of the work list. This is the default level for new issues. A bug at this priority level may not be fixed for a long time. Sometimes an issue at this level will first migrate to P3 before we work on them, but that is not required.
 
 The [`P5`](https://github.com/flutter/flutter/labels/P5) label indicates issues that we currently consider unimportant. We use "thumbs-up" on these issues as a signal when discussing whether to promote them to P4 or higher based on demand.
 
