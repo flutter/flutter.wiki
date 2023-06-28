@@ -1,19 +1,13 @@
 # Guidelines for triage
 
-## Triaging issues
-
-The process of triaging bugs is to first go through these bug lists and make sure they have all been processed as described below:
+## Primary triage
 
 <!--ALL-LABELS-->
-1. Process the [bugs with none of the classification labels](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+-label%3A%22in+triage%22+-label%3Aframework+-label%3Aengine+-label%3Atool+-label%3Aplugin+-label%3Apackage+-label%3A%22will+need+additional+triage%22+-label%3Aplatform-web+-label%3A%22a%3A+desktop%22+-label%3A%22team%3A+infra%22+-label%3A%22waiting+for+customer+response%22+-label%3Aplatform-android+-label%3Aplatform-ios+-label%3Anews_toolkit+sort%3Aupdated-desc).
-
-2. Process the backlog of [bugs with no priority](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+-label%3A%22P0%22+-label%3A%22P1%22+-label%3A%22P2%22+-label%3A%22P3%22+-label%3A%22P4%22+-label%3A%22P5%22+-label%3A%22P6%22).
-
-3. Finally, one should look at [the least recently updated bugs of any kind](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-asc) and see if they are still relevant, applying new labels, updating the subject line if necessary, providing an update if necessary, etc.
+The process of triaging new incoming bugs consists of processing the list of [bugs with none of the classification labels](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+-label%3A%22in+triage%22+-label%3Aframework+-label%3Aengine+-label%3Atool+-label%3Aplugin+-label%3Apackage+-label%3A%22will+need+additional+triage%22+-label%3Aplatform-web+-label%3A%22a%3A+desktop%22+-label%3A%22team%3A+infra%22+-label%3A%22waiting+for+customer+response%22+-label%3Aplatform-android+-label%3Aplatform-ios+-label%3Anews_toolkit+sort%3Aupdated-desc) as described in this section, so as to make that list empty.
 
 ### General
 
-First, look at the bug report, and try to understand what the described problem is. Edit the original comment to remove boilerplate that the bug reporter didn't remove. Edit the original comment to add backticks (\`\`\`) around blocks of stack traces, code, the output of shell scripts like `flutter doctor`, etc. Ensure that the title is a meaningful summary of the issue. These changes make the bug much easier to manage.
+To triage an issue, first look at the bug report, and try to understand what the described problem is. Edit the original comment to remove boilerplate that the bug reporter didn't remove. Edit the original comment to add backticks (\`\`\`) around blocks of stack traces, code, the output of shell scripts like `flutter doctor`, etc. Ensure that the title is a meaningful summary of the issue. These changes make the bug much easier to manage.
 
 If their report is **unclear**, doesn't give sufficient steps to reproduce, or is otherwise lacking in sufficient detail for us to act on it, add a polite comment asking for additional information, add the `waiting for customer response` label, then skip the remaining steps.
 
@@ -103,65 +97,18 @@ Add any of the applicable "a: *" labels. There are many, it's worth browsing the
 
 Sometimes it's not clear what the appropriate labels are for an issue, or you suspect it may be a duplicate but you lack enough domain knowledge to know for sure. If you know someone who has the expertise to triage the issue, you can assign the issue to them and add the label [assigned for triage](https://github.com/flutter/flutter/labels/assigned%20for%20triage), so the person knows that they are not expected to fix it, but to triage it.
 
-
 ### Additional comments
 
 If you have something to say regarding the bug, for example if you happen to notice what the problem is, or if you have some insight based on having seen many other bugs over time, feel free to add a comment to that effect. Your experience is valuable and may help both the reporter and the rest of the Flutter team.
 
 
-# Triaging PRs
-
-The process for triaging PRs is to look at this list:
-
-<!--ALL-LABELS-->
-1. [the PRs with none of the classification labels](https://github.com/flutter/flutter/pulls?q=is%3Apr+is%3Aopen+-label%3Aframework+-label%3A%22f%3A+cupertino%22+-label%3A%22f%3A+material+design%22+-label%3A%22a%3A+desktop%22+-label%3A%22team%3A+infra%22+-label%3Atool+-label%3A%22platform-web%22+sort%3Aupdated-asc+).
-
-When triaging PRs, it's important that incoming PRs:
-
-* Contain tests for the functionality they're providing. If it's a bug fix, there should be tests to ensure that we don't regress the bug fix. If it's new functionality, the functionality should have tests as well.
-
-* Code and tests should match our [Style guide](https://github.com/flutter/flutter/wiki/Style-guide-for-Flutter-repo). Look carefully for spelling mistakes and violations of our coding style; invite the contributor to fix these.
-
-For PRs, each PR should match one of the following categories:
-
-* It can be in a specific repository (e.g. the website or engine repository) that has a narrow scope. These do not need labels. (Only the "flutter" repository is considered to not have a narrow scope currently.)
-
-<!--ALL-LABELS--><!-- but not all the labels are here, this is just the list of PR labels in flutter/flutter -->
-* It can have one of the following labels: `framework`, `f: material design`, `f: cupertino`, `tool`, `platform-web`, `a: desktop`, `team: infra`.
-
-* It can have the `will need additional triage` label. Use this if it's not clear what label it should have.
-
-
-We should (but currently do not) regularly check that the following PRs are not being neglected, and have appropriate labels:
-
-<!--ALL-LABELS-->
-* [The flutter/flutter PRs with none of the classification labels](https://github.com/flutter/flutter/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aopen+-label%3Aframework+-label%3A%22f%3A+cupertino%22+-label%3A%22f%3A+material+design%22+-label%3A%22a%3A+desktop%22+-label%3A%22team%3A+infra%22+-label%3Atool+-label%3A"platform-web"+sort%3Aupdated-asc)
-
-* [PRs in our esoteric repos](https://github.com/pulls?utf8=%E2%9C%93&q=is%3Aopen+is%3Apr+archived%3Afalse+user%3Aflutter+sort%3Aupdated-asc+-repo%3Aflutter%2Fflutter+-repo%3Aflutter%2Fengine+-repo%3Aflutter%2Fplugin-repo%3Aflutter%2Fpackage+-repo%3Aflutter%2Fwebsite)
-
-* [All open PRs](https://github.com/pulls?q=is%3Aopen+is%3Apr+archived%3Afalse+user%3Aflutter+sort%3Aupdated-asc)
-
-
-
 # Critical triage
 
-During our weekly critical triage meeting, we check the following lists:
+On a weekly basis, we go through the following lists:
 
 * [P0](https://github.com/flutter/flutter/issues?q=is%3Aopen+label%3AP0+sort%3Aupdated-asc): all bugs should be assigned, and progress should be happening actively. There should be an update within the last week. If no progress is happening and owner cannot work on it immediately (e.g. they're on vacation, they're busy with their day job, family reasons, etc), find a new owner.
-* [Bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+label%3A%22will+need+additional+triage%22+sort%3Aupdated-asc) flagged for additional triage: figure out what should be done with the bug, then remove the `will need additional triage` label.
+* [Bugs flagged for additional triage](https://github.com/flutter/flutter/issues?q=is%3Aopen+label%3A%22will+need+additional+triage%22+sort%3Aupdated-asc): figure out what should be done with the bug, then remove the `will need additional triage` label.
 * [The stale PRs](https://github.com/pulls?q=is%3Aopen+is%3Apr+archived%3Afalse+user%3Aflutter+sort%3Aupdated-asc+-label%3Abacklog): examine the 25 least-recently updated PRs, if the least recently updated one was updated more than 2 months ago. Until early 2022, this ignores PRs with the `backlog` label, to allow teams time to catch up.
-* [The oldest PRs](https://github.com/pulls?q=is%3Aopen+is%3Apr+archived%3Afalse+user%3Aflutter+sort%3Acreated-asc+): examine the 25 oldest PRs regardless of when they were updated, to make sure that they are not falling into the trap of asking for updates every month, thus getting them marked as recently-updated.
-
-### Long-term triage
-
-Occasionally, when time allows, the following are worth taking a look at also:
-* [PRs](https://github.com/flutter/flutter/pulls?utf8=%E2%9C%93&q=is%3Aopen+label%3A%22will+need+additional+triage%22+sort%3Aupdated-asc+) needing additional triage.
-* [Flakes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"team%3A+flakes"+sort%3Aupdated-asc): Check a few of the oldest flakes: are they still a problem (or is the test enabled and working now?). Is anyone looking at them?
-* [Most requested issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+sort%3Areactions-%2B1-desc): none of the top 20ish bugs are new, and they've all been considered before and have appropriate priorities.
-* [Oldest bugs](https://github.com/flutter/flutter/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+sort%3Aupdated-asc+); see if they can be closed or updated.
-
-In addition, a bot takes care of these, but it's good to check on them:
-* [Bugs pending feedback](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22waiting+for+customer+response%22+sort%3Aupdated-desc): close bugs with outstanding requests after 4 weeks, remove the label for bugs with answers.
 
 
 # Area-focused triage
@@ -177,35 +124,30 @@ Within each meeting, the links below provide the order in which issues should be
 
 Teams can use a variety of tools to prioritize bugs.
 
-* Teams should use the priority labels `P0`...`P5`.
+* Teams should use the priority labels `P0`...`P3`.
 * Another tool is the [Projects](https://github.com/flutter/flutter/projects) page on GitHub. Feel free to create new projects as desired, and use it as you see fit.
 * If you like using milestones, we can create new milestones. Contact @Hixie if that's interesting to you.
 * The priority labels assigned to an issue indicate that the issue has been triaged by the relevant team.
 
 ## Engine
 
-### Issue Triage
+## Issue Triage
 
 > :warning: This triage happens on Mondays. The contents here are mirrored from the Google-internal document [go/flutter-engine-triage-playbook](http://go/flutter-engine-triage-playbook) and may be stale. Do **NOT** make changes to the instructions here as they will be overwritten. :warning:
 
 ### Agenda
 
-
-
-* All issues in severity classes [P0](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+label%3AP0++-label%3A%22a%3A+desktop%22+), [P1](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+label%3AP1+-label%3A%22a%3A+desktop%22+) and [P2](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+label%3AP2+-label%3A%22a%3A+desktop%22+) need weekly review.
-* Fix priorities of **_regressions_** found in the releases still in the CP window (currently [2.8](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+label%3A%22severe%3A+regression%22+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3AP6+label%3A%22found+in+release%3A+2.8%22+-label%3A%22a%3A+desktop%22+) and [2.9](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+label%3A%22severe%3A+regression%22+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3AP6+label%3A%22found+in+release%3A+2.9%22+-label%3A%22a%3A+desktop%22+) and review each week).
-* Assign priorities to unprioritized issues that have been [tagged as regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3AP6+label%3A%22severe%3A+regression%22++-label%3A%22a%3A+desktop%22+).
-* Assign priorities to unprioritized issues that have been [tagged as flakes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3AP6+label%3A%22team%3A+flakes%22+-label%3A%22a%3A+desktop%22+).
-* Assign priorities to unprioritized issues that have been [tagged as fatal crashes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3AP6+label%3A%22severe%3A+fatal+crash%22+-label%3A%22a%3A+desktop%22+) and [crashes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3AP6+label%3A%22severe%3A+crash%22+-label%3A%22a%3A+desktop%22+).
-* Assign priorities to unprioritized issues that have been [tagged as performance issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3AP6+label%3A%22severe%3A+performance%22+-label%3A%22a%3A+desktop%22+).
-* Catch [unprioritized issues not caught by other dragnets](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3A%22in+triage%22+-label%3A%22waiting+for+customer+response%22+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3AP6+-label%3Aplatform-web+sort%3Acreated-asc+-label%3A%22a%3A+desktop%22+) to assign priorities.
+* All issues in severity class [P0](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+label%3AP0++-label%3A%22a%3A+desktop%22+) need weekly review.
+* Fix priorities of **_regressions_** found in releases still in the cherrypick window.
+* Assign priorities to unprioritized issues that have been [tagged as regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+label%3A%22severe%3A+regression%22++-label%3A%22a%3A+desktop%22+).
+* Assign priorities to unprioritized issues that have been [tagged as flakes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+label%3A%22team%3A+flakes%22+-label%3A%22a%3A+desktop%22+).
+* Assign priorities to unprioritized issues that have been [tagged as fatal crashes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+label%3A%22severe%3A+fatal+crash%22+-label%3A%22a%3A+desktop%22+) and [crashes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3++label%3A%22severe%3A+crash%22+-label%3A%22a%3A+desktop%22+).
+* Assign priorities to unprioritized issues that have been [tagged as performance issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+label%3A%22severe%3A+performance%22+-label%3A%22a%3A+desktop%22+).
+* Catch [unprioritized issues not caught by other dragnets](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3A%22in+triage%22+-label%3A%22waiting+for+customer+response%22+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3Aplatform-web+sort%3Acreated-asc+-label%3A%22a%3A+desktop%22+) to assign priorities.
 * Shed a tear for all the other issues.
 * Pitch your favorite issues.
 
-
 ### Issue Quality Checklist
-
-
 
 * Correct labels.
 * If you had to remove the engine label, stop and move on to the next issue.
@@ -214,23 +156,21 @@ Teams can use a variety of tools to prioritize bugs.
 * Hide low quality comments.
 * If an assignee is not necessary or cannot be found, find someone on the team that can be CC-ed if you think it’s necessary. CC folks sparingly. If you CC folks too much they will understandably stop responding. Don’t CC the same person more than a few times per triage run.
 
-
 ### Tips
 
-
-
 * Restrict time spent on each issue. You don’t have to fix the issue!
-    * 30 seconds for P0, P1, P2 and 10~15 seconds for the others seems to work.
+    * 30 seconds for P0 and 10~15 seconds for the others seems to work.
 * If the triage process cannot be completed within the allotted time, the process has failed. Perform items that could not be completed offline. Seek help.
 
-### Pull Request Triage
+## Pull Request Triage
+
 > :warning: This triage happens on Thursdays. The contents here are mirrored from the Google-internal [go/flutter-engine-pr-triage-playbook](http://go/flutter-engine-pr-triage-playbook) and may be stale. Do **NOT** make changes to the instructions here as they will be overwritten. :warning:
 
-#### Objective
+### Objective
 
 Make sure Flutter Engine Pull-Requests on GitHub are getting adequate attention, especially ones from external (non-Googler) contributors.
 
-#### Agenda
+### Agenda
 
 *   After completing each step, fill out the relevant entry [in the worksheet](http://go/flutter-engine-pull-request-triage-progress) so progress can be tracked.
 *   Take a look at (the relatively few) [buildroot pull requests](https://github.com/flutter/buildroot/pulls).
@@ -259,8 +199,6 @@ Make sure Flutter Engine Pull-Requests on GitHub are getting adequate attention,
 
 * [Material Design PRs](https://github.com/flutter/flutter/pulls?q=is%3Aopen+is%3Apr+label%3A%22f%3A+material+design%22+sort%3Aupdated-asc)
 * [P0 bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22f%3A+material+design%22+sort%3Aupdated-asc+label%3A%22P0%22)
-* [P1 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22f%3A+material+design%22+sort%3Aupdated-asc+label%3A%22P1%22)
-* [P2 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22f%3A+material+design%22+sort%3Aupdated-asc+label%3A%22P2%22)
 * [Flakes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22f%3A+material+design%22+sort%3Aupdated-asc+label%3A%22team%3A+flakes%22)
 * [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22f%3A+material+design%22+sort%3Aupdated-asc+label%3A%22severe%3A+regression%22)
 * [Crash bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22f%3A+material+design%22+sort%3Aupdated-asc+label%3A%22severe%3A+crash%22)
@@ -277,8 +215,6 @@ If you come across a bug that is unrelated to material design, remove the `f: ma
 ### Cupertino (also covered under iOS)
 
 * [Cupertino P0](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22P0%22+label%3A"f%3A+cupertino")
-* [Cupertino P1](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"f%3A+cupertino"+label%3A%22P1%22)
-* [Cupertino P2](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"f%3A+cupertino"+label%3A%22P2%22+-label%3A%22a%3A+platform-views%22+)
 
 ## Core Framework 
 (excluding Material Design, Cupertino, Desktop, and Web-specific issues)
@@ -286,13 +222,11 @@ If you come across a bug that is unrelated to material design, remove the `f: ma
 If you come across a bug that is unrelated to the framework, remove the `framework` label and leave a comment explaining why. That will send it back to triage.
 
 * [P0 bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Aupdated-asc+label%3A%22P0%22)
-* [P1 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Aupdated-asc+label%3A%22P1%22)
-* [P2 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Aupdated-asc+label%3A%22P2%22)
 * [Framework PRs](https://github.com/flutter/flutter/pulls?q=is%3Aopen+is%3Apr+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+sort%3Aupdated-asc+)
 * [Flakes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Aupdated-asc+label%3A%22team%3A+flakes%22)
 * [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Aupdated-asc+label%3A%22severe%3A+regression%22)
 * [Crash bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Aupdated-asc+label%3A%22severe%3A+crash%22)
-* [Incoming issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Acreated-desc+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3AP6+-label%3A%22a%3A+desktop%22+) - assign priorities (look at two pages, stop earlier if time runs out)
+* [Incoming issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Acreated-desc+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3A%22a%3A+desktop%22+) - assign priorities (look at two pages, stop earlier if time runs out)
 
 <details>
 <summary>Open All PRs or Issues on a GitHub Page</summary>
@@ -341,13 +275,11 @@ If time allows:
 Flutter CLI tool issue triage happens weekly. In order, triage open issues with the label:
 
 - [P0](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Atool+label%3Ap0)
+- [reproducible issues](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Atool++sort%3Acreated-desc+label%3A%22has+reproducible+steps%22++-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3)
 - [P1](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Atool+label%3Ap1)
-- [P2](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Ap2+label%3Atool+)
-- [reproducible issues](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Atool++sort%3Acreated-desc+label%3A%22has+reproducible+steps%22++-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3AP6)
-- [P3](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Atool+label%3Ap3)
 - [Popular issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Atool+sort%3Areactions-%2B1-desc+-label%3A%22new+feature%22+-label%3A%22severe%3A+new+feature%22) (look at the top 10ish)
 - [Popular feature requests](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Atool+sort%3Areactions-%2B1-desc+label%3A%22new+feature%22) (look at the top 10ish)
-- [unprioritized issues](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Atool+-label%3A%22has+reproducible+steps%22+sort%3Acreated-desc+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3AP6+)
+- [unprioritized issues](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Atool+-label%3A%22has+reproducible+steps%22+sort%3Acreated-desc+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+)
 
 For each group of issues:
 
@@ -369,18 +301,16 @@ PRs with the `waiting customer response` label for more than 3 weeks are closed 
 
 ## Web
 
-* Open the [Primary Triage Link](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-web+-label%3A%22waiting+for+customer+response%22+-label%3A%22waiting+for+PR+to+land+%28fixed%29%22+-label%3Atool+-label%3A%22assigned+for+triage%22+-label%3A%22dependency%3A+dart%22+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3AP6+no%3Aassignee) then for each issue take one of the following actions:
-  * Add a priority
-  * Redirect to another team (either by relabeling it, or by adding one of the `dependency: *` labels)
-  * Deduplicate with another issue
-  * Close it
-  * Assign it to someone, and also make it a P0-P3 to indicate "we're actively working on it" (avoid P4-P6 because these signal "we may work on these in the future" rather than now)
+* Open the [Primary Triage Link](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-web+-label%3A%22waiting+for+customer+response%22+-label%3A%22waiting+for+PR+to+land+%28fixed%29%22+-label%3Atool+-label%3A%22assigned+for+triage%22+-label%3A%22dependency%3A+dart%22+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+no%3Aassignee) then for each issue take one of the following actions:
+  * Add a P2 priority label to indicate the issue is important but not one we can work on soon.
+  * Add a P3 priority label to indicate the issue is not one we believe is important at this time.
+  * Redirect it to another team (either by relabeling it, or by adding one of the `dependency: *` labels).
+  * Deduplicate it with another issue.
+  * Close it, with an explanation of why it will not be fixed (e.g., already fixed, invalid, not actionable).
+  * Assign it to someone who has the bandwidth to work on it in the coming month, and mark it a P0 or P1 to indicate "we're actively working on it" (avoid P2 and P3 because these signal "we may work on these in the future" rather than now).
   * Assign to someone and add the `assigned for triage` label. The assignee is expected to perform one of the above after the current meeting but before the next meeting.
 * Find a reviewer for open [web PRs](https://github.com/pulls?q=is%3Aopen+is%3Apr+archived%3Afalse+user%3Aflutter+sort%3Aupdated-asc+label%3Aplatform-web)
-* Review all "stop everything you're doing and fix this" issues and do your best to find an owner:
-  * [P0 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22platform-web%22+sort%3Aupdated-asc+label%3A%22P0%22)
-  * [P1 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"platform-web"+sort%3Aupdated-asc+label%3A%22P1%22)
-  * [P2 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"platform-web"+sort%3Aupdated-asc+label%3A%22P2%22)
+* Review all "stop everything you're doing and fix this" issues and do your best to find an owner: [P0 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22platform-web%22+sort%3Aupdated-asc+label%3A%22P0%22)
 * [Flakes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"platform-web"+sort%3Aupdated-asc+label%3A%22team%3A+flakes%22)
 * [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"platform-web"+sort%3Aupdated-asc+label%3A%22severe%3A+regression%22)
 * [Crash bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"platform-web"+sort%3Aupdated-asc+label%3A%22severe%3A+crash%22)
@@ -400,9 +330,7 @@ Web issue triage is covered by two meetings. Urgent P0-P2 issues discussed at th
 ## Android
 
 * [P0 bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-android+sort%3Aupdated-asc+label%3A%22P0%22)
-* [P1 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-android+sort%3Aupdated-asc+label%3A%22P1%22)
-* [P2 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-android+sort%3Aupdated-asc+label%3A%22P2%22)
-* [Issues without priorities](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22platform-android%22+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3Ap5+-label%3Ap6+-label%3Aframework) (excluding framework issues)
+* [Issues without priorities](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22platform-android%22+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3Aframework) (excluding framework issues)
 * PRs: [Engine](https://github.com/flutter/engine/pulls?q=is%3Aopen+draft%3Afalse+is%3Apr+label%3Aplatform-android+-label%3A%22Work+in+progress+%28WIP%29%22+sort%3Aupdated-asc), [Framework/Tool](https://github.com/flutter/flutter/pulls?q=is%3Aopen+draft%3Afalse+is%3Apr+label%3Aplatform-android+label%3Atool+-label%3A%22work+in+progress%3B+do+not+review%22+sort%3Aupdated-asc), [Plugins \(non-dependabot\)](https://github.com/flutter/packages/pulls?q=is%3Aopen+draft%3Afalse+is%3Apr+label%3Aplatform-android+sort%3Aupdated-asc+-author%3Aapp%2Fdependabot+), [Plugins \(dependabot\)](https://github.com/flutter/packages/pulls?q=is%3Aopen+draft%3Afalse+is%3Apr+label%3Aplatform-android+sort%3Aupdated-asc+author%3Aapp%2Fdependabot+)
 * [Flakes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-android+sort%3Aupdated-asc+label%3A%22team%3A+flakes%22)
 * [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-android+sort%3Aupdated-asc+label%3A%22severe%3A+regression%22)
@@ -420,10 +348,10 @@ iOS issues are triaged when the `platform-ios` label is applied.
 
 * Add or remove labels as needed.
 * Deduplicate with open issues.
-* If it is high priority, make it a P0-P3 and add an assignee, or comment and direct to the appropriate
+* If it is high priority, make it a P0 or P1 and add an assignee, or comment and direct to the appropriate
 team to request it be prioritized.
 
-P4-P6 priority labels are not added as a part of iOS triage.  Most iOS issues are triaged by other teams
+P2 and P3 priority labels are not added as a part of iOS triage.  Most iOS issues are triaged by other teams
 (tool, engine, framework, or ecosystem teams).
 
 Apple's https://developer.apple.com/news is periodically checked for updates that might affect us.
@@ -444,13 +372,11 @@ tag the person the PR is waiting on to remind them to update or review the PR.
 ### Cupertino (also covered under Design Languages)
 
 * [Cupertino P0](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22P0%22+label%3A"f%3A+cupertino")
-* [Cupertino P1](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"f%3A+cupertino"+label%3A%22P1%22)
-* [Cupertino P2](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"f%3A+cupertino"+label%3A%22P2%22+-label%3A%22a%3A+platform-views%22+)
 
 ## Ecosystem
 
-* Critical issues: [P0](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+sort%3Aupdated-asc+label%3A%22P0%22), [P1](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+sort%3Aupdated-asc+label%3A%22P1%22), and [P2](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+sort%3Aupdated-asc+label%3A%22P2%22)
-* [Issues without priorities](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3Ap5+-label%3Ap6)
+* Critical issues: [P0](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+sort%3Aupdated-asc+label%3A%22P0%22)
+* [Issues without priorities](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3)
 * [PR](https://github.com/flutter/packages/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-asc)
 * Skim recent [`a: plugins`](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3A%22a%3A+plugins%22) issues.
     * These will often fall under another team's triage, but are things the ecosystem team should be aware of.
@@ -469,10 +395,8 @@ If you come across a bug that is unrelated to our packages, `package` label and 
 
 * [Desktop PRs on the engine](https://github.com/flutter/engine/pulls?q=is%3Aopen+is%3Apr+label%3A%22affects%3A+desktop%22+sort%3Aupdated-asc)
 * [Desktop PRs on the framework](https://github.com/flutter/flutter/pulls?q=is%3Aopen+is%3Apr+label%3A%22a%3A+desktop%22+sort%3Aupdated-asc)
-* [Bugs without priorities](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+desktop%22+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3Ap5+-label%3Ap6)
+* [Bugs without priorities](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+desktop%22+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3)
 * [P0 bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+desktop%22+sort%3Aupdated-asc+label%3A%22P0%22)
-* [P1 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+desktop%22+sort%3Aupdated-asc+label%3A%22P1%22)
-* [P2 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+desktop%22+sort%3Aupdated-asc+label%3A%22P2%22)
 * [Flakes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+desktop%22+sort%3Aupdated-asc+label%3A%22team%3A+flakes%22)
 * [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+desktop%22+sort%3Aupdated-asc+label%3A%22severe%3A+regression%22)
 * [Crash bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+desktop%22+sort%3Aupdated-asc+label%3A%22severe%3A+crash%22), especially [fatal crashes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+desktop%22+sort%3Aupdated-asc+label%3A%22severe%3A+crash%22+label%3A%22severe%3A+fatal+crash%22)
@@ -487,8 +411,6 @@ If you come across a bug that is unrelated to desktop app development, remove th
 ## Infrastructure
 
 * [P0 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+infra%22+sort%3Aupdated-asc+-label%3A%22passed+secondary+triage%22+label%3A%22P0%22)
-* [P1 issues](https://github.com/flutter/flutter/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3A%22team%3A+infra%22+sort%3Aupdated-asc+label%3A%22P1%22+-label%3A%22passed+secondary+triage%22)
-* [P2 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+infra%22+sort%3Aupdated-asc+label%3A%22P2%22+-label%3A%22passed+secondary+triage%22)
 * [Flakes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+infra%22+sort%3Aupdated-asc+label%3A%22team%3A+flakes%22+-label%3A%22passed+secondary+triage%22)
 * [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+infra%22+sort%3Aupdated-asc+label%3A%22severe%3A+regression%22+-label%3A%22passed+secondary+triage%22)
 * [Crash bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+infra%22+sort%3Aupdated-asc+label%3A%22severe%3A+crash%22+-label%3A%22passed+secondary+triage%22)
@@ -498,7 +420,7 @@ If you come across a bug that is unrelated to desktop app development, remove th
 * [Popular issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+infra%22+sort%3Areactions-%2B1-desc+-label%3A%22new+feature%22+-label%3A%22severe%3A+new+feature%22+-label%3A%22passed+secondary+triage%22) (look at the top 10ish)
 * [Popular feature requests](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+infra%22+sort%3Areactions-%2B1-desc+label%3A%22new+feature%22+-label%3A%22passed+secondary+triage%22) (look at the top 10ish)
 * If you get this far, triage [all the other infrastructure issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+infra%22+-label%3A%22passed+secondary+triage%22+sort%3Aupdated-asc)
-* Assign a priority to [the unprioritized issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+infra%22+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3AP4+-label%3AP5+-label%3AP6+sort%3Aupdated+)
+* Assign a priority to [the unprioritized issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+infra%22+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+sort%3Aupdated+)
 
 If you come across a bug that is unrelated to the testing infrastructure, remove the `team: infra` label and leave a comment explaining why. That will send it back to triage.
 
@@ -520,8 +442,6 @@ If you come across a bug that is unrelated to the Flutter News Toolkit, remove t
 * [All Flutter News Toolkit issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Anews_toolkit+sort%3Aupdated-desc)
 * [P0 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Anews_toolkit+sort%3Aupdated-desc+label%3A%22P0%22)
 * [P1 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Anews_toolkit+sort%3Aupdated-desc+label%3A%22P1%22)
-* [P2 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Anews_toolkit+sort%3Aupdated-desc+label%3A%22P2%22)
-* [P3 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Anews_toolkit+sort%3Aupdated-desc+label%3A%22P3%22)
 
 ## Release Eng
 
