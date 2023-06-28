@@ -142,9 +142,9 @@ During normal work weeks (e.g. not around the new year), issues marked P0 get au
 
 Issues at this level should be resolved in a matter of months and should have monthly updates on GitHub.
 
-**The [`P2`](https://github.com/flutter/flutter/labels/P4) label** indicates issues that we agree are important to work on, but not at the top of the work list. This is the default level for new issues. A bug at this priority level may not be fixed for a long time. Sometimes an issue at this level will first migrate to P1 before we work on them, but that is not required.
+**The [`P2`](https://github.com/flutter/flutter/labels/P2) label** indicates issues that we agree are important to work on, but not at the top of the work list. This is the default level for new issues. A bug at this priority level may not be fixed for a long time. Sometimes an issue at this level will first migrate to P1 before we work on them, but that is not required.
 
-**The [`P3`](https://github.com/flutter/flutter/labels/P5) label** indicates issues that we currently consider unimportant. We use "thumbs-up" on these issues as a signal when discussing whether to promote them to P2 or higher based on demand.
+**The [`P3`](https://github.com/flutter/flutter/labels/P3) label** indicates issues that we currently consider unimportant. We use "thumbs-up" on these issues as a signal when discussing whether to promote them to P2 or higher based on demand.
 
 ### When will my bug be fixed?
 
