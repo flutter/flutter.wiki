@@ -154,9 +154,9 @@ To determine when a bug will be fixed, look at the issue.
 
 If there's a recent status update on the issue, that is the best information we have about the bug. If there's a lot of comments on the issue, we try to link to the latest status from the top comment, so look there. (Please don't _ask_ for updates, though.)
 
-If the issue is labeled with priorities `P0` to `P3`, or if the issue is assigned, we are likely to address in the near term; we just need to find time.
+If the issue is labeled with priorities `P0` or `P1`, or if the issue is assigned, we are likely to address in the near term; we just need to find time.
 
-Otherwise, we don't know when we're going to fix it. We may never get to it. In general, `P4` bugs are seen as more important than `P5` bugs. See the more detailed definitions of _priorities_ above.
+Otherwise, we don't know when we're going to fix it. We may never get to it. In general, `P2` bugs are seen as more important than `P3` bugs. See the more detailed definitions of _priorities_ above.
 
 _See also [[Popular issues]]._
 
