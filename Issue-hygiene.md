@@ -127,7 +127,7 @@ unproductive and has repeatedly violated the [Code of Conduct](https://github.co
 
 ## Priorities
 
-The [`P0`](https://github.com/flutter/flutter/labels/P0) label indicates that the issue is one of the following:
+**The [`P0`](https://github.com/flutter/flutter/labels/P0) label** indicates that the issue is one of the following:
 * a build break, regression, or failure in an existing feature that prevents us from shipping the current build.
 * an important item of technical debt that we want to fix promptly because it is impacting team velocity.
 * an issue blocking, or about to block, a top-tier customer. (See [above](https://github.com/flutter/flutter/wiki/Issue-hygiene#customers) under "customers" for a definition of "top-tier customer".)
@@ -138,13 +138,13 @@ Issues at this level should be resolved in a matter of weeks and should have wee
 
 During normal work weeks (e.g. not around the new year), issues marked P0 get audited weekly during the "critical triage" meeting to ensure we do not forget about them. Issues marked P0 should get updates at least once a week, to keep the rest of the team (and anyone affected by the issues) appraised of progress.
 
-The [`P1`](https://github.com/flutter/flutter/labels/P1) label indicates high-priority issues that are at the top of the work list. This is the highest priority level a bug can have if it isn't affecting a top-tier customer or breaking the build. Bugs marked P1 are generally actively being worked on unless the assignee is dealing with a P0 bug (or another P1 bug).
+**The [`P1`](https://github.com/flutter/flutter/labels/P1) label** indicates high-priority issues that are at the top of the work list. This is the highest priority level a bug can have if it isn't affecting a top-tier customer or breaking the build. Bugs marked P1 are generally actively being worked on unless the assignee is dealing with a P0 bug (or another P1 bug).
 
 Issues at this level should be resolved in a matter of months and should have monthly updates on GitHub.
 
-The [`P2`](https://github.com/flutter/flutter/labels/P4) label indicates issues that we agree are important to work on, but not at the top of the work list. This is the default level for new issues. A bug at this priority level may not be fixed for a long time. Sometimes an issue at this level will first migrate to P1 before we work on them, but that is not required.
+**The [`P2`](https://github.com/flutter/flutter/labels/P4) label** indicates issues that we agree are important to work on, but not at the top of the work list. This is the default level for new issues. A bug at this priority level may not be fixed for a long time. Sometimes an issue at this level will first migrate to P1 before we work on them, but that is not required.
 
-The [`P3`](https://github.com/flutter/flutter/labels/P5) label indicates issues that we currently consider unimportant. We use "thumbs-up" on these issues as a signal when discussing whether to promote them to P2 or higher based on demand.
+**The [`P3`](https://github.com/flutter/flutter/labels/P5) label** indicates issues that we currently consider unimportant. We use "thumbs-up" on these issues as a signal when discussing whether to promote them to P2 or higher based on demand.
 
 ### When will my bug be fixed?
 
