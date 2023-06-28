@@ -148,8 +148,6 @@ The [`P4`](https://github.com/flutter/flutter/labels/P4) label indicates issues 
 
 The [`P5`](https://github.com/flutter/flutter/labels/P5) label indicates issues that we currently consider unimportant. We use "thumbs-up" on these issues as a signal when discussing whether to promote them to P4 or higher based on demand.
 
-The [`P6`](https://github.com/flutter/flutter/labels/P6) label is obsolete and will shortly be deleted. It was merged into P5.
-
 During normal work weeks (e.g. not around the new year), issues marked P0-P2 get audited weekly during the "critical triage" meeting to ensure we do not forget about them. Issues marked P0 should get updates multiple times a day, and issues marked P1 should get updates multiple times a week, to keep the rest of the team (and anyone affected by the issues) appraised of progress. Updates might be less frequent when a fix is blocked on some other issue and thus progress cannot be made, but even then, updates on P0 and P1 issues should not be less frequent than weekly.
 
 ### When will my bug be fixed?
