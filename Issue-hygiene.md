@@ -131,7 +131,9 @@ The [`P0`](https://github.com/flutter/flutter/labels/P0) The P0 label indicates 
 * a build break, regression, or failure in an existing feature that prevents us from shipping the current build.
 * an important item of technical debt that we want to fix promptly because it is impacting team velocity.
 * an issue blocking, or about to block, a top-tier customer. (See [above](https://github.com/flutter/flutter/wiki/Issue-hygiene#customers) under "customers" for a definition of "top-tier customer".)
+
 There are generally less than twenty-five P0 bugs (one GitHub search results page). If you find yourself assigning a P0 label to an issue, please be sure that there's a positive handoff between filing and a prospective owner for the issue.
+
 Issues at this level should be resolved in a matter of weeks and should have weekly updates on GitHub.
 
 The [`P1`](https://github.com/flutter/flutter/labels/P1) label is obsolete and will shortly be deleted.
