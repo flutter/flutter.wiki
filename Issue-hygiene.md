@@ -160,7 +160,7 @@ If there's a recent status update on the issue, that is the best information we 
 
 If the issue is labeled with priorities `P0` to `P3`, or if the issue is assigned, we are likely to address in the near term; we just need to find time.
 
-Otherwise, we don't know when we're going to fix it. We may never get to it. In general, `P4` bugs are seen as more important than `P5` bugs which are seen as more important than `P6` bugs. See the more detailed definitions of _priorities_ above.
+Otherwise, we don't know when we're going to fix it. We may never get to it. In general, `P4` bugs are seen as more important than `P5` bugs. See the more detailed definitions of _priorities_ above.
 
 _See also [[Popular issues]]._
 
@@ -338,7 +338,7 @@ An issue should be closed if:
 * it is not [actionable](https://github.com/flutter/flutter/wiki/Triage#what-makes-an-issue-actionable) and do not [have unusual symptoms](https://github.com/flutter/flutter/wiki/Triage#unactionable-bugs-with-unusual-symptoms). This covers a wide variety of cases, such as invalid bugs, bugs without steps to reproduce, bugs that have become irrelevant, or bugs that are unclear and which the reporter has not offered more details for.
 * it is a [duplicate](https://github.com/flutter/flutter/wiki/Triage#duplicates).
 * we would not accept a fix even if one were to be offered ([e.g. support for platforms at level of support 4](https://github.com/flutter/flutter/wiki/Values#levels-of-support)).
-* it is an issue regarding internal processes, tooling, or infrastructure (i.e. something that our users are not affected by), that we have no plans to get to (e.g. that would be marked P5 or P6).
+* it is an issue regarding internal processes, tooling, or infrastructure (i.e. something that our users are not affected by), that we have no plans to get to (e.g. that would be marked P5).
 
 The following are poor reasons for closing an issue:
 
