@@ -127,7 +127,7 @@ unproductive and has repeatedly violated the [Code of Conduct](https://github.co
 
 ## Priorities
 
-The [`P0`](https://github.com/flutter/flutter/labels/P0) The P0 label indicates that the issue is one of the following:
+The [`P0`](https://github.com/flutter/flutter/labels/P0) label indicates that the issue is one of the following:
 * a build break, regression, or failure in an existing feature that prevents us from shipping the current build.
 * an important item of technical debt that we want to fix promptly because it is impacting team velocity.
 * an issue blocking, or about to block, a top-tier customer. (See [above](https://github.com/flutter/flutter/wiki/Issue-hygiene#customers) under "customers" for a definition of "top-tier customer".)
@@ -136,19 +136,15 @@ There are generally less than twenty-five P0 bugs (one GitHub search results pag
 
 Issues at this level should be resolved in a matter of weeks and should have weekly updates on GitHub.
 
-The [`P1`](https://github.com/flutter/flutter/labels/P1) label is obsolete and will shortly be deleted. It was merged into P0.
+During normal work weeks (e.g. not around the new year), issues marked P0 get audited weekly during the "critical triage" meeting to ensure we do not forget about them. Issues marked P0 should get updates at least once a week, to keep the rest of the team (and anyone affected by the issues) appraised of progress.
 
-The [`P2`](https://github.com/flutter/flutter/labels/P2) label is obsolete and will shortly be deleted. It was merged into P0.
-
-The [`P3`](https://github.com/flutter/flutter/labels/P3) label indicates high-priority issues that are at the top of the work list. This is the highest priority level a bug can have if it isn't affecting a top-tier customer or breaking the build. Bugs marked P3 are generally actively being worked on unless the assignee is dealing with a P0 bug (or another P3 bug).
+The [`P1`](https://github.com/flutter/flutter/labels/P1) label indicates high-priority issues that are at the top of the work list. This is the highest priority level a bug can have if it isn't affecting a top-tier customer or breaking the build. Bugs marked P1 are generally actively being worked on unless the assignee is dealing with a P0 bug (or another P1 bug).
 
 Issues at this level should be resolved in a matter of months and should have monthly updates on GitHub.
 
-The [`P4`](https://github.com/flutter/flutter/labels/P4) label indicates issues that we agree are important to work on, but not at the top of the work list. This is the default level for new issues. A bug at this priority level may not be fixed for a long time. Sometimes an issue at this level will first migrate to P3 before we work on them, but that is not required.
+The [`P2`](https://github.com/flutter/flutter/labels/P4) label indicates issues that we agree are important to work on, but not at the top of the work list. This is the default level for new issues. A bug at this priority level may not be fixed for a long time. Sometimes an issue at this level will first migrate to P1 before we work on them, but that is not required.
 
-The [`P5`](https://github.com/flutter/flutter/labels/P5) label indicates issues that we currently consider unimportant. We use "thumbs-up" on these issues as a signal when discussing whether to promote them to P4 or higher based on demand.
-
-During normal work weeks (e.g. not around the new year), issues marked P0-P2 get audited weekly during the "critical triage" meeting to ensure we do not forget about them. Issues marked P0 should get updates multiple times a day, and issues marked P1 should get updates multiple times a week, to keep the rest of the team (and anyone affected by the issues) appraised of progress. Updates might be less frequent when a fix is blocked on some other issue and thus progress cannot be made, but even then, updates on P0 and P1 issues should not be less frequent than weekly.
+The [`P3`](https://github.com/flutter/flutter/labels/P5) label indicates issues that we currently consider unimportant. We use "thumbs-up" on these issues as a signal when discussing whether to promote them to P2 or higher based on demand.
 
 ### When will my bug be fixed?
 
@@ -225,7 +221,7 @@ The Flutter team is formed of engineers from many sources, including dedicated v
 
 Some teams using Flutter have a special relationship with some members of the Flutter team (e.g. they're collaborating with us on a new feature, or they're working with us on a product demo for an upcoming event). This is usually a fairly short-term arrangement for a specific business purpose. We provide such customers with a label (`customer: ...`) in our GitHub issue tracker. When these customers are working closely with members of the Flutter team, we may consider them "top-tier customers" for the purposes of prioritization.
 
-Priorities `P1` and `P2` (see below) are reserved for bugs that affect these top-tier customers.
+Priority `P0` (see below) is sometimes used for bugs that affect these top-tier customers.
 
 #### Coordinating between bug systems
 
@@ -251,10 +247,9 @@ campaign to get people to comment on a bug, then it's probably not legitimately
 a `customer: crowd` bug, because people generally report bugs without having to
 be convinced to do so.
 
-In general, a bug should only be marked `customer: crowd` `P1` if it
+In general, a bug should only be marked `customer: crowd` `P0` if it
 is so bad that it is literally causing large numbers of people to consider changing
-careers. Similarly, a bug should only be marked `customer: crowd` `P2`
-if people are considering never upgrading to the next release because of this bug.
+careers.
 
 
 ## Milestones
@@ -338,7 +333,7 @@ An issue should be closed if:
 * it is not [actionable](https://github.com/flutter/flutter/wiki/Triage#what-makes-an-issue-actionable) and do not [have unusual symptoms](https://github.com/flutter/flutter/wiki/Triage#unactionable-bugs-with-unusual-symptoms). This covers a wide variety of cases, such as invalid bugs, bugs without steps to reproduce, bugs that have become irrelevant, or bugs that are unclear and which the reporter has not offered more details for.
 * it is a [duplicate](https://github.com/flutter/flutter/wiki/Triage#duplicates).
 * we would not accept a fix even if one were to be offered ([e.g. support for platforms at level of support 4](https://github.com/flutter/flutter/wiki/Values#levels-of-support)).
-* it is an issue regarding internal processes, tooling, or infrastructure (i.e. something that our users are not affected by), that we have no plans to get to (e.g. that would be marked P5).
+* it is an issue regarding internal processes, tooling, or infrastructure (i.e. something that our users are not affected by), that we have no plans to get to (e.g. that would be marked P3).
 
 The following are poor reasons for closing an issue:
 
@@ -348,6 +343,6 @@ The following are poor reasons for closing an issue:
 
 ## Flaky tests
 
-When a test flakes, a P1 bug is automatically filed with the label [`team: flakes`](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+flakes%22+sort%3Aupdated-asc). This issue should be investigated with all due haste, and a priority level should then be assigned to the issue. At any particular time, the most flaky tests should remain P1. However, flakes that are hard to pin down may be downgraded in priority (e.g. to P3 or P4). Please do not ignore the issue entirely, however, and make sure to close bugs once they are resolved, even if it's by magic.
+When a test flakes, a P0 bug is automatically filed with the label [`team: flakes`](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+flakes%22+sort%3Aupdated-asc). This issue should be investigated with all due haste, and a priority level should then be assigned to the issue. At any particular time, the most flaky tests should remain P0. However, flakes that are hard to pin down may be downgraded in priority (e.g. to P1). Please do not ignore the issue entirely, however, and make sure to close bugs once they are resolved, even if it's by magic.
 
 _See also: [[Reducing test flakiness]]_
