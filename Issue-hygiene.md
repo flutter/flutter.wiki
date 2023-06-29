@@ -130,19 +130,19 @@ unproductive and has repeatedly violated the [Code of Conduct](https://github.co
 **The [`P0`](https://github.com/flutter/flutter/labels/P0) label** indicates that the issue is one of the following:
 * a build break, regression, or failure in an existing feature that prevents us from shipping the current build.
 * an important item of technical debt that we want to fix promptly because it is impacting team velocity.
-* an issue blocking, or about to block, a top-tier customer. (See [above](https://github.com/flutter/flutter/wiki/Issue-hygiene#customers) under "customers" for a definition of "top-tier customer".)
+* an issue blocking, or about to block, a top-tier customer. (See [below](https://github.com/flutter/flutter/wiki/Issue-hygiene#customers) under "customers" for a definition of "top-tier customer".)
 
 There are generally less than twenty-five P0 bugs (one GitHub search results page). If you find yourself assigning a P0 label to an issue, please be sure that there's a positive handoff between filing and a prospective owner for the issue.
 
 Issues at this level should be resolved in a matter of weeks and should have weekly updates on GitHub.
 
-During normal work weeks (e.g. not around the new year), issues marked P0 get audited weekly during the "critical triage" meeting to ensure we do not forget about them. Issues marked P0 should get updates at least once a week, to keep the rest of the team (and anyone affected by the issues) appraised of progress.
+During normal work weeks (e.g. not around the new year), issues marked P0 get audited weekly during the "critical triage" meeting to ensure we do not forget about them. Issues marked P0 should get updates at least once a week, to keep the rest of the team (and anyone affected by the issues) apprised of progress.
 
 **The [`P1`](https://github.com/flutter/flutter/labels/P1) label** indicates high-priority issues that are at the top of the work list. This is the highest priority level a bug can have if it isn't affecting a top-tier customer or breaking the build. Bugs marked P1 are generally actively being worked on unless the assignee is dealing with a P0 bug (or another P1 bug).
 
 Issues at this level should be resolved in a matter of months and should have monthly updates on GitHub.
 
-**The [`P2`](https://github.com/flutter/flutter/labels/P2) label** indicates issues that we agree are important to work on, but not at the top of the work list. This is the default level for new issues. A bug at this priority level may not be fixed for a long time. Sometimes an issue at this level will first migrate to P1 before we work on them, but that is not required.
+**The [`P2`](https://github.com/flutter/flutter/labels/P2) label** indicates issues that we agree are important to work on, but are not at the top of the work list. This is the default level for new issues. A bug at this priority level may not be fixed for a long time. Sometimes an issue at this level will first migrate to P1 before we work on them, but that is not required.
 
 **The [`P3`](https://github.com/flutter/flutter/labels/P3) label** indicates issues that we currently consider unimportant. We use "thumbs-up" on these issues as a signal when discussing whether to promote them to P2 or higher based on demand.
 
@@ -152,9 +152,9 @@ Flutter is an open source project and many people contribute their time (or thei
 
 To determine when a bug will be fixed, look at the issue.
 
-If there's a recent status update on the issue, that is the best information we have about the bug. If there's a lot of comments on the issue, we try to link to the latest status from the top comment, so look there. (Please don't _ask_ for updates, though.)
+If there's a recent status update on the issue, that is the best information we have about the bug. If there's a lot of comments on the issue, we try to link to the latest status from the top comment, so look there. (Please [don't _ask_](https://github.com/flutter/flutter/wiki/Issue-hygiene#do-not-add-me-too-or-same-or-is-there-an-update-comments-to-bugs) for updates, though.)
 
-If the issue is labeled with priorities `P0` or `P1`, or if the issue is assigned, we are likely to address in the near term; we just need to find time.
+If the issue is labeled with priorities `P0` or `P1`, or if the issue is assigned, we are likely to address it in the near term; we just need to find time.
 
 Otherwise, we don't know when we're going to fix it. We may never get to it. In general, `P2` bugs are seen as more important than `P3` bugs. See the more detailed definitions of _priorities_ above.
 
@@ -273,7 +273,7 @@ to work on, unassign the bug so that other people feel
 empowered to work on them.
 
 _Do_ assign a bug to yourself if you are working on it, or if you have
-scheduled time to work on them and are confident you will do so! This is how
+scheduled time to work on it and are confident you will do so! This is how
 people can figure out what is happening. It also prevents duplicate
 work where two people try to fix the same issue at once.
 
@@ -330,7 +330,7 @@ If an issue is lacking this information, request it from the commenter and close
 An issue should be closed if:
 
 * it is fixed!
-* it is not [actionable](https://github.com/flutter/flutter/wiki/Triage#what-makes-an-issue-actionable) and do not [have unusual symptoms](https://github.com/flutter/flutter/wiki/Triage#unactionable-bugs-with-unusual-symptoms). This covers a wide variety of cases, such as invalid bugs, bugs without steps to reproduce, bugs that have become irrelevant, or bugs that are unclear and which the reporter has not offered more details for.
+* it is not [actionable](https://github.com/flutter/flutter/wiki/Triage#what-makes-an-issue-actionable) and does not [have unusual symptoms](https://github.com/flutter/flutter/wiki/Triage#unactionable-bugs-with-unusual-symptoms). This covers a wide variety of cases, such as invalid bugs, bugs without steps to reproduce, bugs that have become irrelevant, or bugs that are unclear and which the reporter has not offered more details for.
 * it is a [duplicate](https://github.com/flutter/flutter/wiki/Triage#duplicates).
 * we would not accept a fix even if one were to be offered ([e.g. support for platforms at level of support 4](https://github.com/flutter/flutter/wiki/Values#levels-of-support)).
 * it is an issue regarding internal processes, tooling, or infrastructure (i.e. something that our users are not affected by), that we have no plans to get to (e.g. that would be marked P3).
