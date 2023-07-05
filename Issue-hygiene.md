@@ -199,8 +199,6 @@ We ignore other emoji reactions.
 
 We use [many labels](https://github.com/flutter/flutter/labels).
 
-The `severe:` prefix indicates labels regarding a level of severity (e.g. regressions, new features, crashes). Severity in and of itself does not say how fast we will fix the bug; rather it provides clues as to the nature of the defect, just as other labels do. A bug may have the `severe: crash` label, but e.g. if it relates to the `flutter` tool crashing when run with the system date set to 1998, we are not likely to consider it a high priority.
-
 ### Adding labels
 
 Labels are more or less free, so we can add them pretty easily. Please mention it to other team members first, so that they know what you are planning and can give feedback. Please make sure labels use a consistent color and naming scheme (e.g. all the framework-related labels are blue and start with `f:`).
@@ -212,6 +210,7 @@ Labels should be used for adding information to a bug. If you plan to use a labe
 Common naming conventions for labels include:
 - **`a: *`** - The `a` ("area") prefix is used for labels that are about a specific topic that could span different layers of Flutter's implementation (for example "accessibility" or "text input").
 - **`browser: *`** - Indicates the browser for browser-specific issues for the web port of Flutter.
+- **`c: *`** - The `c` ("category") prefix says what kind of bug we're looking at (regression, crash, new feature request, etc).
 - **`d: *`** - The purple `d` ("devtools") labels are for organizing our developer tool issues.
 - **`d: *`** - The green `d` ("documentation") labels are for organizing our documentation-related issues.
 - **`dependency: *`** - Indicates the upstream team for issues that are blocked on some work from an upstream project (e.g. Skia, Dart).
