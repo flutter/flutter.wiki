@@ -211,11 +211,18 @@ Labels should be used for adding information to a bug. If you plan to use a labe
 
 Common naming conventions for labels include:
 - **`a: *`** - The `a` ("area") prefix is used for labels that are about a specific topic that could span different layers of Flutter's implementation (for example "accessibility" or "text input").
+- **`browser: *`** - Indicates the browser for browser-specific issues for the web port of Flutter.
+- **`d: *`** - The purple `d` ("devtools") labels are for organizing our developer tool issues.
+- **`d: *`** - The green `d` ("documentation") labels are for organizing our documentation-related issues.
+- **`dependency: *`** - Indicates the upstream team for issues that are blocked on some work from an upstream project (e.g. Skia, Dart).
 - **`e: *`** - The `e` ("engine") prefix is for subsets of the Flutter engine ([flutter/engine](https://github.com/flutter/engine)).
 - **`f: *`** - The `f` ("framework") prefix is for subsets of the Flutter framework ([flutter/flutter's packages/flutter/](https://github.com/flutter/flutter/tree/master/packages/flutter)).
+- **`found in release: x.yy`** - Used for a series of labels that indicate which versions of Flutter an issue was found in.
+- **`from: *`** - Labels that indicate where an issue originated (e.g. research, postmortems), if it wasn't filed organically.
 - **`t: *`** - The `t` ("tool") prefix is for subsets of the Flutter tool ([flutter/flutter's packages/flutter_tools/](https://github.com/flutter/flutter/tree/master/packages/flutter_tools)).
-- **`p: *`** - The `p` ("package") prefix is for specific packages ([flutter/packages](https://github.com/flutter/packages)).
+- **`p: *`** - The `p` ("package") prefix is for specific packages ([flutter/packages](https://github.com/flutter/packages)). Light teal for packages and darker teal for plugins.
 - **`platform-*`** - The `platform` prefix is for bugs that are specific to one or more platforms.
+- **`r: *`** - The `r` ("resolution") prefix is used for labels that describe why an issue was closed.
 
 ### Customers
 
@@ -252,6 +259,11 @@ be convinced to do so.
 In general, a bug should only be marked `customer: crowd` `P0` if it
 is so bad that it is literally causing large numbers of people to consider changing
 careers.
+
+
+#### Other noteworthy labels
+
+The `blocked` label can be used to indicate that a particular issue is unable to make progress until some other problem is resolved. This is particularly useful if you use your own list of assigned issues to drive your work.
 
 
 ## Milestones
