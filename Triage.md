@@ -462,3 +462,18 @@ To add a new team:
 
 1. Create a new section above, copying-and-pasting one of the existing sections, and update it accordingly.
 2. Update all the parts of this wiki page that are labeled (in the source) with `<!--ALL-LABELS-->`.
+
+# New team issue triage process
+
+Each team has an **incoming issue list**. Each issue in this list should be examined and either:
+- closed, with a comment saying why (e.g. is a duplicate, is not actionable, is invalid). The ["r:"](https://github.com/flutter/flutter/labels?q=r%3A) labels may be of use when closing an issue.
+- given a [priority](https://github.com/flutter/flutter/wiki/Issue-hygiene#priorities), and tagged with the team's corresponding "triaged-*" label.
+- sent to another team, by removing the current `team-*` label and adding another one. A comment should be added explaining the action.
+- sent back to primary triage, by removing the `team-*` label but not adding another one. A comment should be added explaining the action.
+- escalated to critical triage, by adding the `will need additional triage` label. A comment should be added explaining the action.
+
+In addition, each team should look at any open P0 issues in their area, and ensure that progress is being made on each one. Every P0 issue should have an update posted at least once a week.
+
+Teams may also look at other lists (e.g. checking over previously-triaged regression issues, checking all P1 issues, checking assigned issues, etc), as appropriate.
+
+To flag an issue for attention by another team, the `fyi-*` label for that team can be set on the label. This does not assign the issue to that team, it just adds it to their triage queue.
