@@ -89,7 +89,7 @@ Bugs relating to the website should be moved to the `flutter/website` repo.
 
 Once the main labels above are added, consider what additional labels could be added, in particular:
 
-Add any of the applicable "severe: *" labels; typically only one will apply but sometimes `severe: regression` will apply in conjunction with one of the others.
+Add any of the applicable "c: *" labels; typically only one will apply but sometimes `c: regression` will apply in conjunction with one of the others.
 
 Add any of the applicable "a: *" labels. There are many, it's worth browsing the list to get an idea of which ones might apply.
 
@@ -139,10 +139,10 @@ Teams can use a variety of tools to prioritize bugs.
 
 * All issues in severity class [P0](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+label%3AP0++-label%3A%22a%3A+desktop%22+) need weekly review.
 * Fix priorities of **_regressions_** found in releases still in the cherrypick window.
-* Assign priorities to unprioritized issues that have been [tagged as regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+label%3A%22severe%3A+regression%22++-label%3A%22a%3A+desktop%22+).
+* Assign priorities to unprioritized issues that have been [tagged as regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+label%3A%22c%3A+regression%22++-label%3A%22a%3A+desktop%22+).
 * Assign priorities to unprioritized issues that have been [tagged as flakes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+label%3A%22team%3A+flakes%22+-label%3A%22a%3A+desktop%22+).
-* Assign priorities to unprioritized issues that have been [tagged as fatal crashes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+label%3A%22severe%3A+fatal+crash%22+-label%3A%22a%3A+desktop%22+) and [crashes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3++label%3A%22severe%3A+crash%22+-label%3A%22a%3A+desktop%22+).
-* Assign priorities to unprioritized issues that have been [tagged as performance issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+label%3A%22severe%3A+performance%22+-label%3A%22a%3A+desktop%22+).
+* Assign priorities to unprioritized issues that have been [tagged as fatal crashes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+label%3A%22c%3A+fatal+crash%22+-label%3A%22a%3A+desktop%22+) and [crashes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3++label%3A%22c%3A+crash%22+-label%3A%22a%3A+desktop%22+).
+* Assign priorities to unprioritized issues that have been [tagged as performance issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3Aplatform-web+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+label%3A%22c%3A+performance%22+-label%3A%22a%3A+desktop%22+).
 * Catch [unprioritized issues not caught by other dragnets](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aengine+-label%3A%22in+triage%22+-label%3A%22waiting+for+customer+response%22+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3Aplatform-web+sort%3Acreated-asc+-label%3A%22a%3A+desktop%22+) to assign priorities.
 * Shed a tear for all the other issues.
 * Pitch your favorite issues.
@@ -200,8 +200,8 @@ Make sure Flutter Engine Pull-Requests on GitHub are getting adequate attention,
 * [Material Design PRs](https://github.com/flutter/flutter/pulls?q=is%3Aopen+is%3Apr+label%3A%22f%3A+material+design%22+sort%3Aupdated-asc)
 * [P0 bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22f%3A+material+design%22+sort%3Aupdated-asc+label%3A%22P0%22)
 * [Flakes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22f%3A+material+design%22+sort%3Aupdated-asc+label%3A%22team%3A+flakes%22)
-* [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22f%3A+material+design%22+sort%3Aupdated-asc+label%3A%22severe%3A+regression%22)
-* [Crash bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22f%3A+material+design%22+sort%3Aupdated-asc+label%3A%22severe%3A+crash%22)
+* [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22f%3A+material+design%22+sort%3Aupdated-asc+label%3A%22c%3A+regression%22)
+* [Crash bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22f%3A+material+design%22+sort%3Aupdated-asc+label%3A%22c%3A+crash%22)
 * Consider issues with the [annoyance](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22f%3A+material+design%22+label%3A%22a%3A+annoyance%22+sort%3Aupdated-asc) and [quality](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22f%3A+material+design%22+label%3A%22a%3A+quality%22+sort%3Aupdated-asc) labels
 * [Popular issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22f%3A+material+design%22+sort%3Areactions-%2B1-desc+-label%3A%22new+feature%22) (look at the top 10ish)
 * Glance at the [Recent issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22f%3A+material+design%22+sort%3Acreated-desc) (to see if any unexpected trends show up)
@@ -224,8 +224,8 @@ If you come across a bug that is unrelated to the framework, remove the `framewo
 * [P0 bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Aupdated-asc+label%3A%22P0%22)
 * [Framework PRs](https://github.com/flutter/flutter/pulls?q=is%3Aopen+is%3Apr+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+sort%3Aupdated-asc+)
 * [Flakes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Aupdated-asc+label%3A%22team%3A+flakes%22)
-* [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Aupdated-asc+label%3A%22severe%3A+regression%22)
-* [Crash bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Aupdated-asc+label%3A%22severe%3A+crash%22)
+* [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Aupdated-asc+label%3A%22c%3A+regression%22)
+* [Crash bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Aupdated-asc+label%3A%22c%3A+crash%22)
 * [Incoming issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Acreated-desc+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3A%22a%3A+desktop%22+) - assign priorities (look at two pages, stop earlier if time runs out)
 
 <details>
@@ -267,7 +267,7 @@ targets.forEach((target) => window.open(target));
 
 
 If time allows:
-* [Popular bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Areactions-%2B1-desc+-label%3A%22new+feature%22+-label%3A%22severe%3A+new+feature%22) (look at the top 10ish)
+* [Popular bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Areactions-%2B1-desc+-label%3A%22new+feature%22+-label%3A%22c%3A+new+feature%22) (look at the top 10ish)
 * [Popular feature requests](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+-label%3Aplatform-web+sort%3Areactions-%2B1-desc+label%3A%22new+feature%22) (look at the top 10ish)
 
 ## Tool
@@ -277,7 +277,7 @@ Flutter CLI tool issue triage happens weekly. In order, triage open issues with 
 - [P0](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Atool+label%3Ap0)
 - [reproducible issues](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Atool++sort%3Acreated-desc+label%3A%22has+reproducible+steps%22++-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3)
 - [P1](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Atool+label%3Ap1)
-- [Popular issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Atool+sort%3Areactions-%2B1-desc+-label%3A%22new+feature%22+-label%3A%22severe%3A+new+feature%22) (look at the top 10ish)
+- [Popular issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Atool+sort%3Areactions-%2B1-desc+-label%3A%22new+feature%22+-label%3A%22c%3A+new+feature%22) (look at the top 10ish)
 - [Popular feature requests](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Atool+sort%3Areactions-%2B1-desc+label%3A%22new+feature%22) (look at the top 10ish)
 - [unprioritized issues](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Atool+-label%3A%22has+reproducible+steps%22+sort%3Acreated-desc+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+)
 
@@ -312,11 +312,11 @@ PRs with the `waiting customer response` label for more than 3 weeks are closed 
 * Find a reviewer for open [web PRs](https://github.com/pulls?q=is%3Aopen+is%3Apr+archived%3Afalse+user%3Aflutter+sort%3Aupdated-asc+label%3Aplatform-web)
 * Review all "stop everything you're doing and fix this" issues and do your best to find an owner: [P0 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22platform-web%22+sort%3Aupdated-asc+label%3A%22P0%22)
 * [Flakes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"platform-web"+sort%3Aupdated-asc+label%3A%22team%3A+flakes%22)
-* [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"platform-web"+sort%3Aupdated-asc+label%3A%22severe%3A+regression%22)
-* [Crash bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"platform-web"+sort%3Aupdated-asc+label%3A%22severe%3A+crash%22)
+* [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"platform-web"+sort%3Aupdated-asc+label%3A%22c%3A+regression%22)
+* [Crash bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"platform-web"+sort%3Aupdated-asc+label%3A%22c%3A+crash%22)
 * Glance at the [Recent issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"platform-web"+sort%3Acreated-desc) (to see if any unexpected trends show up)
 * Consider issues with the [annoyance](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"platform-web"+label%3A%22a%3A+annoyance%22+sort%3Aupdated-asc) and [quality](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"platform-web"+label%3A%22a%3A+quality%22+sort%3Aupdated-asc) labels
-* [Popular issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"platform-web"+sort%3Areactions-%2B1-desc+-label%3A%22new+feature%22+-label%3A%22severe%3A+new+feature%22) (look at the top 10ish)
+* [Popular issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"platform-web"+sort%3Areactions-%2B1-desc+-label%3A%22new+feature%22+-label%3A%22c%3A+new+feature%22) (look at the top 10ish)
 * [Popular feature requests](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"platform-web"+sort%3Areactions-%2B1-desc+label%3A%22new+feature%22) (look at the top 10ish)
 * If you get this far, triage [all the other Web issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A"platform-web"+sort%3Aupdated-asc)
 
@@ -333,10 +333,10 @@ Web issue triage is covered by two meetings. Urgent P0-P2 issues discussed at th
 * [Issues without priorities](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22platform-android%22+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+-label%3Aframework) (excluding framework issues)
 * PRs: [Engine](https://github.com/flutter/engine/pulls?q=is%3Aopen+draft%3Afalse+is%3Apr+label%3Aplatform-android+-label%3A%22Work+in+progress+%28WIP%29%22+sort%3Aupdated-asc), [Framework/Tool](https://github.com/flutter/flutter/pulls?q=is%3Aopen+draft%3Afalse+is%3Apr+label%3Aplatform-android+label%3Atool+-label%3A%22work+in+progress%3B+do+not+review%22+sort%3Aupdated-asc), [Plugins \(non-dependabot\)](https://github.com/flutter/packages/pulls?q=is%3Aopen+draft%3Afalse+is%3Apr+label%3Aplatform-android+sort%3Aupdated-asc+-author%3Aapp%2Fdependabot+), [Plugins \(dependabot\)](https://github.com/flutter/packages/pulls?q=is%3Aopen+draft%3Afalse+is%3Apr+label%3Aplatform-android+sort%3Aupdated-asc+author%3Aapp%2Fdependabot+)
 * [Flakes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-android+sort%3Aupdated-asc+label%3A%22team%3A+flakes%22)
-* [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-android+sort%3Aupdated-asc+label%3A%22severe%3A+regression%22)
-* [Crash bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-android+sort%3Aupdated-asc+label%3A%22severe%3A+crash%22), especially [fatal crashes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-android+sort%3Aupdated-asc+label%3A%22severe%3A+crash%22+label%3A%22severe%3A+fatal+crash%22)
+* [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-android+sort%3Aupdated-asc+label%3A%22c%3A+regression%22)
+* [Crash bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-android+sort%3Aupdated-asc+label%3A%22c%3A+crash%22), especially [fatal crashes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-android+sort%3Aupdated-asc+label%3A%22c%3A+crash%22+label%3A%22c%3A+fatal+crash%22)
 * Consider issues with the [annoyance](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-android+label%3A%22a%3A+annoyance%22+sort%3Aupdated-asc) and [quality](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-android+label%3A%22a%3A+quality%22+sort%3Aupdated-asc) labels
-* [Popular issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-android+sort%3Areactions-%2B1-desc+-label%3A%22new+feature%22+-label%3A%22severe%3A+new+feature%22) (look at the top 10ish)
+* [Popular issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-android+sort%3Areactions-%2B1-desc+-label%3A%22new+feature%22+-label%3A%22c%3A+new+feature%22) (look at the top 10ish)
 * Glance at the [Recent issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-android+sort%3Acreated-desc) (to see if any unexpected trends show up)
 * [Popular feature requests](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Aplatform-android+sort%3Areactions-%2B1-desc+label%3A%22new+feature%22) (look at the top 10ish)
 * [Issues with the website/codelabs](https://github.com/flutter/website/issues?q=is%3Aissue+is%3Aopen+label%3A%22tarp%3Aandroid%22)
@@ -382,9 +382,9 @@ tag the person the PR is waiting on to remind them to update or review the PR.
     * These will often fall under another team's triage, but are things the ecosystem team should be aware of.
 * Check on important categories of bugs for anything that needs follow-up:
     * [Flakes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+sort%3Aupdated-asc+label%3A%22team%3A+flakes%22)
-    * [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+sort%3Aupdated-asc+label%3A%22severe%3A+regression%22)
-    * [Crash bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+sort%3Aupdated-asc+label%3A%22severe%3A+crash%22)
-    * [Popular issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+sort%3Areactions-%2B1-desc+-label%3A%22new+feature%22+-label%3A%22severe%3A+new+feature%22) (look at the top 10ish)
+    * [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+sort%3Aupdated-asc+label%3A%22c%3A+regression%22)
+    * [Crash bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+sort%3Aupdated-asc+label%3A%22c%3A+crash%22)
+    * [Popular issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+sort%3Areactions-%2B1-desc+-label%3A%22new+feature%22+-label%3A%22c%3A+new+feature%22) (look at the top 10ish)
     * [Popular feature requests](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+sort%3Areactions-%2B1-desc+label%3A%22new+feature%22) (look at the top 10ish)
     * Issues with the [annoyance](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+label%3A%22a%3A+annoyance%22+sort%3Aupdated-asc) and [quality](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+label%3A%22a%3A+quality%22+sort%3Aupdated-asc) labels
 * If you get this far, look at [the stalest issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+sort%3Aupdated-asc) to see if they need updates (such as closing obsolete bugs).
@@ -398,11 +398,11 @@ If you come across a bug that is unrelated to our packages, `package` label and 
 * [Bugs without priorities](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+desktop%22+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3)
 * [P0 bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+desktop%22+sort%3Aupdated-asc+label%3A%22P0%22)
 * [Flakes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+desktop%22+sort%3Aupdated-asc+label%3A%22team%3A+flakes%22)
-* [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+desktop%22+sort%3Aupdated-asc+label%3A%22severe%3A+regression%22)
-* [Crash bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+desktop%22+sort%3Aupdated-asc+label%3A%22severe%3A+crash%22), especially [fatal crashes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+desktop%22+sort%3Aupdated-asc+label%3A%22severe%3A+crash%22+label%3A%22severe%3A+fatal+crash%22)
+* [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+desktop%22+sort%3Aupdated-asc+label%3A%22c%3A+regression%22)
+* [Crash bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+desktop%22+sort%3Aupdated-asc+label%3A%22c%3A+crash%22), especially [fatal crashes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+desktop%22+sort%3Aupdated-asc+label%3A%22c%3A+crash%22+label%3A%22c%3A+fatal+crash%22)
 * Consider issues with the [annoyance](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+desktop%22+label%3A%22a%3A+annoyance%22+sort%3Aupdated-asc) and [quality](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+desktop%22+label%3A%22a%3A+quality%22+sort%3Aupdated-asc) labels
 * Glance at the [Recent issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+desktop%22+sort%3Acreated-desc) (to see if any unexpected trends show up)
-* [Popular issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+desktop%22+sort%3Areactions-%2B1-desc+-label%3A%22new+feature%22+-label%3A%22severe%3A+new+feature%22) (look at the top 10ish)
+* [Popular issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+desktop%22+sort%3Areactions-%2B1-desc+-label%3A%22new+feature%22+-label%3A%22c%3A+new+feature%22) (look at the top 10ish)
 * [Popular feature requests](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+desktop%22+sort%3Areactions-%2B1-desc+label%3A%22new+feature%22) (look at the top 10ish)
 * If you get this far, triage [all the other desktop issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22a%3A+desktop%22+sort%3Aupdated-asc)
 
@@ -412,12 +412,12 @@ If you come across a bug that is unrelated to desktop app development, remove th
 
 * [P0 issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+infra%22+sort%3Aupdated-asc+-label%3A%22passed+secondary+triage%22+label%3A%22P0%22)
 * [Flakes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+infra%22+sort%3Aupdated-asc+label%3A%22team%3A+flakes%22+-label%3A%22passed+secondary+triage%22)
-* [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+infra%22+sort%3Aupdated-asc+label%3A%22severe%3A+regression%22+-label%3A%22passed+secondary+triage%22)
-* [Crash bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+infra%22+sort%3Aupdated-asc+label%3A%22severe%3A+crash%22+-label%3A%22passed+secondary+triage%22)
+* [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+infra%22+sort%3Aupdated-asc+label%3A%22c%3A+regression%22+-label%3A%22passed+secondary+triage%22)
+* [Crash bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+infra%22+sort%3Aupdated-asc+label%3A%22c%3A+crash%22+-label%3A%22passed+secondary+triage%22)
 * [Postmortems action items](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+infra%22+sort%3Aupdated-asc+label%3A%22postmortem%22+)
 * [Review open flutter/cocoon pull requests](https://github.com/flutter/cocoon/pulls)
 * [Review open infra gob CLs](https://flutter-review.googlesource.com/q/status:open+-is:wip+)
-* [Popular issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+infra%22+sort%3Areactions-%2B1-desc+-label%3A%22new+feature%22+-label%3A%22severe%3A+new+feature%22+-label%3A%22passed+secondary+triage%22) (look at the top 10ish)
+* [Popular issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+infra%22+sort%3Areactions-%2B1-desc+-label%3A%22new+feature%22+-label%3A%22c%3A+new+feature%22+-label%3A%22passed+secondary+triage%22) (look at the top 10ish)
 * [Popular feature requests](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+infra%22+sort%3Areactions-%2B1-desc+label%3A%22new+feature%22+-label%3A%22passed+secondary+triage%22) (look at the top 10ish)
 * If you get this far, triage [all the other infrastructure issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+infra%22+-label%3A%22passed+secondary+triage%22+sort%3Aupdated-asc)
 * Assign a priority to [the unprioritized issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22team%3A+infra%22+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3+sort%3Aupdated+)
