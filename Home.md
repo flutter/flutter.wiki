@@ -11,6 +11,7 @@ If you intend to contribute to Flutter, welcome! You are encouraged to start wit
 * [Actionable bugs](https://github.com/flutter/flutter/wiki/Triage#what-makes-an-issue-actionable), and the closing of unactionable bugs
 * [Breaking changes](https://github.com/flutter/flutter/wiki/Tree-hygiene#handling-breaking-changes)
 * [Cherrypick process](https://github.com/flutter/flutter/wiki/Flutter-Cherrypick-Process)
+* [Closing issues](https://github.com/flutter/flutter/wiki/Issue-hygiene#closing-issues)
 * [[Dashboards]]
 * [Debugging a broken engine autoroll](https://github.com/flutter/flutter/wiki/Debugging-the-engine#bisecting-a-roll-failure)
 * [Deprecations](https://github.com/flutter/flutter/wiki/Tree-hygiene#deprecations)
