@@ -478,6 +478,10 @@ Teams may also look at other lists (e.g. checking over previously-triaged regres
 
 To flag an issue for attention by another team, the `fyi-*` label for that team can be set on the label. This does not assign the issue to that team, it just adds it to their triage queue.
 
+## Primary triage
+
+- [Incoming issue list](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Ateam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name+no%3Aassignee+-label%3A%22will+need+additional+triage%22+sort%3Aupdated-asc)
+
 ## Android platform team
 
 - [Incoming issue list](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Ateam-android%2Cfyi-android+-label%3Atriaged-android+no%3Aassignee+-label%3A%22will+need+additional+triage%22+sort%3Aupdated-asc)
