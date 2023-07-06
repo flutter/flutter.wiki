@@ -552,3 +552,12 @@ To flag an issue for attention by another team, the `fyi-*` label for that team 
 
 - [Incoming issue list](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Ateam-web%2Cfyi-web+-label%3Atriaged-web+no%3Aassignee+-label%3A%22will+need+additional+triage%22+sort%3Aupdated-asc)
 - [P0 list](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Ateam-web+label%3AP0+sort%3Aupdated-asc)
+
+## Adding a new team
+
+To add a team:
+
+* Create the `team-*`, `triaged-*`, and `fyi-*` labels.
+* Add the team to the list of teams in the triage bot (the `GitHubSettings.teams` set).
+* Add the team to the list of excluded labels in the link at the top of this page.
+* Add a section above with the incoming issue list and P0 issue list.
