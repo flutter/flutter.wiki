@@ -463,6 +463,14 @@ To add a new team:
 1. Create a new section above, copying-and-pasting one of the existing sections, and update it accordingly.
 2. Update all the parts of this wiki page that are labeled (in the source) with `<!--ALL-LABELS-->`.
 
+# New primary issue triage process
+
+The incoming bug list is now: [issues without team-* labels, with no assignees, and not labeled `will need additional triage`](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Ateam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name+no%3Aassignee+-label%3A%22will+need+additional+triage%22+sort%3Aupdated-asc)
+
+Triage should continue more or less as before (see section above), getting reproduction test cases, adding labels, etc.
+
+The only change is that now, **to complete the triage of an issue, add one (and only one) `team-*` label**.
+
 # New team issue triage process
 
 Each team has an **incoming issue list**. Each issue in this list should be examined and either:
@@ -477,10 +485,6 @@ In addition, each team should look at their **P0 list**, and ensure that progres
 Teams may also look at other lists (e.g. checking over previously-triaged regression issues, checking all P1 issues, checking assigned issues, etc), as appropriate.
 
 To flag an issue for attention by another team, the `fyi-*` label for that team can be set on the label. This does not assign the issue to that team, it just adds it to their triage queue.
-
-## Primary triage
-
-- [Incoming issue list](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Ateam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name+no%3Aassignee+-label%3A%22will+need+additional+triage%22+sort%3Aupdated-asc)
 
 ## Android platform team
 
