@@ -359,6 +359,15 @@ The following are poor reasons for closing an issue:
 
 * it has not been updated for a long time. This is fine; if the issue has not changed, then it is normal for it to not be updated.
 * it is a low-priority user-facing issue. We would prefer to have one long-lived open bug with a single conversation, than many short-lived closed bugs with many independent conversations.
+* it would be hard to fix.
+
+
+In general, any bug that has the following characteristics should definitely not be closed:
+
+* it is a well-described problem that we can reproduce reliably.
+* it is a well-argued feature request with a solid use case and clear goal. (If it's something we're unlikely to ever do, it should be marked P3.)
+* it is tracking technical debt that is clearly actionable and whose benefits are clear.
+* it is a request to add a customization to a material widget that fits cleanly into the existing material design library's ethos.
 
 
 ## Flaky tests
