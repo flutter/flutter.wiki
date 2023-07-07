@@ -365,7 +365,7 @@ The following are poor reasons for closing an issue:
 In general, any bug that has the following characteristics should definitely not be closed:
 
 * it is a well-described problem that we can reproduce reliably.
-* it is a well-argued feature request with a solid use case and clear goal. (If it's something we're unlikely to ever do, it should be marked P3.)
+* it is a well-argued feature request with a solid use case and clear goal that cannot reasonably be implemented in a package. (If it's something we're unlikely to ever do, it should be marked P3.)
 * it is tracking technical debt that is clearly actionable and whose benefits are clear.
 * it is a request to add a customization to a material widget that fits cleanly into the existing material design library's ethos.
 
