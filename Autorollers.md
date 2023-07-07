@@ -59,3 +59,10 @@ _See also: [[Debugging the engine]], which includes instructions on bisecting a 
 The Dart SDK is automatically rolled into the engine on a regular basis, following the steps laid out at the [Rolling Dart](https://github.com/flutter/flutter/wiki/Rolling-Dart) page. Since this process is a bit more involved, this autoroller does not use the Skia infrastructure and has a custom dashboard hosted at [go/dart-sdk-roller-dashboard](http://go/dart-sdk-roller-dashboard) (**note: this is likely only accessible from a machine on the Google network**). Using the dashboard, the autoroller can be paused, rolls can be triggered and cancelled, and rolls to a particular revision can be done.
 
 If there are any issues with this process or the autoroller dashboard, contact bkonyi@ or a member of the Dart VM team.
+
+## Flutter Pub Roller
+
+The bot account [flutter-pub-roller-bot](https://github.com/flutter-pub-roller-bot) runs the script at
+https://github.com/flutter/flutter/blob/master/dev/conductor/bin/packages_autoroller on post-submit of
+every framework commit to keep the pub dependencies in the [framework](https://github.com/flutter/flutter)
+up to date.
