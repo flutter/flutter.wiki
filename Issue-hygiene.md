@@ -199,12 +199,6 @@ We ignore other emoji reactions.
 
 We use [many labels](https://github.com/flutter/flutter/labels).
 
-### Adding labels
-
-Labels are more or less free, so we can add them pretty easily. Please mention it to other team members first, so that they know what you are planning and can give feedback. Please make sure labels use a consistent color and naming scheme (e.g. all the framework-related labels are blue and start with `f:`).
-
-Labels should be used for adding information to a bug. If you plan to use a label to find all instances of a particular topic (e.g. finding all PRs where someone wrote a design doc), be aware that there's no way to force people to label issues or PRs. You can, however, rely on automation to do it, for example you could write a script that labels all PRs that affect the framework.
-
 ### Naming conventions
 
 Common naming conventions for labels include:
@@ -222,6 +216,12 @@ Common naming conventions for labels include:
 - **`p: *`** - The `p` ("package") prefix is for specific packages ([flutter/packages](https://github.com/flutter/packages)). Light teal for packages and darker teal for plugins.
 - **`platform-*`** - The `platform` prefix is for bugs that are specific to one or more platforms.
 - **`r: *`** - The `r` ("resolution") prefix is used for labels that describe why an issue was closed.
+
+### Adding labels
+
+Labels are more or less free, so we can add them pretty easily. Please mention it to other team members first, so that they know what you are planning and can give feedback (please at a minimum mention it on `#hidden-chat` in our [[Chat]]). Please make sure labels use a consistent color and naming scheme (e.g. all the framework-related labels are blue and start with `f:`).
+
+Labels should be used for adding information to a bug. If you plan to use a label to find all instances of a particular topic (e.g. finding all PRs where someone wrote a design doc), be aware that there's no way to force people to label issues or PRs. You can, however, rely on automation to do it, for example we have a script that labels all PRs that affect the framework.
 
 ### Customers
 
