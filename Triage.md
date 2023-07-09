@@ -375,21 +375,17 @@ tag the person the PR is waiting on to remind them to update or review the PR.
 
 ## Ecosystem
 
-* Critical issues: [P0](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+sort%3Aupdated-asc+label%3A%22P0%22)
-* [Issues without priorities](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+-label%3AP0+-label%3AP1+-label%3AP2+-label%3AP3)
-* [PR](https://github.com/flutter/packages/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-asc)
-* Skim recent [`a: plugins`](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3A%22a%3A+plugins%22) issues.
-    * These will often fall under another team's triage, but are things the ecosystem team should be aware of.
+* Critical issues: [P0](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Ateam-ecosystem+label%3AP0+sort%3Aupdated-asc)
+* [Untriaged issues](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Ateam-ecosystem%2Cfyi-ecosystem+-label%3Atriaged-ecosystem+no%3Aassignee+-label%3A%22will+need+additional+triage%22+sort%3Aupdated-asc)
+* [PRs](https://github.com/flutter/packages/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-asc)
+* Skim recent non-ecosystem [`a: plugins`](https://github.com/flutter/flutter/issues?q=is%3Aopen+label%3A%22a%3A+plugins%22+-label%3Ateam-ecosystem+-label%3Atriaged-ecosystem) and [`packages`](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Apackage+-label%3Ateam-ecosystem+-label%3Atriaged-ecosystem+sort%3Acreated-desc+) issues.
+    * These fall under another team's triage, but are things the ecosystem team might want to be aware of.
 * Check on important categories of bugs for anything that needs follow-up:
-    * [Flakes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+sort%3Aupdated-asc+label%3A%22team%3A+flakes%22)
-    * [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+sort%3Aupdated-asc+label%3A%22c%3A+regression%22)
-    * [Crash bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+sort%3Aupdated-asc+label%3A%22c%3A+crash%22)
-    * [Popular issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+sort%3Areactions-%2B1-desc+-label%3A%22c%3A+new+feature%22+-label%3A%22c%3A+new+feature%22) (look at the top 10ish)
-    * [Popular feature requests](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+sort%3Areactions-%2B1-desc+label%3A%22c%3A+new+feature%22) (look at the top 10ish)
-    * Issues with the [annoyance](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+label%3A%22a%3A+annoyance%22+sort%3Aupdated-asc) and [quality](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+label%3A%22a%3A+quality%22+sort%3Aupdated-asc) labels
-* If you get this far, look at [the stalest issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+sort%3Aupdated-asc) to see if they need updates (such as closing obsolete bugs).
-
-If you come across a bug that is unrelated to our packages, `package` label and leave a comment explaining why. That will send it back to triage.
+    * [Flakes](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage%2Cplugin+sort%3Aupdated-asc+label%3A%22c%3A+flake%22%2C%22team%3A+flakes%22+)
+    * [Regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Ateam-ecosystem+sort%3Aupdated-asc+label%3A%22c%3A+regression%22+) (and [non-ecosystem package regressions](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+-label%3Ateam-ecosystem+label%3Apackage%2Cplugin+sort%3Aupdated-asc+label%3A%22c%3A+regression%22+))
+    * [Package crash bugs](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Apackage,plugin+sort%3Aupdated-asc+label%3A%22c%3A+crash%22)
+    * [Popular issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Ateam-ecosystem+sort%3Areactions-%2B1-desc) (look at the top 10ish)
+* If you get this far, look at [the stalest issues](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3Ateam-ecosystem+sort%3Aupdated-asc+) to see if they need updates (such as closing obsolete bugs).
 
 ## Desktop
 
