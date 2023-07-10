@@ -599,6 +599,43 @@ When looking at an issue, perform the following cleanup steps:
 
 Restrict the time you spend on each issue during triage. You don’t have to fix the issue! 30 seconds for P0 and 10~15 seconds for the others seems is reasonable!
 
+<details>
+<summary>JS script to apen all PRs or issues on a GitHub page</summary>
+
+```js
+// This script is intended to be run in chrome devtools console
+// during triage to open PRs and Issues faster.
+
+// Before the script can be run you need to enable popups in Chrome
+// 1. On your computer, open Chrome Chrome.
+// 2. At the top right, click More More and then Settings.
+// 3. Click Privacy and security and then Site Settings.
+// 4. Click Pop-ups and redirects.
+// 5. Choose the option you want as your default setting.
+//
+// https://support.google.com/chrome/answer/95472?hl=en&co=GENIE.Platform%3DDesktop
+
+const plural = window.location.toString().split('?')[0];
+const singular = plural.substring(0, plural.length-1);
+const suffix = singular.includes("issue") ? "s" : "";
+const re = new RegExp("^" + singular + suffix + "/\\d+$");
+
+var urls = document.getElementsByTagName('a');
+
+var targets = []
+for (url in urls) {
+    var link = urls[url].href;
+    if(link == undefined) continue;
+    if(link.match(re) == null) continue;
+    if(targets.includes(link)) continue;
+    targets.push(link);
+}
+
+targets.forEach((target) => window.open(target));
+```
+
+</details>
+
 ### Links for teams
 
 #### Android platform team (`team-android`)
