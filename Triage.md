@@ -461,7 +461,7 @@ To add a new team:
 
 # New primary issue triage process
 
-The incoming bug list is now: [issues without team-* labels, with no assignees, and not labeled `will need additional triage`](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Ateam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name%2Cteam-name+no%3Aassignee+-label%3A%22will+need+additional+triage%22+sort%3Aupdated-asc)
+The incoming bug list is now: [issues without team-* labels, with no assignees, and not labeled `will need additional triage`](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+no%3Aassignee+-label%3A%22will+need+additional+triage%22+-label%3Ateam-release%2Cteam-codelabs%2Cteam-ecosystem%2Cteam-infra%2Cteam-engine%2Cteam-framework%2Cteam-news%2Cteam-ios%2Cteam-tool%2Cteam-web%2Cteam-desktop%2Cteam-design%2Cteam-android%2Cteam-google-testing%2Cteam-go_router+-label%3A%22team%3A+infra%22+)
 
 Triage should continue more or less as before (see section above), getting reproduction test cases, adding labels, etc.
 
@@ -479,7 +479,7 @@ The only change is that now, **to complete the triage of an issue, add one (and 
   - Otherwise, add `team-framework`.
 - If it's about the Flutter tool, add `team-tool`.
 - If it's about a first-party package:
-  - If it's about `go_router` or `go_router_builder`, add `team-gorouter`.
+  - If it's about `go_router` or `go_router_builder`, add `team-go_router`.
   - Otherwise, add `team-ecosystem`.
 
 # New team issue triage process
