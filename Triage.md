@@ -468,7 +468,7 @@ Triage should continue more or less as before (see section above), getting repro
 The only change is that now, **to complete the triage of an issue, add one (and only one) `team-*` label**. In general the flow chart for team assignment is as follows, stopping as soon as the first `team-` label is assigned:
 - If it's about the flutter/news_toolkit repository, add `team-news`.
 - If it's about a codelab, add `team-codelab`.
-- It it's about the release process or tooling (e.g., `conductor`), add `team-release`.
+- If it's about the release process or tooling (e.g., `conductor`), add `team-release`.
 - If it's about the Flutter team's CI or infrastructure:
   - If it's about the Google Testing CI check, add `team-google-testing`.
   - Otherwise, add `team-infra`.
