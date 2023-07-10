@@ -215,6 +215,7 @@ when reviewing code and providing comments.
 
 As a reviewer, you are the last line of defense. 
 
+0. Did the author sign the CLA? If not, ask them to do so and don't look at the code.
 1. Take a step back. What problem is the PR trying to solve? Is it a real problem?
 2. What other solutions could we consider? What could we do to make this even better?
 3. Is it the best API? See our [philosophy](https://github.com/flutter/flutter/wiki/Style-guide-for-Flutter-repo#philosophy) section. Look for state duplication, synchronous slow work, complecting, global state,
