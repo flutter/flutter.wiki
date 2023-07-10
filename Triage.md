@@ -70,7 +70,7 @@ Some labels are used to track the flow of issues from the time they're filed unt
 - If it's about the Flutter team's CI or infrastructure:
   - If it's about the Google Testing CI check, add `team-google-testing`.
   - Otherwise, add `team-infra`.
-- If it's specific to a single platform, add that platform (`team-android`, `team-desktop`, `team-ios`, or `team-web`).
+- If it's specific to a single platform, add that platform's team (`team-android`, `team-desktop`, `team-ios`, or `team-web`).
   - If the issue is about a first-party package, also add `fyi-ecosystem`.
 - If it's about the Flutter engine, add `team-engine`.
 - If it's about the Flutter framework:
