@@ -465,7 +465,22 @@ The incoming bug list is now: [issues without team-* labels, with no assignees, 
 
 Triage should continue more or less as before (see section above), getting reproduction test cases, adding labels, etc.
 
-The only change is that now, **to complete the triage of an issue, add one (and only one) `team-*` label**.
+The only change is that now, **to complete the triage of an issue, add one (and only one) `team-*` label**. In general the flow chart for team assignment is as follows, stopping as soon as the first `team-` label is assigned:
+- If it's about the flutter/news_toolkit repository, add `team-news`.
+- If it's about a codelab, add `team-codelab`.
+- It it's about the release process or tooling (e.g., `conductor`), add `team-release`.
+- If it's about the Flutter team's CI or infrastructure:
+  - If it's about the Google Testing CI check, add `team-google-testing`.
+  - Otherwise, add `team-infra`.
+- If it's specific to a single platform, add that platform (`team-android`, `team-desktop`, `team-ios`, or `team-web`).
+- If it's about the Flutter engine, add `team-engine`.
+- If it's about the Flutter framework:
+  - If it's about Cupertino or Material Design, add `team-design`.
+  - Otherwise, add `team-framework`.
+- If it's about the Flutter tool, add `team-tool`.
+- If it's about a first-party package:
+  - If it's about `go_router` or `go_router_builder`, add `team-gorouter`.
+  - Otherwise, add `team-ecosystem`.
 
 # New team issue triage process
 
