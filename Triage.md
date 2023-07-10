@@ -177,7 +177,13 @@ targets.forEach((target) => window.open(target));
 
 ## PR triage process
 
-Teams should also go through all PRs in their area (ideally in a separate meeting). PRs can apply to multiple areas, and different teams have different methods of organizing code, so there is no uniform guidance for this process.
+Teams should also go through all PRs in their area (ideally in a separate meeting). PRs can apply to multiple areas, and different teams have different methods of organizing code, so there is no uniform guidance for this process. However, in general:
+
+1. Check that PRs have an assigned reviewer.
+2. Check that the assigned reviewers have left comments; if not, contact them to remind them.
+3. Check that any questions on the PR from the contributor have been answered.
+
+For more guidance on reviewing PRs, see [Tree Hygiene](https://github.com/flutter/flutter/wiki/Tree-hygiene#how).
 
 ## Links for teams
 
