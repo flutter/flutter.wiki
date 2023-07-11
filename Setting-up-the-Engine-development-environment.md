@@ -79,6 +79,10 @@ Run the following steps to set up your environment:
    If this step fails, try merging up to HEAD (or at least a very recent engine commit). Sometimes
    repositories this step tries to fetch are renamed or deleted, so older versions of the engine
    may no longer be able to fetch them.
+
+   If this fails with an error such as `Invalid authentication credentials`, check if you have
+   stale credentials in your `~/.gitcookies` file.
+
 1. Add a remote for the upstream repository:
    - `cd src/flutter` (This was created in your `engine` directory
    by `gclient sync`.)
