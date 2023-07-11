@@ -137,10 +137,10 @@ When looking at an issue, perform the following cleanup steps:
 * Correct the set of labels applied.
 * Hide low quality comments.
 
-Restrict the time you spend on each issue during triage. You don’t have to fix the issue! 30 seconds for P0 and 10~15 seconds for the others seems is reasonable!
+Restrict the time you spend on each issue during triage. You don’t have to fix the issue! 30 seconds for P0 and 10~15 seconds for the others is reasonable!
 
 <details>
-<summary>JS script to apen all PRs or issues on a GitHub page</summary>
+<summary>JS script to open all PRs or issues on a GitHub page</summary>
 
 ```js
 // This script is intended to be run in chrome devtools console
@@ -235,9 +235,9 @@ In addition, consider these issues that fall under another team's triage, but ar
 
 ### Framework team (`team-framework`)
 
-- [Incoming issue list](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Ateam-framework%2Cfyi-framework+-label%3Atriaged-framework+no%3Aassignee+-label%3A%22will+need+additional+triage%22+sort%3Aupdated-asc)
 - [P0 list](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Ateam-framework+label%3AP0+sort%3Aupdated-asc)
 - [PR list](https://github.com/flutter/flutter/pulls?q=is%3Aopen+is%3Apr+label%3Aframework+-label%3A%22f%3A+material+design%22+-label%3A%22f%3A+cupertino%22+sort%3Aupdated-asc+)
+- [Incoming issue list](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Ateam-framework%2Cfyi-framework+-label%3Atriaged-framework+no%3Aassignee+-label%3A%22will+need+additional+triage%22+sort%3Aupdated-asc)
 
 ### Google Testing team (`team-google-testing`)
 
