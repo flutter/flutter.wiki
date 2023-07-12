@@ -125,6 +125,7 @@ To join one of these teams, request members be added/deleted, or change any sett
 We currently have the following review teams:
 
 * [`devtools-reviewers`](https://github.com/orgs/flutter/teams/devtools-reviewers): for the [devtools](https://github.com/flutter/devtools) repo, use `#hackers-devexp` for discussions.
+* [`android-reviewers`](https://github.com/orgs/flutter/teams/android-reviewers): for folks working on the Android port of Flutter, use `#hackers-android` for discussions.
 
 To create a new team, contact @Hixie. You will also need to create a `CODEOWNERS` file to actually trigger the review assignment.
 
