@@ -304,35 +304,38 @@ The best practice for doing `switch`es over `enum`s varies depending on the situ
 
 ## README code
 
-All new code samples in `README.md` files must use `code-excerpt` to manage the code. With `code-excerpt`, the source of truth for the code is an actual Dart file, which is analyzed, compiled, and tested by our CI. This ensures that it stays updated as the package APIs, Flutter, Dart, and repository analyzer settings change.
+All new code samples in `README.md` files must `<?code-excerpt?>` pragmas to manage the code. With `<?code-excerpt?>`, the source of truth for the code is an actual Dart file, which is analyzed, compiled, and tested by our CI. This ensures that it stays updated as the package APIs, Flutter, Dart, and repository analyzer settings change.
 
-### Updating `code-excerpt`-managed examples
+### Updating `<?code-excerpt?>`-managed examples
 
 If a code block has a `<?code-excerpt ...?>` tag just before it, it is already using `code-excerpt`. To update it:
-1. Find the file referenced in that tag in the `example` directory (e.g., `<?code-excerpt "main.dart (AppLifecycle)"?>` comes from `example/lib/main.dart`).
-1. Update the code in that file.
-    - If you are fixing a bug, add unit tests or widget tests for the change.
-1. Close the project in VS Code if you have it open to avoid [failures when running the next step](https://github.com/flutter/flutter/issues/107180).
-1. Run the `update-excerpts` [repository tool command](https://github.com/flutter/packages/blob/main/script/tool/README.md#update-readmemd-from-example-sources), which will update `README.md`.
+1. Find the file referenced in that tag (e.g., `<?code-excerpt "lib/main.dart (AppLifecycle)"?>` comes from `lib/main.dart`; if there is a `<?code-excerpt path-base=""?>` directive earlier in the file, paths are resolved relative to the given `path-base` instead of the markdown file's path).
+2. Update the code in that file. If you are fixing a bug, add unit tests or widget tests for the change.
+3. Run the `update-excerpts` [repository tool command](https://github.com/flutter/packages/blob/main/script/tool/README.md#update-readmemd-from-example-sources), which will update `README.md`. From the root of the packages repository, the command to run this is: `dart run script/tool/bin/flutter_plugin_tools.dart update-excerpts`
 
 ### Add or converting a code block
 
 To add a new code block, or fix a legacy code block:
-1. Ensure that the package has been configured for `code-excerpt` support, by checking for a `example/build.excerpt.yaml` file. If there isn't one, copy one from another package. Usually no changes to the file will be necessary.
-    - If you needed to add `build.excerpt.yaml`, also add a `build_runner` `dev_dependency` to `example/pubspec.yaml`.
-1. If this is the first code block to be added, add the following line to the start of the package's `README.md`:
+
+1. Optionally, if this is the first code block to be added, add the following line to the start of the package's `README.md`:
 
     ```
-    <?code-excerpt path-base="excerpts/packages/{example project name}"?>
+    <?code-excerpt path-base="example/lib"?>
     ```
 
-    replacing `{example project name}` with the `name` from `example/pubspec.yaml`. For instance, for the `camera` plugin, [the example is named "camera_example"](https://github.com/flutter/packages/blob/main/packages/camera/camera/example/pubspec.yaml#L1), so the tag would be:
+    replacing `example/lib` with the directory from which samples will be taken. This sets the base against which other paths are resolved. By default, the base is the path of the markdown file being updated. The base itself is resolved relative to the path of that file as well.
 
-    ```
-    <?code-excerpt path-base="excerpts/packages/camera_example"?>
-    ```
-1. Find or write the code that you want to use in the example, then annotate it with `#docregion` and `#enddocregion` comments. See [the `code-excerpt` README](https://github.com/dart-lang/site-shared/blob/main/packages/code_excerpter/README.md) for examples. Ideally the code should be part of the actual example code, but if the code doesn't make sense as part of the example, you can create a new file `example/lib/` just to hold the excerpt.
-1. Add the following to `README.md`:
+2. Find or write the code that you want to use in the example, then annotate it with `#docregion` and `#enddocregion` comments. Ideally the code should be in one of the examples, but you could also put the code in a test. The key is to put the code somewhere that is analyzed and, ideally, tested in CI.
+
+    For example:
+
+    ~~~
+    // #docregion purple
+    const Color purple = Color(0xFFE6E6FA);
+    // #enddocregion purple
+    ~~~
+
+3. Reference the code from the `README.md` (or other markdown file where you want the sample to appear):
 
     ~~~
     <?code-excerpt "{example/lib/-relative filename} ({excerpt name})"?>
@@ -340,23 +343,31 @@ To add a new code block, or fix a legacy code block:
     ```
     ~~~
 
-    So if you added `#docregion Foo` to `example/lib/main.dart`, you would put the following in `README.md`:
+    So if you added `#docregion Foo` to `example/lib/main.dart` and specified `example/lib` as the path base, you would put the following in `README.md`:
 
     ~~~
     <?code-excerpt "main.dart (Foo)"?>
     ```dart
     ```
     ~~~
-1. Follow the steps in the "Updating" section above to automatically fill the new block with the code excerpt.
 
-#### Referencing code outside of the `lib` directory
+4. Follow the steps in the "Updating" section above to automatically fill the new block with the code excerpt.
 
-To reference code outside of the example's `lib` directory (code in a test file, for example), you must:
+### Documentation
 
-1. Ensure that the file captured by one of the `include` patterns in build.excerpt.yaml.
-1. Use a relative path in your `code-excerpt` block (`<?code-excerpt "../../test/my_test.dart (TestBlock)"?>`). Note that this path is **not** relative to the example's `lib` directory, but to the generated code. You can run `dart run build_runner build --config excerpt --output whatever_you_want --delete-conflicting-outputs` from your example directory to view the generated files.
+Samples can come from any file. In XML and HTML files, use `<!--#docregion sectionname-->` and `<!--#enddocregion sectionname-->`. In CSS files, use `/* #docregion sectionname */` and `/* #enddocregion sectionname */`. In YAML files, use `# #docregion sectionname` and `# #enddocregion sectionname`. In C++, Dart, JS, Kotlin, Swift, and other similar languages, use `// #docregion sectionname` and `// #enddocregion sectionname`.
 
-Note: There must be at least a single dart file in the example's `lib` directory for the `code-excerpt` command to complete.
+You can extract multiple segments into one sample by just having multiple docregions with the same name. The regions will be concatenated with a language-appropriate comment such as `// ···`. You can control what this looks like by using the `plaster` control, as in:
+
+    <?code-excerpt "main.dart (Foo)" plaster="more..."?>
+    ```dart
+    ```
+
+To disable this feature, use `plaster="none"`.
+
+The plaster is indented as much as the `#enddocregion` of the region where the splice occurs.
+
+Regions are maximally unindented before being injected into the markdown files (while preserving relative indentation within the block).
 
 ## Swift Migration for 1P Plugins
 
