@@ -70,6 +70,7 @@ Some labels are used to track the flow of issues from the time they're filed unt
 - If it's about the Flutter team's CI or infrastructure:
   - If it's about the Google Testing CI check, add `team-google-testing`.
   - Otherwise, add `team-infra`.
+- If it's about Impeller, add `team-engine`.
 - If it's specific to a single platform, add that platform's team (`team-android`, `team-desktop`, `team-ios`, or `team-web`).
   - If the issue is about a first-party package, also add `fyi-ecosystem`.
 - If it's about the Flutter engine, add `team-engine`.
@@ -81,6 +82,8 @@ Some labels are used to track the flow of issues from the time they're filed unt
   - If it's about `go_router` or `go_router_builder`, add `team-go_router`.
   - Otherwise, add `team-ecosystem`.
 - If none of the above apply, add `will need additional triage`.
+
+_It is expected that some bugs will end up being re-assigned to a different team during secondary triage. If there are specific categories of issues where this always happens, the flow chart above should be updated accordingly, but having it happen occasionally is just the process working as expected; in some cases only the engineers working on an issue will know how the work is divided among teams._
 
 Bugs relating to the developer tools should be moved to the `flutter/devtools` repo, unless it looks like the first step is a change to the core parts of Flutter (in which case it should receive the `d: devtools` label as well as the pertinent labels for where the work should occur). Issues tagged with `d: devtools` or moved to the `flutter/devtools` repo will be triaged as described by [flutter/devtools/wiki/Triage](https://github.com/flutter/devtools/wiki/Triage).
 
