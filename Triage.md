@@ -62,7 +62,7 @@ Some labels are used to track the flow of issues from the time they're filed unt
   * `workaround available`: A workaround is available to overcome the issue until it is properly addressed. Read more about [providing workarounds](https://github.com/flutter/flutter/wiki/Issue-hygiene#comments-providing-workarounds).
   * `will need additional triage`: Assign this if you don't know how to route it to a team.
 
-**To complete the triage of an issue, add one (and only one) `team-*` label**. Team labels differ from the similar category names, such as `engine` or `framework`, in that the category labels indicate what part(s) of the codebase an issue affects, while `team-*` labels indicate the team that owns that work. Most issues will have both, and the won't always align.
+**To complete the triage of an issue, add one (and only one) `team-*` label**. Team labels differ from the similar category names (such as `engine` or `framework`) in that the category labels indicate what part(s) of the codebase an issue affects, while `team-*` labels indicate the team that owns that work. Most issues will have both, and the won't always align.
 
 In general the flow chart for team assignment is as follows, stopping as soon as the first `team-` label is assigned:
 
