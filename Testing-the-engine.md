@@ -218,11 +218,13 @@ to easily build and run the XCTests.
 
 * Add the `--ios-variant ios_debug_sim_unopt_arm64` argument when using an arm64 Mac simulator (built with `--simulator-cpu=arm64`).
 
-This script only has a limited amount of smartness. If you've never built the engine before, it'll build the test and classes under test with a reasonable default configuration. If you've built the engine before, it'll re-build the engine with the same GN flags. You may want to double check your GN flags (https://github.com/flutter/flutter/wiki/Compiling-the-engine#compiling-for-ios-from-macos) if you haven't built the engine for a while. 
+This script only has a limited amount of smartness. If you've never built the engine before, it'll build the test and classes under test with a reasonable default configuration. If you've built the engine before, it'll re-build the engine with the same GN flags. You may want to double check your GN flags (https://github.com/flutter/flutter/wiki/Compiling-the-engine#compiling-for-ios-from-macos) if you haven't built the engine for a while.
 
 Behind the scenes, it invokes GN and Ninja to build the tests and dependencies
 into a single `.dylib`. Then it uses Xcode and the Xcode project at
 `testing/ios/IosUnitTests` to import and execute the XCTests in the `.dylib`.
+
+If you get an `AssertionError: libios_test_flutter.dylib doesn't exist` error, you may need to manually run the ninja command that is printed to the terminal. e.g. `ninja -C $FLUTTER_ENGINE/out/ios_debug_sim_unopt_arm64 ios_test_flutter`
 
 See [[Setting-up-the-Engine-development-environment#editor-autocomplete-support]]
 for tips on setting up C/C++/Objective-C code completion and syntax highlighting
