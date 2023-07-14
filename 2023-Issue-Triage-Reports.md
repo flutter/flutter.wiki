@@ -1,3 +1,68 @@
+## 2023-07-14
+### Notable issues
+
+[Material3] AppBar does not respect foregroundColor or iconTheme for leading and actions in some cases [#130485](https://github.com/flutter/flutter/issues/130485)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 138, closed 36 (26.09%).
+
+In total closed 77 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 20.78% |
+| Fixed | 29.87% |
+| Invalid | 37.66% |
+| Solved | 11.69% |
+
+Issues closed due to inactivity:  29
+
+#### Flutter/website
+
+New website issues triaged 4, closed 0 (0%)
+
+In total closed 4 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| fixed | 50.00% |
+| invalid | 25.00% |
+| wont-fix | 25.00% |
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 4, closed 2 (50%)
+
+In total closed 2 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 100% |
+
+#### Googleads-mobile-flutter
+
+New GoogleAds Flutter issues triaged 3, closed 0 (0%) 
+
+No issues  closed during the week
+
+#### Flutterfire
+
+New Flutterfire issues triaged 21, closed 8 (38.1%).
+
+In total closed 27 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| fixed | 29.63% |
+| duplicate | 25.93% |
+| invalid | 7.41% |
+| user | 7.41% |
+| no-response | 14.81% |
+| solution-provided | 14.81% |
+
 ## 2023-07-07
 ### Notable issues
 
