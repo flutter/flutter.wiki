@@ -73,12 +73,11 @@ In general the flow chart for team assignment is as follows, stopping as soon as
   - If it's about the Google Testing CI check, add `team-google-testing`.
   - Otherwise, add `team-infra`.
 - If it's about Impeller, add `team-engine`.
+- If it's about Cupertino or Material Design, add `team-design`.
 - If it's specific to a single platform, add that platform's team (`team-android`, `team-desktop`, `team-ios`, or `team-web`).
   - If the issue is about a first-party package, also add `fyi-ecosystem`.
 - If it's about the Flutter engine, add `team-engine`.
-- If it's about the Flutter framework:
-  - If it's about Cupertino or Material Design, add `team-design`.
-  - Otherwise, add `team-framework`.
+- If it's about the Flutter framework, add `team-framework`.
 - If it's about the Flutter tool, add `team-tool`.
 - If it's about a first-party package:
   - If it's about `go_router` or `go_router_builder`, add `team-go_router`.
