@@ -346,7 +346,7 @@ An issue should be closed if:
 
 * it is fixed!
 * it is a [duplicate](https://github.com/flutter/flutter/wiki/Triage#duplicates).
-* it makes multiple requests which could be addressed independently. Prefer GitHub projects instead of umbrella bugs or shopping lists of features. Encourage people to file separate bugs for each independent item.
+* it makes multiple requests which could be addressed independently. Encourage people to file separate bugs for each independent item.
 * it is describing a _solution_ rather than a _problem_. For example, it has no use cases, and the use cases are not obvious, or might have other solutions.
 * it is not [actionable](https://github.com/flutter/flutter/wiki/Triage#what-makes-an-issue-actionable) and does not [have unusual symptoms](https://github.com/flutter/flutter/wiki/Triage#unactionable-bugs-with-unusual-symptoms). This covers a wide variety of cases, such as invalid bugs, bugs without steps to reproduce, bugs that have become irrelevant, or bugs that are unclear and which the reporter has not offered more details for. It also includes non-catastrophic bugs that cannot be reproduced by anyone but the original reporter. For this latter case, encourage the reporter to attempt to debug the issue themselves, potentially giving suggestions for places where they could instrument the code to find the issue, and invite them to join the Discord for help.
 * it is a feature request that we are unlikely to ever address, and if we did address it, it would not be part of the core SDK (e.g. it would be in a package). (For example, anything in the [`would be a good package` `P3`](https://github.com/flutter/flutter/issues?q=is%3Aopen+is%3Aissue+label%3A%22would+be+a+good+package%22+label%3AP3) list is a good candidate for closing without fixing.)
@@ -368,6 +368,12 @@ In general, any bug that has the following characteristics should definitely not
 * it is a well-argued feature request with a solid use case and clear goal that cannot reasonably be implemented in a package. (If it's something we're unlikely to ever do, it should be marked P3.)
 * it is tracking technical debt that is clearly actionable and whose benefits are clear.
 * it is a request to add a customization to a material widget that fits cleanly into the existing material design library's ethos.
+* it was filed by a team member and is assigned to that team member.
+
+
+## Tracking bugs for team members
+
+If you need to track some work item, you can file a bug and assign it to yourself. Self-assigned bugs like this are mostly ignored by the bots and you can ignore the rules for such issues. (When you leave the team, we'll likely close these issues.) Some people like to use bugs like this as "umbrella" bugs for tracking work. You may also find it useful to use GitHub projects to manage work items.
 
 
 ## Flaky tests
