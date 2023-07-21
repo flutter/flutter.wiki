@@ -47,7 +47,7 @@ For consistency, all CHANGELOG entries should follow a common style:
 - Use `*` for individual items.
   - Exception: When editing an existing CHANGELOG that uses `-`, use that instead for local consistency.
 - Entries should use present tense indicative for verbs, with "this version" as an implied subject. For example, "Adds cool new feature.",
-  not "Add" or "Added".
+  not "Add", "Added", or "Adding".
 - Entries should end with a `.`.
 - Breaking changes should be introduced with `**BREAKING CHANGE**:`, or `**BREAKING CHANGES**:`
   if there is a sub-list of changes.
