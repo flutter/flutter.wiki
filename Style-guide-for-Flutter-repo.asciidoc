@@ -339,7 +339,7 @@ Put yourself in the shoes of whoever sees that error message. Why did they see i
 
 Template defaults should focus on providing the best developer experience. Templates should help developers understand the code, be easy to run now and support in the future. Help developers by picking dependencies that are broadly used and/or broadly supported and by leaving https://github.com/flutter/flutter/wiki/Style-guide-for-Flutter-repo#leave-breadcrumbs-in-the-comments[comments that are helpful].
 
-As an example `flutter create` uses template files. 
+See flutter create's templates for an example. 
 
 Policies
 --------
