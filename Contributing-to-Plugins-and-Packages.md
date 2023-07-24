@@ -126,6 +126,10 @@ If you are considering adding an external dependency:
 - If you add a `dev_dependency` on an external package, pin it to a specific version if at all possible.
 - If you add a `dependency` on an external package in an `example/`, pin it to a specific version if at all possible.
 
+### Native dependencies
+
+The same general principles apply to native dependencies for plugins (e.g., dependencies specified in an Android Gradle file or iOS podspec file): minimize dependencies—and especially non-test dependencies—on libraries that are not created by either the platform vendor or another organization with a track record of strong support for engineering best practices in whom we can have a very high degree of confidence in ongoing support and prompt updates.
+
 ## Platform Support
 
 The goal is to have any plugin feature work on every platform on which that feature makes sense; having a lot of features that are only partially implemented across platforms is often confusing and frustrating for developers trying to use those plugins. However, a single developer will not always have the expertise to implement a feature across all supported platforms.
