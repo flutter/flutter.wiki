@@ -275,7 +275,7 @@ If you do have access, add the "autosubmit" label. A bot will land the PR for yo
 When you squash commits, by default, GitHub will concatenate all your commit messages to form a unified commit message.  This often yields an overly verbose commit message with many unhelpful entries (e.g. "fix typo").  Please double-check (and hand-edit if necessary) your commit message before merging such that the message contains a helpful description of the overall change.
 
 
-## Regressions in functionality
+## Tree breakage (regressions in functionality)
 
 If a check-in has caused a regression on the main branch (sometimes "master") for any of the flutter repositories,
 revert (roll back) the check-in (even if it isn't yours). Do not attempt to forward-fix post-submit test failures.
