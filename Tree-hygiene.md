@@ -81,7 +81,7 @@ The general process for submitting code to a Flutter repository is as follows:
 
 10. Watch the post-commit tests on the [dashboard](https://dashboard.flutter.dev/#/build) to make sure everything passes. If anything
    goes wrong, revert your patch and study the problem. You should aim to be the one to revert your patch. You will be racing everyone
-   else on the team who will also be trying to revert your patch.
+   else on the team who will also be trying to revert your patch. (See below for guidance on reverting PRs.)
 
 _See also: [[What should I work on?]]_
 
@@ -277,31 +277,53 @@ When you squash commits, by default, GitHub will concatenate all your commit mes
 
 ## Regressions in functionality
 
-If a check-in has caused a regression on master for any of the flutter repositories, revert (roll back) the
-check-in (even if it isn't yours). When master is broken, it slows down
-everyone else on the project, so we want to get the tree green again as soon
-as possible.
+If a check-in has caused a regression on the main branch (sometimes "master") for any of the flutter repositories,
+revert (roll back) the check-in (even if it isn't yours). Do not attempt to forward-fix post-submit test failures.
 
-If your revert is a straight revert of the latest commit, then you do not need to wait for precommit
-tests before landing it (since by definition
-you are bringing the tree back to a known configuration). Just create the revert and land it, then tell the person
-whose patch you reverted that you reverted their patch, and leave a comment
-on the PR that you reverted.
+There is no shame in making mistakes! Reverts happen all the time and are a normal part of engineering.
 
-If things are broken, the priority of everyone on the team should be
-helping the team fix the problem. Someone (you, if nobody else has yet
-taken ownership) should own the issue, and they can delegate responsibilities
-to others on the team. Once the problem is resolved, write a
-[post-mortem](https://github.com/flutter/flutter/wiki/Postmortems).
-Postmortems are about documenting what went wrong and how to avoid the
-problem (and the entire class of problems like it) from recurring in
-the future. Postmortems are emphatically _not_ about assigning blame.
 
-There is no shame in making mistakes.
+### How to revert a patch
 
-If the regression still left the tree in a green state (meaning that
-the failure is one we were not previously testing for), please write a test for
-this failure mode! See [[Running and writing tests]] for more details.
+To revert a patch:
+
+1. Navigate to the closed pull request that contains the changes we need to revert and click the revert button.
+   ![](https://user-images.githubusercontent.com/32242716/196801450-3cd11c84-3a63-4b9a-ac52-4506acfba391.png)
+
+2. Make sure your revert PR description says why the original PR is being reverted.
+
+3. Add the `revert` label to the PR.
+   Add the `warning: land on red to fix tree breakage` label if reverting this PR will solve the problem
+   that closed the tree (i.e. if the PR had post-submit breakage and the revert will fix it).
+   (Skip this step for repositories that don't have these labels defined.)
+
+4. Click the "Create pull request" button.
+
+5. Find somebody to review the PR. The `#tree-status` channel on our Discord server (see [[Chat]]) is a good place
+   to find someone who can review the PR. They need only confirm that this is a direct revert of the previous PR.
+
+6. If the commit you are reverting is the very latest commit on the tree, then you do not need to wait for precommit
+   tests before landing it (since by definition you are bringing the tree back to a known configuration). Just land
+   the revert as soon as you have a review. Otherwise, add the `autosubmit` label once the PR is reviewed.
+
+7. Tell the person whose patch you reverted that you reverted their patch, and leave a comment on the PR that you reverted.
+
+8. Reopen any issues that were closed when the original PR landed.
+
+
+### Avoid "Revert "Revert "Revert "Revert "Fix foo"""" commit messages
+
+Please limit yourself to one "Revert" per commit message, otherwise we won't
+have any idea what is actually landing. Is it putting us back to where we were before?
+Is it adding new code? Is it a controversial new feature that actually caused
+a regression before but is now fixed (we hope)?
+
+Only use "Revert" if you are actually returning us to a known-good state.
+
+Also avoid using "Reland" in the commit message.
+When you later revert the revert, just land the PR afresh with the original commit message,
+possibly updated with the information since collected, and include a link
+to the original PR and to the revert PR so that people can follow the breadcrumbs later.
 
 
 ## Regressions in performance
@@ -364,40 +386,6 @@ is identified, check if it's an expected trade-off. If so, remove the `P0` label
 if there's any way to mitigate the regression. If not, revert the leaf commit in the source repo
 and let the auto-roller apply that revert. Once the revert is rolled into Flutter, close the issue.
 
-
-## Avoid "Revert "Revert "Revert "Revert "Fix foo"""" commit messages
-
-Please limit yourself to one "Revert" (or "reland" or similar) per commit message, otherwise we won't
-have any idea what is actually landing. Is it putting us back to where we were before?
-Is it adding new code? Is it a controversial new feature that actually caused
-a regression before but is now fixed (we hope)?
-
-Only use "Revert" if you are actually returning us to a known-good state.
-When you later revert the revert, just land the PR afresh with the original commit message,
-possibly updated with the information since collected (and ideally, including a link
-to the original PR and to the revert PR so that people can follow the breadcrumbs later).
-
-## Landing Revert Changes
-
-Reverts are typically made when something is broken and the tree has closed. This means that
-we have an urgent situation and would like to remove the troublesome code as soon as possible. 
-In flutter we use the autosubmit bot to land reverts. The following process can be used to 
-revert code:
-
-1. Navigate to the closed pull request that contains the changes we need to revert and click
-the revert button.
-![image](https://user-images.githubusercontent.com/32242716/196801450-3cd11c84-3a63-4b9a-ac52-4506acfba391.png)
-2. In the next screen you can feel free to add context to the new pull request then click the
-button to open the pull request.
-3. After the pull request is open add a new label named 'revert'. This label tells the bot 
-that we can merge this pull request without a review up front.
-4. After the bot merges the pull request it will open a follow up review issue assigned to you.
-It is your responsibility to find someone to then review the reverted code and to help you
-determine why the code was reverted.
-5. Assign the follow up review to a team member to review the reverted code.
-6. Once the code has been reviewed the assignee can go ahead and close the issue. Be sure to 
-link any useful documents that help to explain what went wrong with the original feature to
-the follow up review issue.
 
 ## Handling breaking changes
 
