@@ -35,6 +35,28 @@ This is a rare race condition where your PR was submitted shortly after getting 
 
 ## FAQ
 
+### My pull request hit max number of retries, why and how do I resolve this?
+
+Hitting max number of retries imply that some unrecoverable errors have happened. Please ask a Googler to investigate.
+
+One of the most common cause of such an error is a merge conflict. A merge conflict could happen when the base commit of your pull request is newer than the base commit of flutter in Google code base. 
+
+![1-webhook-Page-12 drawio](https://github.com/flutter/flutter/assets/38773539/95b8a697-dff6-477e-bbbe-41d693d1393b)
+
+For example, as shown in the picture: suppose your pull request has a base commit of B and a head commit of C, then the content of your
+pull request would be `diff: B -> C`. Now, suppose the latest flutter commit in Google codebase is at commit A. When Google Testing tests the content of your pull request against the internal codebase, we patch the file diff `B->C` to the base commit A. And therefore a merge conflict happens. Since merge conflicts could not be resolved without human intervention, Google Testing would quickly exhaust the max number of retries.
+
+To resolve a merge conflict, there are three ways:
+1. rebase you pull request to the latest commit in Google codebase (commit A in the example), and then rerun Google Testing. When submitting the pull request, rebase to head and ignore Google Testing. <br />You can find the lastest commit in Google codebase by finding the latest commit on the most recent release candidate branch (branches with the name flutter-x.y-candidate.z)
+2. wait for commit in Google codebase to catch up. Flutter commits roll into Google codebase everyday, and the latest commit in Google codebase moves forward over time. 
+3. If you are a Googler, you can override Google testing and manually set it to pass.
+
+why do we not pull in the base commits when running Google Testing? 
+As shown in the example, when running Google Testing, if we patch commits from A to B into Google codebase, then we can test file diff B->C without a merge conflict.
+However, as reported by users, when a commit within the A->B interval breaks, Google Testing break. Users are frustrated when a test on the pull request (B->C) fail because of unrelated file changes (A->B) pulled in while updating the base commit. As a result, Google Testing has removed the logic to pull in and update base commit when running Google Testing.
+
+Future work: In the future, we are planning to offer users the option to choose whether or not to pull in base commits when running Google Testing. If a user choose to pull in base commits when running Google Testing, the user acknowledges that the test could fail due to errors within the base commits.
+
 ### When does a premerge pull request need rebase?
 ![1-webhook-Page-11 drawio (1)](https://user-images.githubusercontent.com/38773539/222856041-371def88-4b30-450f-8124-f83a0af18d3a.png)
 
