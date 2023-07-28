@@ -1,3 +1,67 @@
+## 2023-07-28
+### Notable issues
+
+No notable issues to highlight.
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 142, closed 49 (34.51%).
+
+In total closed 95 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 37.89% |
+| Fixed | 25.26% |
+| Invalid | 22.11% |
+| Solved | 14.74% |
+
+Issues closed due to inactivity:  30
+
+#### Flutter/website
+
+New website issues triaged 7, closed 1 (14.29%)
+
+In total closed 5 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| fixed | 80.00% |
+| invalid | 20.00% |
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 0, closed 0 (0%)
+
+No issues  closed during the week
+
+#### Googleads-mobile-flutter
+
+New GoogleAds Flutter issues triaged 5, closed 2 (40.00%) 
+
+In total closed 2 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| invalid | 50.00% |
+| duplicate | 50.00% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 21, closed 6 (28.57%).
+
+In total closed 21 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| fixed | 28.57% |
+| duplicate | 23.81% |
+| user | 14.29% |
+| no-response | 14.29% |
+| solution-provided | 19.05% |
+
 ## 2023-07-21
 ### Notable issues
 
