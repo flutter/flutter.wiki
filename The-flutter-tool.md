@@ -155,12 +155,15 @@ This does a full cross-package version solve for the entire repository.
 
 If you need to pin a particular version, edit the table at the top of the `update_packages.dart` file.
 
-
 ## Using a locally-built engine with the `flutter` tool
 
 To allow the tool to be used with a locally-built engine, the `flutter` tool accepts two
 global parameters: `local-engine-src-path`, which specifies the path to your engine repository,
 and  `local-engine`, which specifies which build of the engine to use.
+
+**Important:** before building your local engine, you should ensure that your engine feature branch is based on the
+same upstream version of the engine that the Flutter SDK/flutter tool has pinned. You can find the engine version
+that the Flutter SDK has pinned at `flutter/bin/internal/engine.version`.
 
 A typical invocation would be: `--local-engine-src-path /path/to/engine/src --local-engine=android_debug_unopt`.
 
