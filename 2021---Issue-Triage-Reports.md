@@ -10,6 +10,8 @@
 - [Add to App] shared_preferences Package doesn't work in the multiple_flutters_android in release mode.[#95662](https://github.com/flutter/flutter/issues/95662)
 - [Windows] WINUWP app fails to build with Exception: Unable to generate build files [#95597](https://github.com/flutter/flutter/issues/95597)
 
+[Regression]: https://example.com
+
 ### Issue counts
 
 #### Flutter
