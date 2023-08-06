@@ -1,6 +1,8 @@
 Any PR that changes a package's version (which should be most PRs) should be published
 to pub.dev.
 
+_See also: [[Package migration to 1.0.0]]_
+
 ## Automatic release
 
 The packages in flutter/packages are automatically released with a Github Action workflow named [“release”](https://github.com/flutter/packages/blob/main/.github/workflows/release.yml). If a commit on master branch contains version updates to one or more packages, the “release” CI will publish the new versions to pub.dev and push the release tag to GitHub. The “release” CI passes if
