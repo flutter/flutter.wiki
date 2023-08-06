@@ -1,4 +1,4 @@
-_This documentation is obsolete. We now use the `autosubmit` label._
+_This documentation is obsolete. We now use the `autosubmit` label. See [[Autosubmit bot]]._
 
 _Links to source files were permalinks to the master branch as of the original writing of this page, and are now probably obsolete._
 
