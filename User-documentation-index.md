@@ -25,7 +25,7 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [[Experimental: Add Flutter Fragment]]
 - [[Experimental: Add Flutter Fragment ViewPager]]
 - [[Experimental: Add Flutter View]]
-- [[Experimental: Create Flutter Plugin]]
+- [[Experimental: Create Flutter Plugin]] (moved to website)
 - [[Experimental: Launch Flutter with non main entrypoint]]
 - [[Experimental: Reuse FlutterEngine across screens]]
 - [[Experimental: Use old plugins with new embedding]]
