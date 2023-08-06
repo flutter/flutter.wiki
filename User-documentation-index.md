@@ -35,3 +35,6 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [Android Fast Start](https://github.com/flutter/flutter/wiki/Fast-Start)
 - [[Android Platform Views]]
 - [Multidex](https://github.com/flutter/flutter/wiki/Android-Multidex-support)
+
+### iOS
+- [[Upgrading Flutter added to existing iOS Xcode project]]
