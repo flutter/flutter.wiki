@@ -33,6 +33,8 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [Android Fast Start](https://github.com/flutter/flutter/wiki/Fast-Start)
 - [[Android Platform Views]]
 - [Multidex](https://github.com/flutter/flutter/wiki/Android-Multidex-support)
+- [[Upgrading Flutter projects to Gradle 4.1 and Android Studio Gradle plugin 3.0.1]]
+- [[Upgrading pre 1.12 Android projects]]
 
 ### iOS
 - [[Upgrading Flutter added to existing iOS Xcode project]]
