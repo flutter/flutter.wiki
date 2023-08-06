@@ -26,6 +26,7 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [[Making animated GIFs of Flutter apps]]
 - [Multi-device debugging in VS Code](https://github.com/flutter/flutter/wiki/Multi-device-debugging-in-VS-Code)
 - [Null safety package migration status](https://github.com/dart-lang/sdk/wiki/Null-safety-migration-status)
+- [[Obfuscating Dart Code]]
 - [Running Flutter Driver tests with Web](https://github.com/flutter/flutter/wiki/Running-Flutter-Driver-tests-with-Web)
 - [Flutter CLI custom embedder support](https://github.com/flutter/flutter/wiki/Using-custom-embedders-with-the-Flutter-CLI)
 - [[Writing Effective Tests]]
