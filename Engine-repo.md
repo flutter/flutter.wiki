@@ -20,7 +20,6 @@ This is an index of team-facing documentation for the [flutter/engine repository
 - [[Reduce Flutter engine size with MLGO]]
 - [[Image Codecs in the Flutter Engine]]
 - [[Impeller]]
-- [[Impeller Scene]]
 - [[Accessibility on Windows]]
 - [Upgrading Android API](https://github.com/flutter/flutter/wiki/Upgrading-Engine's-Android-API-version)
 - [[Testing Android Changes in the Devicelab on an Emulator]]
