@@ -1,6 +1,7 @@
 This is an index of team-facing documentation for the [flutter/engine repository](https://github.com/flutter/engine/).
 
 - [[Accessibility on Windows]]
+- [[Code signing metadata]] for engine binaries
 - [[Compiling the engine]]
 - [[Comparing AOT Snapshot Sizes]]
 - [[Crashes]]
