@@ -1,4 +1,4 @@
-# Adding Flutter to Android
+_This page is redundant with the Android section of the [[user documentation index]]._
 
 ## Choose your adventure
 
