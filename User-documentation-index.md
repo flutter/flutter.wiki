@@ -19,3 +19,4 @@
 - [Data-driven Fixes](https://github.com/flutter/flutter/wiki/Data-driven-Fixes)
 - [Flutter CLI custom embedder support](https://github.com/flutter/flutter/wiki/Using-custom-embedders-with-the-Flutter-CLI)
 - [[Bad Builds]]
+- [[Adding Flutter to Android]]
