@@ -3,8 +3,9 @@
 
 Flutter's user-facing documentation should all be on the Flutter web site and the API documentation site:
 
-* https://docs.flutter.dev/
-* https://api.flutter.dev/
+- https://docs.flutter.dev/
+  - [Release notes](https://flutter.dev/docs/development/tools/sdk/release-notes)
+- https://api.flutter.dev/
 
 Historically, experimental documentation was sometimes first written on this wiki and later moved to the web site. This is
 now discouraged but some of the content created in this way still exists and is listed below.
@@ -12,7 +13,6 @@ now discouraged but some of the content created in this way still exists and is 
 _Contributors: please consider moving this content to the web site or deleting it if it is no longer applicable!_
 
 ## Release Information
-- [Release notes](https://flutter.dev/docs/development/tools/sdk/release-notes)
 - [Hotfixes to the stable channel](https://github.com/flutter/flutter/wiki/Hotfixes-to-the-Stable-Channel)
 
 ## Old documentation
@@ -39,3 +39,9 @@ _Contributors: please consider moving this content to the web site or deleting i
 
 ### iOS
 - [[Upgrading Flutter added to existing iOS Xcode project]]
+
+### Release notes
+- [[Release Notes Flutter 1.2.1]], [[Release Notes Changes in 1.2.1]]
+- [[Release Notes Flutter 1.5.4]]
+- [[Release Notes Flutter 1.7.8]]
+- [[Release Notes Flutter 1.9.1]]
