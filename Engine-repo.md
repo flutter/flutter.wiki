@@ -9,6 +9,7 @@ This is an index of team-facing documentation for the [flutter/engine repository
 - [[Custom Flutter Engine Embedding in AOT Mode]]
 - [[Debugging the engine]]
 - [[Flutter engine operation in AOT Mode]]
+- [[Flutter Test Fonts]]
 - [[Flutter's modes]]
 - [[Engine Clang Tidy Linter]]
 - [[Engine disk footprint]]
