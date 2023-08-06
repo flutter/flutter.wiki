@@ -33,7 +33,6 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [[Writing Effective Tests]]
 
 ### Android
-- [[Adding Flutter to Android]] _(previously [[Experimental: Adding Flutter to Android]])_ (lists some of the same pages listed here)
 - [Android Fast Start](https://github.com/flutter/flutter/wiki/Fast-Start)
 - [[Android Platform Views]]
 - [[Experimental: Add Flutter Activity]] (moved to website)
