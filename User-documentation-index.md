@@ -23,18 +23,17 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [[Experimental: Add Flutter Fragment]]
 - [[Experimental: Add Flutter Fragment ViewPager]]
 - [[Experimental: Add Flutter View]]
-- [[Experimental: Adding Flutter to Android]]
 - [[Experimental: Create Flutter Plugin]]
 - [[Experimental: Launch Flutter with non main entrypoint]]
 - [[Experimental: Reuse FlutterEngine across screens]]
 - [[Experimental: Use old plugins with new embedding]]
 - [[Experimental web options]]
+- [[Game development with Flutter]]
 - [JIT release builds](https://github.com/flutter/flutter/wiki/JIT-Release-Modes)
 - [[Making animated GIFs of Flutter apps]]
 - [Multi-device debugging in VS Code](https://github.com/flutter/flutter/wiki/Multi-device-debugging-in-VS-Code)
 - [Null safety package migration status](https://github.com/dart-lang/sdk/wiki/Null-safety-migration-status)
 - [[Obfuscating Dart Code]]
-- [Running Flutter Driver tests with Web](https://github.com/flutter/flutter/wiki/Running-Flutter-Driver-tests-with-Web)
 - [Flutter CLI custom embedder support](https://github.com/flutter/flutter/wiki/Using-custom-embedders-with-the-Flutter-CLI)
 - [[Writing Effective Tests]]
 
@@ -42,12 +41,16 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [[Adding Flutter to Android]]
 - [Android Fast Start](https://github.com/flutter/flutter/wiki/Fast-Start)
 - [[Android Platform Views]]
+- [[Experimental: Adding Flutter to Android]]
 - [Multidex](https://github.com/flutter/flutter/wiki/Android-Multidex-support)
 - [[Upgrading Flutter projects to Gradle 4.1 and Android Studio Gradle plugin 3.0.1]]
 - [[Upgrading pre 1.12 Android projects]]
 
 ### iOS
 - [[Upgrading Flutter added to existing iOS Xcode project]]
+
+### Web
+- [Running Flutter Driver tests with Web](https://github.com/flutter/flutter/wiki/Running-Flutter-Driver-tests-with-Web)
 
 ### Release notes
 - [[Hotfixes to the Stable Channel]]
