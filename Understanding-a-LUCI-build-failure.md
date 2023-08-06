@@ -6,8 +6,8 @@ Most tests have been running in Flutter CI [LUCI](https://github.com/flutter/flu
 ## Infra Failure
 An infra failure comes with network connection issues, hardware outage, recipe breakage, cipd dependency issues, etc. It shows up as a purple box in the dashboards:
 
-* Framework post-submit build dashboard: [[/images/luci_post_submit_infra_failure.png|alt="three green squares, a purple square, and four green squares"]]
-* Framework pre-submit build console: [[/images/luci_pre_submit_infra_failure.png|alt="a green rectangle, a purple rectangle, a green rectangle"]]
+* Framework post-submit build dashboard: [[/images/luci_post_submit_infra_failure.png|alt="two green squares, a red square, and three green squares"]]
+* Framework pre-submit build console: [[/images/luci_pre_submit_infra_failure.png|alt="two green rectangles, a red rectangle, and two more green rectangles"]]
 
 ### Overview of an infra failure build
 An example build: [Linux color_filter_and_fade_perf__e2e_summary](https://ci.chromium.org/ui/p/flutter/builders/prod/Linux%20color_filter_and_fade_perf__e2e_summary/1563/overview)
@@ -35,8 +35,8 @@ An example build: [Linux color_filter_and_fade_perf__e2e_summary](https://ci.chr
 ## Test Failure
 A test failure shows up as a red box in the dashboards:
 
-* Framework post-submit build dashboard: [[/images/luci_post_submit_test_failure.png|luci_post_submit_test_failure]]
-* Framework pre-submit build console: [[/images/luci_pre_submit_test_failure.png|luci_pre_submit_test_failure]]
+* Framework post-submit build dashboard: [[/images/luci_post_submit_test_failure.png|alt="three green squares, a purple square, and four green squares"]]
+* Framework pre-submit build console: [[/images/luci_pre_submit_test_failure.png|alt="three green squares, a purple square, and four green squares"]]
 ### Overview of a test failure build
 Please refer to the above example of the infra failure.
 ### What to do
