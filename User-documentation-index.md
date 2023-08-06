@@ -16,6 +16,7 @@ _Contributors: please consider moving this content to the web site or deleting i
 <!-- don't add things here; if you have a new feature, it should be documented on the web site not the wiki -->
 - [Apple Silicon support](https://github.com/flutter/flutter/wiki/Developing-with-Flutter-on-Apple-Silicon)
 - [[Bad Builds]]
+- [[Binding to native code via FFI]] (moved to website)
 - [[Codelabs]]
 - [Data-driven Fixes](https://github.com/flutter/flutter/wiki/Data-driven-Fixes)
 - [[Desktop shells]]
