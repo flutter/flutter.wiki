@@ -19,6 +19,16 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [Data-driven Fixes](https://github.com/flutter/flutter/wiki/Data-driven-Fixes)
 - [[Desktop shells]]
 - [Deferred Components](https://github.com/flutter/flutter/wiki/Deferred-Components)
+- [[Experimental: Add Flutter Activity]]
+- [[Experimental: Add Flutter Fragment]]
+- [[Experimental: Add Flutter Fragment ViewPager]]
+- [[Experimental: Add Flutter View]]
+- [[Experimental: Adding Flutter to Android]]
+- [[Experimental: Create Flutter Plugin]]
+- [[Experimental: Launch Flutter with non main entrypoint]]
+- [[Experimental: Reuse FlutterEngine across screens]]
+- [[Experimental: Use old plugins with new embedding]]
+- [[Experimental web options]]
 - [JIT release builds](https://github.com/flutter/flutter/wiki/JIT-Release-Modes)
 - [[Making animated GIFs of Flutter apps]]
 - [Multi-device debugging in VS Code](https://github.com/flutter/flutter/wiki/Multi-device-debugging-in-VS-Code)
