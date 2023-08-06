@@ -56,6 +56,7 @@ The general process for submitting code to a Flutter repository is as follows:
    written by tools such as ChatGPT, GitHub Co-pilot, Grammarly, or Bard.
 
 6. Submit this branch as a PR to the relevant Flutter repository.
+   _(See also: [[Signing commits]])_
 
 7. Get your code reviewed (see below). You should probably reach out to the relevant
    expert(s) for the areas you touched and ask them to review your PR directly.
