@@ -29,7 +29,6 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [[Experimental: Launch Flutter with non main entrypoint]]
 - [[Experimental: Reuse FlutterEngine across screens]]
 - [[Experimental: Use old plugins with new embedding]]
-- [[Experimental web options]]
 - [Flutter CLI custom embedder support](https://github.com/flutter/flutter/wiki/Using-custom-embedders-with-the-Flutter-CLI)
 - [[Flutter Test Fonts]]
 - [[Game development with Flutter]]
