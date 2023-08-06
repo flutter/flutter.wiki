@@ -53,6 +53,8 @@ if you built an engine in the `out/host_debug_unopt` directory, you can pass
 
 To learn how to see how well tested the codebase is, see [[Test coverage for package:flutter]].
 
+_See also: [[Flutter Test Fonts]]_
+
 ## Running device lab tests locally
 
 Flutter runs a number of end-to-end tests in a device lab. The Flutter repo contains code for bootstrapping and executing these tests, in addition to the tests themselves.
