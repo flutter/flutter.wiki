@@ -79,11 +79,7 @@ Flutter Wiki
 - [[Impeller]]
 - [[Impeller Scene]]
 - [[Accessibility on Windows]]
-
-## Android development
-
 - [Upgrading Android API](https://github.com/flutter/flutter/wiki/Upgrading-Engine's-Android-API-version)
-- [Multidex](https://github.com/flutter/flutter/wiki/Android-Multidex-support)
 - [[Testing Android Changes in the Devicelab on an Emulator]]
 
 ## Packages repo
