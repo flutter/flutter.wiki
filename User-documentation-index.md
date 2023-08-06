@@ -49,6 +49,7 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [[Upgrading pre 1.12 Android projects]]
 
 ### iOS
+- [[State of Catalina Support]] in Flutter 1.9.
 - [[Upgrading Flutter added to existing iOS Xcode project]]
 
 ### Web
