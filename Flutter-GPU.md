@@ -6,4 +6,4 @@ Flutter GPU's runtime is a thin wrapper over [Impeller](https://github.com/flutt
 
 ## Dart FFI
 
-Under the hood, the API communicates with Flutter Engine via Dart FFI, calling symbols publicly exported by libflutter and/or embedders. These symbols are prefixed with `InternalFlutterGpu`, and are considered unstable. Direct usage of the exported symbols is not supported and will certainly break; the only supported way to use Flutter GPU is by importing `package:flutter_gpu`.
+Under the hood, the API communicates with Flutter Engine via Dart FFI, calling symbols publicly exported by libflutter and/or embedders. These symbols are prefixed with `InternalFlutterGpu`, and are considered unstable. Direct usage of the exported symbols is not supported and will break without notice; the only supported way to use Flutter GPU is by importing `package:flutter_gpu`.
