@@ -2,11 +2,11 @@
 
 ## Choose your adventure
 
-* [Add a Flutter app in a standalone Activity](https://github.com/flutter/flutter/wiki/Experimental:-Add-Flutter-Activity)
+* [Add a Flutter app in a standalone Activity](https://github.com/flutter/flutter/wiki/Experimental:-Add-Flutter-Activity) (moved to website)
 * [Add a Flutter app in a Fragment](https://github.com/flutter/flutter/wiki/Experimental:-Add-Flutter-Fragment)
 * [Add Flutter app(s) in a Fragment ViewPager](https://github.com/flutter/flutter/wiki/Experimental:-Add-Flutter-Fragment-ViewPager)
 * [Add a Flutter app in a View](https://github.com/flutter/flutter/wiki/Experimental:-Add-Flutter-View)
-* [Create a Flutter plugin](https://github.com/flutter/flutter/wiki/Experimental:-Create-Flutter-Plugin)
+* [Create a Flutter plugin](https://github.com/flutter/flutter/wiki/Experimental:-Create-Flutter-Plugin) (moved to website)
 
 ## Nuances
 
