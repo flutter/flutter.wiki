@@ -11,3 +11,4 @@ This is an index of team-facing documentation for topics relating to Engineering
 - [[GitHub Action Workflows]]
 - [[Infra Ticket Queue]]
 - [[Labeling PRs]]
+- [[Waiting for Tree to Go Green bot]] (obsolete)
