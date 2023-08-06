@@ -9,6 +9,7 @@
 <!-- don't add things here; if you have a new feature, it should be documented on the web site not the wiki -->
 - [[Adding Flutter to Android]]
 - [Android Fast Start](https://github.com/flutter/flutter/wiki/Fast-Start)
+- [[Android Platform Views]]
 - [Apple Silicon support](https://github.com/flutter/flutter/wiki/Developing-with-Flutter-on-Apple-Silicon)
 - [[Bad Builds]]
 - [Data-driven Fixes](https://github.com/flutter/flutter/wiki/Data-driven-Fixes)
