@@ -21,7 +21,7 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [Data-driven Fixes](https://github.com/flutter/flutter/wiki/Data-driven-Fixes)
 - [[Desktop shells]]
 - [Deferred Components](https://github.com/flutter/flutter/wiki/Deferred-Components)
-- [[Experimental: Add Flutter Activity]]
+- [[Experimental: Add Flutter Activity]] (moved to website)
 - [[Experimental: Add Flutter Fragment]]
 - [[Experimental: Add Flutter Fragment ViewPager]]
 - [[Experimental: Add Flutter View]]
