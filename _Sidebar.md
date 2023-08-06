@@ -33,6 +33,7 @@ Flutter Wiki
   - [[How to download a timeline from a benchmark]]
 - [[Release process]]
   - [[Flutter build release channels]]
+  - [[Release versioning]]
   - [[Where's my Commit?]]
   - [[Flutter Cherrypick Process]]
   - [[Quality Assurance]]
