@@ -50,7 +50,8 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [[Upgrading Flutter added to existing iOS Xcode project]]
 
 ### Web
-- [Running Flutter Driver tests with Web](https://github.com/flutter/flutter/wiki/Running-Flutter-Driver-tests-with-Web)
+- [[Debugging issues on the Web]]
+- [[Running Flutter Driver tests with Web]]
 
 ### Release notes
 - [[Hotfixes to the Stable Channel]]
