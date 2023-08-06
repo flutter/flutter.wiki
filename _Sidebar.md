@@ -91,6 +91,8 @@ Flutter Wiki
 - [[Plugin Tests]]
 - [[Releasing a Plugin or Package]]
 - [[Flutter migrate]]
+- [[more...|Packages repo]]
+- [[Migrating Plugins repository PRs to Packages]]
 
 ## Engineering Productivity
 
