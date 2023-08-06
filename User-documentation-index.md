@@ -21,8 +21,6 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [Data-driven Fixes](https://github.com/flutter/flutter/wiki/Data-driven-Fixes)
 - [[Desktop shells]]
 - [Deferred Components](https://github.com/flutter/flutter/wiki/Deferred-Components)
-- [[Experimental: Add Flutter View]]
-- [[Experimental: Use old plugins with new embedding]]
 - [Flutter CLI custom embedder support](https://github.com/flutter/flutter/wiki/Using-custom-embedders-with-the-Flutter-CLI)
 - [[Flutter Test Fonts]]
 - [[Game development with Flutter]]
@@ -41,9 +39,11 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [[Experimental: Add Flutter Activity]] (moved to website)
 - [[Experimental: Add Flutter Fragment]]
 - [[Experimental: Add Flutter Fragment ViewPager]]
+- [[Experimental: Add Flutter View]]
 - [[Experimental: Create Flutter Plugin]] (moved to website)
-- [[Experimental: Reuse FlutterEngine across screens]]
 - [[Experimental: Launch Flutter with non main entrypoint]]
+- [[Experimental: Reuse FlutterEngine across screens]]
+- [[Experimental: Use old plugins with new embedding]]
 - [Multidex](https://github.com/flutter/flutter/wiki/Android-Multidex-support)
 - [[Upgrading Flutter projects to build with gradle]]
 - [[Upgrading Flutter projects to Gradle 4.1 and Android Studio Gradle plugin 3.0.1]]
