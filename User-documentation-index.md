@@ -1,6 +1,16 @@
 <!-- Don't add user documentation to the wiki. User documentation belongs on the web site. -->
 <!-- We only have these pages for historical reasons. -->
 
+Flutter's user-facing documentation should all be on the Flutter web site and the API documentation site:
+
+* https://docs.flutter.dev/
+* https://api.flutter.dev/
+
+Historically, experimental documentation was sometimes first written on this wiki and later moved to the web site. This is
+now discouraged but some of the content created in this way still exists and is listed below.
+
+_Contributors: please consider moving this content to the web site or deleting it if it is no longer applicable!_
+
 ## Release Information
 - [Release notes](https://flutter.dev/docs/development/tools/sdk/release-notes)
 - [Hotfixes to the stable channel](https://github.com/flutter/flutter/wiki/Hotfixes-to-the-Stable-Channel)
