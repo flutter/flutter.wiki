@@ -57,8 +57,11 @@ Prework: Ensure Flutter's release infrastructure is branched for the current ver
 
 Hot-fixes follow the same release process.
 
-## Appendix
+## See also
 
-* [Cherrypick Process](https://github.com/flutter/flutter/wiki/Flutter-Cherrypick-Process)
-* [Release Channels](https://github.com/flutter/flutter/wiki/Flutter-build-release-channels)
-* [SDK Releases](https://docs.flutter.dev/development/tools/sdk/releases?tab=linux)
+- [[Cherrypicks|Flutter Cherrypick Process]]
+- [[Quality Assurance]]
+- [[Release channels|Flutter build release channels]]
+- [[Release versioning]]
+- [SDK Releases](https://docs.flutter.dev/development/tools/sdk/releases?tab=linux)
+- [[Where's my Commit?]]
