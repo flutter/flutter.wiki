@@ -15,6 +15,7 @@ This is an index of team-facing documentation for the [flutter/engine repository
 - [[Engine-specific Service Protocol extensions]]
 - [[Image Codecs in the Flutter Engine]]
 - [[Impeller]] documentation index
+- [[Life of a Flutter Frame]]
 - [[Reduce Flutter engine size with MLGO]]
 - [[Setting up the Engine development environment]]
 - [[Supporting legacy platforms]]
