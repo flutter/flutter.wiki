@@ -12,9 +12,6 @@ now discouraged but some of the content created in this way still exists and is 
 
 _Contributors: please consider moving this content to the web site or deleting it if it is no longer applicable!_
 
-## Release Information
-- [Hotfixes to the stable channel](https://github.com/flutter/flutter/wiki/Hotfixes-to-the-Stable-Channel)
-
 ## Old documentation
 <!-- don't add things here; if you have a new feature, it should be documented on the web site not the wiki -->
 - [Apple Silicon support](https://github.com/flutter/flutter/wiki/Developing-with-Flutter-on-Apple-Silicon)
@@ -41,6 +38,7 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [[Upgrading Flutter added to existing iOS Xcode project]]
 
 ### Release notes
+- [[Hotfixes to the Stable Channel]]
 - [[Release Notes Flutter 1.2.1]], [[Release Notes Changes in 1.2.1]]
 - [[Release Notes Flutter 1.5.4]]
 - [[Release Notes Flutter 1.7.8]]
