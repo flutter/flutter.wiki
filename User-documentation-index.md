@@ -39,7 +39,7 @@ _Contributors: please consider moving this content to the web site or deleting i
 
 ### Release notes
 - [[Hotfixes to the Stable Channel]]
-- [[Release Notes Flutter 1.2.1]], [[Release Notes Changes in 1.2.1]]
+- [[Release Notes - Flutter 1.2.1]], [[Release Notes - Changes in 1.2.1]]
 - [[Release Notes Flutter 1.5.4]]
 - [[Release Notes Flutter 1.7.8]]
 - [[Release Notes Flutter 1.9.1]]
