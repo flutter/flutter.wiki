@@ -3,4 +3,4 @@ _For user information about Flutter's new rendering backend, check out [Impeller
 Team-facing documentation specific to Impeller:
 
 - [[Setting up MoltenVK on macOS for Impeller]]
-- [[Impeller Scene]]
+- [[Instructions for playing with the Impeller Scene demo|Impeller Scene]]
