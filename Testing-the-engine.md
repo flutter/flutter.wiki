@@ -325,6 +325,8 @@ Xcode and hit CMD+U.
 Dart unit tests are executed during pre-submit on our CI system when submitting
 PRs to the `flutter/engine` repository.
 
+_See also: [[Flutter Test Fonts]]_
+
 ### Framework tests
 
 Dart tests in the `flutter/flutter` framework repo are also executed on top of
