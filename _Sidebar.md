@@ -29,7 +29,7 @@ Flutter Wiki
   - [[How to write a memory test for Flutter]]
   - [[Reducing test flakiness]]
   - [[Understanding a LUCI build failure]]
-  - [[Understanding google testing]]
+  - [[Understanding Google testing]]
   - [[How to download a timeline from a benchmark]]
 - [[Release process]]
   - [[Flutter build release channels]]
