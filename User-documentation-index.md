@@ -54,6 +54,7 @@ _Contributors: please consider moving this content to the web site or deleting i
 ### Web
 - [[Debugging issues on the Web]]
 - [[Running Flutter Driver tests with Web]]
+- [[Upgrading from package:flutter_web to the Flutter SDK]]
 
 ### Release notes
 - [[Hotfixes to the Stable Channel]]
