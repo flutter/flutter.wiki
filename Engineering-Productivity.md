@@ -2,6 +2,7 @@ This is an index of team-facing documentation for topics relating to Engineering
 
 - [[Autorollers]]
 - [[Autosubmit bot]]
+- [[CI Config Migration Guide]]
 - [[Dashboards]]
 - [[Flutter FirebaseLab Tests]]
 - [[Flutter Infrastructure Foundation]]
