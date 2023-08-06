@@ -65,7 +65,6 @@ Flutter Wiki
 - [[The Engine architecture]]
 - [[Flutter's modes]]
 - [[Crashes]]
-- [[Impeller]]
 - [[more...|Engine repo]]
 
 ## Packages repo
