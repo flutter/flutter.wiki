@@ -21,9 +21,6 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [Data-driven Fixes](https://github.com/flutter/flutter/wiki/Data-driven-Fixes)
 - [[Desktop shells]]
 - [Deferred Components](https://github.com/flutter/flutter/wiki/Deferred-Components)
-- [[Experimental: Add Flutter Activity]] (moved to website)
-- [[Experimental: Add Flutter Fragment]]
-- [[Experimental: Add Flutter Fragment ViewPager]]
 - [[Experimental: Add Flutter View]]
 - [[Experimental: Create Flutter Plugin]] (moved to website)
 - [[Experimental: Launch Flutter with non main entrypoint]]
@@ -44,6 +41,9 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [[Adding Flutter to Android]] _(previously [[Experimental: Adding Flutter to Android]])_
 - [Android Fast Start](https://github.com/flutter/flutter/wiki/Fast-Start)
 - [[Android Platform Views]]
+- [[Experimental: Add Flutter Activity]] (moved to website)
+- [[Experimental: Add Flutter Fragment]]
+- [[Experimental: Add Flutter Fragment ViewPager]]
 - [Multidex](https://github.com/flutter/flutter/wiki/Android-Multidex-support)
 - [[Upgrading Flutter projects to build with gradle]]
 - [[Upgrading Flutter projects to Gradle 4.1 and Android Studio Gradle plugin 3.0.1]]
