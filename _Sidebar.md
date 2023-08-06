@@ -64,23 +64,8 @@ Flutter Wiki
 - [[Testing the engine]]
 - [[The Engine architecture]]
 - [[Flutter's modes]]
-- [[Engine disk footprint]]
-- [[Comparing AOT Snapshot Sizes]]
-- [[Custom Flutter engine embedders]]
-- [[Custom Flutter Engine Embedding in AOT Mode]]
-- [[Flutter engine operation in AOT Mode]]
-- [[Engine-specific Service Protocol extensions]]
 - [[Crashes]]
-- [[Supporting legacy platforms]]
-- [[Engine Clang Tidy Linter]]
-- [[Why we have a separate engine repo]]
-- [[Reduce Flutter engine size with MLGO]]
-- [[Image Codecs in the Flutter Engine]]
 - [[Impeller]]
-- [[Impeller Scene]]
-- [[Accessibility on Windows]]
-- [Upgrading Android API](https://github.com/flutter/flutter/wiki/Upgrading-Engine's-Android-API-version)
-- [[Testing Android Changes in the Devicelab on an Emulator]]
 - [[more...|Engine repo]]
 
 ## Packages repo
