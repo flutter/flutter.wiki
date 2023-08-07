@@ -18,6 +18,7 @@ This is an index of team-facing documentation for the [flutter/engine repository
 - [[Impeller]] documentation index
 - [[Life of a Flutter Frame]]
 - [[Reduce Flutter engine size with MLGO]]
+- [[Resolving common build failures]]
 - [[Setting up the Engine development environment]]
 - [[Supporting legacy platforms]]
 - [[Testing Android Changes in the Devicelab on an Emulator]]
