@@ -53,6 +53,7 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [[Upgrading pre 1.12 Android projects]]
 
 ### iOS
+- [[Creating an iOS Bitcode enabled app]]
 - [[Hybrid Composition|Hybrid Composition#iOS]]
 - [[Hybrid Composition iOS]]
 - [[State of Catalina Support]] in Flutter 1.9.
