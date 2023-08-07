@@ -17,10 +17,11 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [Apple Silicon support](https://github.com/flutter/flutter/wiki/Developing-with-Flutter-on-Apple-Silicon)
 - [[Bad Builds]]
 - [[Binding to native code via FFI]] (moved to website)
+- [[Code generation in Flutter]]
 - [[Codelabs]]
-- [Data-driven Fixes](https://github.com/flutter/flutter/wiki/Data-driven-Fixes)
+- [[Data-driven Fixes]]
 - [[Desktop shells]]
-- [Deferred Components](https://github.com/flutter/flutter/wiki/Deferred-Components)
+- [[Deferred Components]]
 - [[Flutter CLI crash reporting]]
 - [Flutter CLI custom embedder support](https://github.com/flutter/flutter/wiki/Using-custom-embedders-with-the-Flutter-CLI)
 - [[Flutter Test Fonts]]
@@ -29,7 +30,7 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [[IntelliJ - Flutter Setup Tips and Tricks]]
 - [JIT release builds](https://github.com/flutter/flutter/wiki/JIT-Release-Modes)
 - [[Making animated GIFs of Flutter apps]]
-- [Multi-device debugging in VS Code](https://github.com/flutter/flutter/wiki/Multi-device-debugging-in-VS-Code)
+- [[Multi-device debugging in VS Code]]
 - [Null safety package migration status](https://github.com/dart-lang/sdk/wiki/Null-safety-migration-status)
 - [[Obfuscating Dart Code]]
 - [[Reduce shader compilation jank using SkSL warm up]] (moved to website)
