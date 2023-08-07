@@ -13,6 +13,9 @@ now discouraged but some of the content created in this way still exists and is 
 _Contributors: please consider moving this content to the web site or deleting it if it is no longer applicable!_
 
 ## Old documentation
+
+## General
+
 <!-- don't add things here; if you have a new feature, it should be documented on the web site not the wiki -->
 - [Apple Silicon support](https://github.com/flutter/flutter/wiki/Developing-with-Flutter-on-Apple-Silicon)
 - [[Bad Builds]]
@@ -38,6 +41,7 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [[Writing Effective Tests]]
 
 ### Android
+<!-- don't add things here; user documentation belongs on the web site not the wiki -->
 - [Android Fast Start](https://github.com/flutter/flutter/wiki/Fast-Start)
 - [[Android Platform Views]]
 - [[Experimental: Add Flutter Activity]] (moved to website)
@@ -48,6 +52,7 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [[Experimental: Launch Flutter with non main entrypoint]]
 - [[Experimental: Reuse FlutterEngine across screens]]
 - [[Experimental: Use old plugins with new embedding]]
+- [[How Flutter apps are compiled with Gradle for Android]]
 - [[Hybrid Composition|Hybrid Composition#Android]]
 - [Multidex](https://github.com/flutter/flutter/wiki/Android-Multidex-support)
 - [[Texture Layer Hybrid Composition]]
@@ -56,6 +61,7 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [[Upgrading pre 1.12 Android projects]]
 
 ### iOS
+<!-- don't add things here; user documentation belongs on the web site not the wiki -->
 - [[Creating an iOS Bitcode enabled app]]
 - [[Hybrid Composition|Hybrid Composition#iOS]]
 - [[Hybrid Composition iOS]]
@@ -64,11 +70,13 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [[Upgrading Flutter added to existing iOS Xcode project]]
 
 ### Web
+<!-- don't add things here; user documentation belongs on the web site not the wiki -->
 - [[Debugging issues on the Web]]
 - [[Running Flutter Driver tests with Web]]
 - [[Upgrading from package:flutter_web to the Flutter SDK]]
 
 ### Release notes
+<!-- don't add things here; user documentation belongs on the web site not the wiki -->
 - [[Hotfixes to the Stable Channel]]
 - [[Release Notes - Changes in 1.2.1]]
 - [[Release Notes - Flutter 1.2.1]]
