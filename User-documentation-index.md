@@ -24,6 +24,7 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [Flutter CLI custom embedder support](https://github.com/flutter/flutter/wiki/Using-custom-embedders-with-the-Flutter-CLI)
 - [[Flutter Test Fonts]]
 - [[Game development with Flutter]]
+- [[Hybrid Composition]]
 - [[IntelliJ - Flutter Setup Tips and Tricks]]
 - [JIT release builds](https://github.com/flutter/flutter/wiki/JIT-Release-Modes)
 - [[Making animated GIFs of Flutter apps]]
@@ -51,6 +52,7 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [[Upgrading pre 1.12 Android projects]]
 
 ### iOS
+- [[Hybrid Composition|Hybrid Composition#iOS]]
 - [[State of Catalina Support]] in Flutter 1.9.
 - [[Upgrading Flutter added to existing iOS Xcode project]]
 
