@@ -53,6 +53,7 @@ _Contributors: please consider moving this content to the web site or deleting i
 
 ### iOS
 - [[Hybrid Composition|Hybrid Composition#iOS]]
+- [[Hybrid Composition iOS]]
 - [[State of Catalina Support]] in Flutter 1.9.
 - [[Upgrading Flutter added to existing iOS Xcode project]]
 
