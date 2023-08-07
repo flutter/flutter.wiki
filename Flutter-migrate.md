@@ -1,3 +1,5 @@
+_This refers to a [project](https://github.com/flutter/packages/tree/main/packages/flutter_migrate) that is incomplete and is not currently maintained._
+
 # Flutter migrate tool
 
 Flutter projects that were created with old versions of flutter tend to slowly become outdated and sometimes do not have access to new flutter features.
