@@ -1,4 +1,4 @@
-# Hybrid Composition for iOS
+_See also: [[Hybrid Composition|Hybrid Composition#iOS]]_
 
 ## How are UIViews embedded?
 To support embedded native views, a new leaf node type **EmbeddedView** has been added. 
