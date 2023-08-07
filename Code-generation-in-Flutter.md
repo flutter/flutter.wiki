@@ -1,9 +1,6 @@
-*************
+Flutter previously supported code generation via `flutter generate`.
 
-`flutter generate` is deprecated and slated to be removed in a future flutter release. `build runner` is now much easier to use directly, and can be used to generate code for flutter projects.
+However, `flutter generate` is deprecated and slated to be removed in a future flutter release. Instead, consider `build runner`, which is easier to use directly, and can be used to generate code for Flutter projects.
 
-
-See also: https://pub.dev/packages/build_runner
-
-*************
+_See also: https://pub.dev/packages/build_runner_
 
