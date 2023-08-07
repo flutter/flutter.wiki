@@ -184,6 +184,8 @@ android {
 ```
 ## iOS
 
+_See also: [[Hybrid Composition iOS]]_
+
 In Flutter 1.22, platform views are enabled by default. This means
 that it's no longer required to add the
 `io.flutter.embedded_views_preview` flag to `Info.plist`.
