@@ -47,6 +47,7 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [[Experimental: Use old plugins with new embedding]]
 - [[Hybrid Composition|Hybrid Composition#Android]]
 - [Multidex](https://github.com/flutter/flutter/wiki/Android-Multidex-support)
+- [[Texture Layer Hybrid Composition]]
 - [[Upgrading Flutter projects to build with gradle]]
 - [[Upgrading Flutter projects to Gradle 4.1 and Android Studio Gradle plugin 3.0.1]]
 - [[Upgrading pre 1.12 Android projects]]
