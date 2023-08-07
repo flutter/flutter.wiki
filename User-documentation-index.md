@@ -44,7 +44,7 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [[Experimental: Launch Flutter with non main entrypoint]]
 - [[Experimental: Reuse FlutterEngine across screens]]
 - [[Experimental: Use old plugins with new embedding]]
-- [[Hybrid Composition#Android]]
+- [[Hybrid Composition|Hybrid Composition#Android]]
 - [Multidex](https://github.com/flutter/flutter/wiki/Android-Multidex-support)
 - [[Upgrading Flutter projects to build with gradle]]
 - [[Upgrading Flutter projects to Gradle 4.1 and Android Studio Gradle plugin 3.0.1]]
