@@ -24,7 +24,7 @@ _Contributors: please consider moving this content to the web site or deleting i
 - [Flutter CLI custom embedder support](https://github.com/flutter/flutter/wiki/Using-custom-embedders-with-the-Flutter-CLI)
 - [[Flutter Test Fonts]]
 - [[Game development with Flutter]]
-- [[IntelliJ Flutter Setup Tips and Tricks]]
+- [[IntelliJ - Flutter Setup Tips and Tricks]]
 - [JIT release builds](https://github.com/flutter/flutter/wiki/JIT-Release-Modes)
 - [[Making animated GIFs of Flutter apps]]
 - [Multi-device debugging in VS Code](https://github.com/flutter/flutter/wiki/Multi-device-debugging-in-VS-Code)
