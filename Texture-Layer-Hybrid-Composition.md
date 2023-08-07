@@ -1,3 +1,5 @@
+_See also: [[Hybrid Composition|Hybrid Composition#Android]]_
+
 # Background
 
 Texture Layer Hybrid Composition (TLHC) is one of several modes for displaying platform views on Android. See [Android Platform Views](https://github.com/flutter/flutter/wiki/Android-Platform-Views) for an overview of modes.
