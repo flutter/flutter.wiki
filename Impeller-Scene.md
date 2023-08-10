@@ -13,7 +13,7 @@ We are excited to have you tinker on [the Impeller Scene Demo presented at Flutt
     * If targeting the simulator: `ninja -C out/ios_debug_sim_arm64`
 * Clone the demo repository: `git clone https://github.com/bdero/flutter-scene-example.git` and move into the directory.
 * Plug in your device or open `Simulator.app`, then run `flutter devices` to note the device identifier.
-* Run the demo application: `flutter run -d [device_id] --local-engine ios_debug` (or `ios_debug_sim_arm64` if you are running on the Simulator).
+* Run the demo application: `flutter run -d [device_id] --local-engine ios_debug --local-host-engine host_debug` (or `ios_debug_sim_arm64` if you are running on the Simulator).
+    * On Silicon Macs, prefer `--local-host-engine host_debug_arm64` (adjusting your `ninja` command above accordingly)
 
- 
 We hope to continue evolving the API and have it available on the stable channel soon!

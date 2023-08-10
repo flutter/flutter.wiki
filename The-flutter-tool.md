@@ -165,13 +165,20 @@ and  `local-engine`, which specifies which build of the engine to use.
 same upstream version of the engine that the Flutter SDK/flutter tool has pinned. You can find the engine version
 that the Flutter SDK has pinned at `flutter/bin/internal/engine.version`.
 
-A typical invocation would be: `--local-engine-src-path /path/to/engine/src --local-engine=android_debug_unopt`.
+A typical invocation would be: `--local-engine-src-path /path/to/engine/src --local-engine=android_debug_unopt --local-host-engine=host_debug_unopt`.
 
 If your engine is in a directory called `engine` that is a peer to the framework repository's `flutter` directory, then you can omit `--local-engine-src-path` and only specify `--local-engine`.
 
 You can also set the environment variable `$FLUTTER_ENGINE` instead of specifying `--local-engine-src-path`.
 
 The `--local-engine` should specify the build of the engine to use, e.g. a profile build for Android, a debug build for Android, or whatever. It must match the other arguments provided to the tool, e.g. don't use the `android_debug_unopt` build when you specify `--release`, since the Debug build expects to compile and run Dart code in a JIT environment, while `--release` implies a Release build which uses AOT compilation.
+
+<!-- TODO(matanl): https://github.com/flutter/flutter/issues/132245, update this. -->
+
+> ⚠️ **WARNING**: As of [#132245](https://github.com/flutter/flutter/issues/132245), `--local-host-engine` will be mandatory.
+>
+> If you're currently relying on the host engine being implicitly defined, you will need to update your workflow to explicitly specify the host engine.
+> For example, if you're currently running `flutter run --local-engine=android_debug_unopt`, you will need to run `flutter run --local-engine=android_debug_unopt --local-host-engine=host_debug_unopt` instead.
 
 If you've modified the public API of `dart:ui` in your local build of the engine
 and you need to be able to analyze the framework code with the new API,

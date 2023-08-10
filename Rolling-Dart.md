@@ -75,21 +75,23 @@ cd out
 find . -mindepth 1 -maxdepth 1 -type d | xargs -n 1 sh -c 'ninja -C $0 -j1000 || exit 255'
 ```
 
-7. Test the engine version you just built against the top of tree flutter/flutter version using the `--local-engine` option (see [[The flutter tool]]) against the Flutter Gallery app.
+7. Test the engine version you just built against the top of tree flutter/flutter version using the `--local-engine` and `--local-host-engine` options (see [[The flutter tool]]) against the Flutter Gallery app.
 
 ```bash
 cd $FLUTTER_HOME/examples/flutter_gallery
-flutter run --release --local-engine=android_release
-flutter run --local-engine=android_debug_unopt
-flutter test --local-engine=host_debug 
+flutter run --release --local-engine=android_release --local-host-engine=host_release
+flutter run --local-engine=android_debug_unopt --local-host-engine=host_debug_unopt
+flutter test --local-engine=host_debug --local-host-engine=host_debug
 ```
 
 In the debug version of flutter, run flutter_gallery and do a hot-reload and hot-restart of the app and ensure they both work.
 
 ```bash
 cd $FLUTTER_HOME/packages/flutter
-flutter test --local-engine=host_debug
+flutter test --local-engine=host_debug --local-host-engine=host_debug
 ```
+
+> ℹ️ **NOTE**: See [Running a Flutter app with a local engine](https://github.com/flutter/flutter/wiki/Debugging-the-engine#running-a-flutter-app-with-a-local-engine) for more information.
 
 8. Make sure your path contains `engine/src/third_party/dart/tools/sdks/dart-sdk/bin`, run the script `flutter/ci/licenses.sh` in the src directory, update `flutter/ci/licenses_golden/licenses_third_party` by copying `out/license_script_output/licenses_third_party` into it. Include this change in your pull request.
 **If any licenses changed, make sure to also update the actual `LICENSE` file.**

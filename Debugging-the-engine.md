@@ -9,12 +9,27 @@ First, make sure the appropriate version of the engine is built (see [[Compiling
 ### Using the Flutter tool
 
 Run your Flutter app with:
+
+```bash
+flutter run --local-engine=XXXX --local-host-engine=YYYY
 ```
-$ flutter run --local-engine=XXXX`
-```
-to run an app with the local engine where `XXXX` should be replaced with the version you wish to use. For example, use `--local-engine=android_debug_unopt` to run a debug android engine or `--local-engine=ios_debug_sim_unopt` to run a debug iOS simulator engine.
+
+to run an app with the local engine where `XXXX` should be replaced with the version you wish to use. For example, use `--local-engine=android_debug_unopt --local-host-engine=host_debug_unopt` to run a debug android engine or `--local-engine=ios_debug_sim_unopt --local-host-engine=host_debug_unopt` to run a debug iOS simulator engine.
+
+> 💡 **TIP**: When developing on a Mac with ARM (M CPU), use `--local-host-engine=host_debug_unopt_arm64`.
+>
+> You can continue to use `host_debug_unopt` (required for Intel Macs), but the engine will be run under Rosetta
+> which may be slower. See [Developing with Flutter on Apple Silicon](https://github.com/flutter/flutter/wiki/Developing-with-Flutter-on-Apple-Silicon)
+> for more information.
+
+<!-- TODO(matanl): https://github.com/flutter/flutter/issues/132245, update this. -->
 
 It is important to always have a `host_XXXX` version of the engine built when using a local engine since Flutter uses the host build's version of Dart.
+
+> ⚠️ **WARNING**: As of [#132245](https://github.com/flutter/flutter/issues/132245), `--local-host-engine` will be mandatory.
+>
+> If you're currently relying on the host engine being implicitly defined, you will need to update your workflow to explicitly specify the host engine.
+> For example, if you're currently running `flutter run --local-engine=android_debug_unopt`, you will need to run `flutter run --local-engine=android_debug_unopt --local-host-engine=host_debug_unopt` instead.
 
 ### Using Visual Studio Code
 
@@ -28,7 +43,7 @@ You will need to add a new [launch configuration](https://code.visualstudio.com/
             "name": "Launch (local engine)",
             "request": "launch",
             "type": "dart",
-            "args": ["--local-engine", "XXX"]
+            "args": ["--local-engine", "XXX", "--local-host-engine", "YYY"]
         },
 
         // Other profiles below..
@@ -38,7 +53,7 @@ You will need to add a new [launch configuration](https://code.visualstudio.com/
 
 ## Bisecting a roll failure
 
-If the engine roll is failing (see [[Autorollers]]), you can use `git bisect` on the engine repo to track down the offending commit, using the `--local-engine` command as described above to run the failing framework test with each version of the engine.
+If the engine roll is failing (see [[Autorollers]]), you can use `git bisect` on the engine repo to track down the offending commit, using the `--local-engine` and `--local-host-engine` arguments as described above to run the failing framework test with each version of the engine.
 
 ## Tracing OpenGL calls in Skia
 
@@ -53,8 +68,9 @@ Also, make sure to run your application with the `--trace-skia` flag.
 Building with `flutter --local-engine` will set a `LOCAL_ENGINE` Xcode build setting in your Flutter application `Generated.xcconfig` file. This will be set until you run `flutter run` again with either a different `--local-engine` option, or with none at all (which will unset it).
 
 You can speed up your workflow by adding the `--config-only` flag to set up the Xcode build settings and plugins, but not compile the app. For example:
-```
-$ flutter build ios --local-engine ios_debug_unopt --config-only
+
+```bash
+flutter build ios --local-engine ios_debug_unopt --local-host-engine host_debug_unopt --config-only
 ```
 
 To start debugging, open your Flutter app `ios/Runner.xcworkspace` file in Xcode. Ensure **Product > Scheme > Edit Scheme > Run > Build Configuration** matches your engine runtime mode (defaults to `Debug`).
@@ -85,7 +101,7 @@ Then hit the "Attach debugger" button in Android Studio, click "Show all process
 
 Compiling the engine creates a Visual Studio solution file. You can use it to debug the engine:
 
-1. Launch your Flutter app using a locally built engine `flutter run -d windows --local-engine host_debug_unopt`
+1. Launch your Flutter app using a locally built engine `flutter run -d windows --local-engine host_debug_unopt --local-host-engine host_debug_unopt`
 2. Using Visual Studio, open the engine's solution file `.\out\host_debug_unopt\all.sln`
 3. Open `Debug` > `Attach to Process...` (or press `CTRL+ALT+P`)
 4. Choose your Flutter app using either `Select Window`, or, the list of available processes.
@@ -94,7 +110,7 @@ Compiling the engine creates a Visual Studio solution file. You can use it to de
 Building a Flutter app also creates a Visual Studio solution file. You can use it to debug the
 engine, your app's runner, and your app's plugins:
 
-1. Build your Flutter app using a locally built engine using `flutter build windows --debug --local-engine host_debug_unopt`
+1. Build your Flutter app using a locally built engine using `flutter build windows --debug --local-engine host_debug_unopt --local-host-engine host_debug_unopt`
 2. Using Visual Studio, open the Flutter app's `.\build\windows\<project_name>.sln`
 3. In the `Solution Explorer` pane, right click the project whose name matches your app, and select `Set as Startup Project`
 
@@ -123,12 +139,13 @@ To debug a Flutter app using GDB, the stripped flutter engine GTK library in the
 First, in your Flutter project, build your Flutter app using the local engine:
 
 ```shell
-flutter build linux --debug --local-engine=host_debug_unopt lib/main.dart
+flutter build linux --debug --local-engine=host_debug_unopt --local-host-engine=host_debug_unopt lib/main.dart
 ```
 
 Then, replace the library in your Flutter application's build directory: `build/linux/x64/debug/bundle/lib/libflutter_linux_gtk.so` with a copy or symbolic link to the engine build's output file `out/host_debug_unopt/lib.unstripped/libflutter_linux_gtk.so`.
 
 Then you can open it in the debugger with:
+
 ```shell
 gdb build/linux/x64/debug/bundle/your_app_name
 ```
@@ -137,4 +154,4 @@ Note that this won't help you debug the Dart portion of the app: this is just fo
 
 ## Logging in the engine
 
-Flutter tool will by default parse out any non-error output from the engine. Error logs will be displayed. Logging is handled though the FML library's `logging.h`
+Flutter tool will by default parse out any non-error output from the engine. Error logs will be displayed. Logging is handled though the FML library's `logging.h`.

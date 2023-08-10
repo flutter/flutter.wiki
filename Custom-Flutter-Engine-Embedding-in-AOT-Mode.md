@@ -45,11 +45,12 @@ There are two separate steps involved in the generation of AOT instructions for 
 
 Both iOS and Android AOT modes need to do this step when they build their artifacts. So, if the embedder targets are similar, the workflow supported by the Flutter tooling can be repurposed for custom AOT embedders. For example, in the case of `aarch64` AOT instructions for Android like targets, the following instructions will generated the four AOT blobs in the intermediates.
 
-```
-flutter --local-engine <local_engine_configuration> build aot --target-platform android-arm64 --release
+```bash
+flutter --local-engine <local_engine_configuration> --local-host-engine <local_host_engine_configuration> build aot --target-platform android-arm64 --release
 ```
 
-**Note:** The `--local-engine` flag is technically optional. However, not specifying the flag will make the tools pick the released version on of the Flutter engine. This version may contain subtle version mismatches with the engine you are using to prepare the `gen_snapshot` binary. So it is safer to just make sure the version are the same.
+**Note:** The `--local-engine` (and `--local-host-engine`) flag is technically optional. However, not specifying the flag will make the tools pick the released version on of the Flutter engine. This version may contain subtle version mismatches with the engine you are using to prepare the `gen_snapshot` binary. So it is safer to just make sure the version are the same.
+See [running with a local engine](https://github.com/flutter/flutter/wiki/Debugging-the-engine#running-a-flutter-app-with-a-local-engine) for more details.
 
 The result of the invocation will be the generation of the following binary blobs in the `build/aot directory`:
 

@@ -338,7 +338,7 @@ submitting PRs to the `flutter/engine` repository.
 Assuming your `flutter` and `engine` working directories are siblings, you can run the framework tests locally using the following command from the root of your `flutter` repository:
 
 ```bash
-(cd packages/flutter; ../../bin/flutter test --local-engine=host_debug_unopt)
+(cd packages/flutter; ../../bin/flutter test --local-engine=host_debug_unopt --local-host-engine=host_debug_unopt)
 ```
 
 ## Web engine
