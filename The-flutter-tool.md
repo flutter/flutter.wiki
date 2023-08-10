@@ -8,9 +8,9 @@ features that are of use to Flutter contributors.
 
 These include:
 
-* `flutter update-packages`, which downloads all the Dart dependencies for all
+- `flutter update-packages`, which downloads all the Dart dependencies for all
   Dart packages in the Flutter repository.
-* `flutter analyze --flutter-repo`, as described on [[Using the Dart analyzer]].
+- `flutter analyze --flutter-repo`, as described on [[Using the Dart analyzer]].
 
 When contributing to Flutter, use `git pull --rebase` or `git rebase upstream/main`
 rather than `flutter upgrade`.
@@ -23,7 +23,7 @@ you run `git pull --rebase` (or `flutter upgrade`, or anything that changes the 
 The rest of this document assumes that `flutter` and `dart` on your path resolve
 to the scripts inside [`/path/to/flutter/bin`](https://github.com/flutter/flutter/tree/master/bin). If either `flutter` or `dart`
 on your path resolves to another binary, you should either prepend the Flutter SDK
-`bin` dir to the *front* of your `$PATH`, or ensure each invocation uses the path
+`bin` dir to the _front_ of your `$PATH`, or ensure each invocation uses the path
 to the Flutter SDK controlled `flutter` and `dart` binaries.
 
 Markdown documentation can be found for some commands in [flutter/packages/flutter_tools/doc/](https://github.com/flutter/flutter/tree/master/packages/flutter_tools/doc).
@@ -44,7 +44,7 @@ the new Dart version.
 On CI, some additional ad hoc tests are run in the `Linux analyze` CI build. To verify
 a failing `Linux analyze` build when Dart analysis is passing locally, you can run
 the full script that CI runs:
- 
+
 ```shell
 dart --enable-asserts dev/bots/analyze.dart
 ```
@@ -54,15 +54,15 @@ dart --enable-asserts dev/bots/analyze.dart
 If you want to alter and re-test the tool's behavior itself, locally commit your tool change
 in git and the tool will be rebuilt from Dart sources in `packages/flutter_tools` the next
 time you run `flutter`. Alternatively, delete the `bin/cache/flutter_tools.snapshot` file.
-Doing so will force a rebuild of the tool from your local sources the next time you run `flutter`. 
-This step is not required if you are launching `flutter_tools.dart` (either by running or testing) from an IDE. 
+Doing so will force a rebuild of the tool from your local sources the next time you run `flutter`.
+This step is not required if you are launching `flutter_tools.dart` (either by running or testing) from an IDE.
 
 The `flutter_tools` tests run inside the Dart command line VM rather than in the
 flutter shell. To run the tests, run:
 
-```shell                                                                                                                       
+```shell
 dart test test_file_or_directory_path
-```                                                                                                                            
+```
 
 or
 
@@ -70,9 +70,9 @@ or
 flutter test test_file_or_directory_path
 ```
 
-To run or debug the tests in IDE, make sure `FLUTTER_ROOT` directory is setup. 
-For example, in Android Studio, select the configuration for the test, click "Edit Configurations...", 
-under "Environment Variables" section, enter `FLUTTER_ROOT=directory_to_your_flutter_framework_repo`. 
+To run or debug the tests in IDE, make sure `FLUTTER_ROOT` directory is setup.
+For example, in Android Studio, select the configuration for the test, click "Edit Configurations...",
+under "Environment Variables" section, enter `FLUTTER_ROOT=directory_to_your_flutter_framework_repo`.
 
 The pre-built flutter tool runs in release mode with the observatory off by default.
 To enable debugging mode and the observatory on the `flutter` tool, uncomment the
@@ -84,19 +84,19 @@ The following `launch.json` config will allow you to debug the Flutter tool:
 
 ```json
 {
-    "version": "0.2.0",
-    "configurations": [
-        {
-            "name": "flutter_tools",
-            "request": "launch",
-            "type": "dart",
-            "program": "${workspaceFolder}/bin/flutter_tools.dart",
-            "env": {
-              "FLUTTER_ROOT": "${workspaceFolder}/../../"
-            },
-            "args": ["doctor", "-v"]
-        }
-    ]
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "flutter_tools",
+      "request": "launch",
+      "type": "dart",
+      "program": "${workspaceFolder}/bin/flutter_tools.dart",
+      "env": {
+        "FLUTTER_ROOT": "${workspaceFolder}/../../"
+      },
+      "args": ["doctor", "-v"]
+    }
+  ]
 }
 ```
 
@@ -159,13 +159,13 @@ If you need to pin a particular version, edit the table at the top of the `updat
 
 To allow the tool to be used with a locally-built engine, the `flutter` tool accepts two
 global parameters: `local-engine-src-path`, which specifies the path to your engine repository,
-and  `local-engine`, which specifies which build of the engine to use.
+and `local-engine`, which specifies which build of the engine to use.
 
 **Important:** before building your local engine, you should ensure that your engine feature branch is based on the
 same upstream version of the engine that the Flutter SDK/flutter tool has pinned. You can find the engine version
 that the Flutter SDK has pinned at `flutter/bin/internal/engine.version`.
 
-A typical invocation would be: `--local-engine-src-path /path/to/engine/src --local-engine=android_debug_unopt --local-host-engine=host_debug_unopt`.
+A typical invocation would be: `--local-engine-src-path /path/to/engine/src --local-engine=android_debug_unopt --local-engine-host=host_debug_unopt`.
 
 If your engine is in a directory called `engine` that is a peer to the framework repository's `flutter` directory, then you can omit `--local-engine-src-path` and only specify `--local-engine`.
 
@@ -175,10 +175,10 @@ The `--local-engine` should specify the build of the engine to use, e.g. a profi
 
 <!-- TODO(matanl): https://github.com/flutter/flutter/issues/132245, update this. -->
 
-> ⚠️ **WARNING**: As of [#132245](https://github.com/flutter/flutter/issues/132245), `--local-host-engine` will be mandatory.
+> ⚠️ **WARNING**: As of [#132245](https://github.com/flutter/flutter/issues/132245), `--local-engine-host` will be mandatory.
 >
 > If you're currently relying on the host engine being implicitly defined, you will need to update your workflow to explicitly specify the host engine.
-> For example, if you're currently running `flutter run --local-engine=android_debug_unopt`, you will need to run `flutter run --local-engine=android_debug_unopt --local-host-engine=host_debug_unopt` instead.
+> For example, if you're currently running `flutter run --local-engine=android_debug_unopt`, you will need to run `flutter run --local-engine=android_debug_unopt --local-engine-host=host_debug_unopt` instead.
 
 If you've modified the public API of `dart:ui` in your local build of the engine
 and you need to be able to analyze the framework code with the new API,
@@ -211,5 +211,5 @@ Only packages which are developed by the Dart and/or Flutter teams should be per
 Instead of adding a new package, ask yourself the following questions:
 
 - Does the functionality already exist in the SDK or an already depended on package?
-- Could I develop the same functionality myself in a few hours of work? 
+- Could I develop the same functionality myself in a few hours of work?
 - Is the package actively developed and maintained by a trusted party?

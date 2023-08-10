@@ -1,5 +1,4 @@
-For the framework
------------------
+## For the framework
 
 Dart tests are written using the `flutter_test` package's API,
 named with the suffix `_test.dart`, and placed inside the
@@ -7,12 +6,12 @@ named with the suffix `_test.dart`, and placed inside the
 
 We support several kinds of tests:
 
-* Unit tests, e.g. using [`flutter_test`](https://api.flutter.dev/flutter/flutter_test/flutter_test-library.html). See below.
+- Unit tests, e.g. using [`flutter_test`](https://api.flutter.dev/flutter/flutter_test/flutter_test-library.html). See below.
 
-* Unit tests that use golden-file testing, comparing pixels.
+- Unit tests that use golden-file testing, comparing pixels.
   See [[Writing a golden-file test for package:flutter]].
 
-* End-to-end tests, e.g. using [`flutter_driver`](https://api.flutter.dev/flutter/flutter_driver/flutter_driver-library.html) and our [device lab](https://github.com/flutter/flutter/blob/master/dev/devicelab/README.md).
+- End-to-end tests, e.g. using [`flutter_driver`](https://api.flutter.dev/flutter/flutter_driver/flutter_driver-library.html) and our [device lab](https://github.com/flutter/flutter/blob/master/dev/devicelab/README.md).
 
 Our bots run on our [test and build infrastructure](https://github.com/flutter/flutter/blob/master/dev/bots/README.md).
 
@@ -24,8 +23,8 @@ which provides flutter-specific extensions on top of the [Dart `test` package](h
 To automatically find all files named `*_test.dart` inside a package's `test/` subdirectory, and
 run them inside the headless flutter shell as a test, use the `flutter test` command, e.g:
 
- * `cd examples/hello_world`
- * `flutter test`
+- `cd examples/hello_world`
+- `flutter test`
 
 Individual tests can also be run directly, e.g.: `flutter test lib/my_app_test.dart`
 
@@ -49,7 +48,7 @@ runs them, run `dart dev/bots/test.dart` and `dart --enable-asserts dev/bots/ana
 If you've built your own flutter engine (see [[Setting up the Engine development environment]]), you
 can pass `--local-engine` to change what flutter shell `flutter test` uses. For example,
 if you built an engine in the `out/host_debug_unopt` directory, you can pass
-`--local-engine=host_debug_unopt --local-host-engine=host_debug_unopt` to run the tests in that engine.
+`--local-engine=host_debug_unopt --local-engine-host=host_debug_unopt` to run the tests in that engine.
 
 To learn how to see how well tested the codebase is, see [[Test coverage for package:flutter]].
 
@@ -86,7 +85,7 @@ Sometimes a device lab test fails due to engine changes that you've made. In the
 ../../bin/dart bin/run.dart \
   --local-engine-src-path=[path_to_src] \
   --local-engine=[engine_build_for_your_device] \
-  --local-host-engine=[host_engine_build_for_your_device] \
+  --local-engine-host=[host_engine_build_for_your_device] \
   -t [task_name]
 ```
 
@@ -95,7 +94,7 @@ If your local Flutter engine is in the same directory as your `flutter/` directo
 ```
 ../../bin/dart bin/run.dart \
   --local-engine=[engine_build_for_your_device] \
-  --local-host-engine=[host_engine_build_for_your_device] \
+  --local-engine-host=[host_engine_build_for_your_device] \
   -t [task_name]
 ```
 
@@ -105,7 +104,7 @@ The following is an example of what running the local engine command might look 
 ../../bin/dart bin/run.dart \
   --local-engine-src-path=/Users/myname/flutter/engine/src \
   --local-engine=android_debug_unopt_x86 \
-  --local-host-engine=host_debug_unopt_x86 \
+  --local-engine-host=host_debug_unopt_x86 \
   -t external_ui_integration_test
 ```
 
@@ -113,7 +112,6 @@ The above command would use the local Flutter engine located at `/Users/myname/f
 
 Note that some tests may require `profile` mode instead of `debug` mode when running with local engine. Make sure to pass in the correct local engine. See [Compiling the engine](https://github.com/flutter/flutter/wiki/Compiling-the-engine) for more details.
 
+## For the engine
 
-For the engine
---------------
 See the [[Testing the engine]] wiki.

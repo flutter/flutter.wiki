@@ -1,5 +1,4 @@
-Testing the engine
-------------------
+## Testing the engine
 
 Pull requests submitted to the [engine repository](https://github.com/flutter/engine)
 should be tested to prevent functional regressions.
@@ -89,7 +88,7 @@ testing/run_tests.py --type=java
 
 to easily build and run the JUnit tests.
 
-This script only has a limited amount of smartness. If you've never built the engine before, it'll build the test and classes under test with a reasonable default configuration. If you've built the engine before, it'll re-build the engine with the same GN flags. You may want to double check your GN flags (https://github.com/flutter/flutter/wiki/Compiling-the-engine#compiling-for-android-from-macos-or-linux) if you haven't built the engine for a while. 
+This script only has a limited amount of smartness. If you've never built the engine before, it'll build the test and classes under test with a reasonable default configuration. If you've built the engine before, it'll re-build the engine with the same GN flags. You may want to double check your GN flags (https://github.com/flutter/flutter/wiki/Compiling-the-engine#compiling-for-android-from-macos-or-linux) if you haven't built the engine for a while.
 
 Behind the scenes, it invokes GN and Ninja to build a single .jar file
 containing the test runner and dependencies. Then it uses the system `java`
@@ -181,7 +180,7 @@ or to the fake Flutter framework under-test in https://github.com/flutter/engine
 As best practice, favor adding unit tests if possible since instrumented tests
 are, by nature, non-hermetic, slow and flaky.
 
-End-to-end tests on Android are run on presubmit for flutter/engine PRs. 
+End-to-end tests on Android are run on presubmit for flutter/engine PRs.
 
 ## Objective-C - iOS embedding
 
@@ -216,7 +215,7 @@ testing/run_tests.py --type=objc
 
 to easily build and run the XCTests.
 
-* Add the `--ios-variant ios_debug_sim_unopt_arm64` argument when using an arm64 Mac simulator (built with `--simulator-cpu=arm64`).
+- Add the `--ios-variant ios_debug_sim_unopt_arm64` argument when using an arm64 Mac simulator (built with `--simulator-cpu=arm64`).
 
 This script only has a limited amount of smartness. If you've never built the engine before, it'll build the test and classes under test with a reasonable default configuration. If you've built the engine before, it'll re-build the engine with the same GN flags. You may want to double check your GN flags (https://github.com/flutter/flutter/wiki/Compiling-the-engine#compiling-for-ios-from-macos) if you haven't built the engine for a while.
 
@@ -231,8 +230,8 @@ for tips on setting up C/C++/Objective-C code completion and syntax highlighting
 when working on the engine and tests.
 
 To debug the XCTests, you can open the Xcode project at `testing/ios/IosUnitTests/IosUnitTests.xcodeproj`
-and run the tests (such as via ⌘U). Note you cannot modify the test source and 
-build the tests in Xcode for reasons mentioned above. If you modify the test, 
+and run the tests (such as via ⌘U). Note you cannot modify the test source and
+build the tests in Xcode for reasons mentioned above. If you modify the test,
 you need to run `testing/run_tests.py` again.
 
 XCTests are executed during pre-submit on our CI system when submitting PRs to
@@ -319,8 +318,8 @@ and [Ninja](https://ninja-build.org/) build systems to use a version of the Dart
 SDK specified in the `DEPS` file to create a `sky_engine` Dart package. Then it
 compiles and runs each `_test.dart` file under `testing/dart`.
 
-To debug the test, open `src/out/ios_debug_sim_unopt/scenario_app/Scenarios.xcodeproj` in 
-Xcode and hit CMD+U. 
+To debug the test, open `src/out/ios_debug_sim_unopt/scenario_app/Scenarios.xcodeproj` in
+Xcode and hit CMD+U.
 
 Dart unit tests are executed during pre-submit on our CI system when submitting
 PRs to the `flutter/engine` repository.
@@ -338,7 +337,7 @@ submitting PRs to the `flutter/engine` repository.
 Assuming your `flutter` and `engine` working directories are siblings, you can run the framework tests locally using the following command from the root of your `flutter` repository:
 
 ```bash
-(cd packages/flutter; ../../bin/flutter test --local-engine=host_debug_unopt --local-host-engine=host_debug_unopt)
+(cd packages/flutter; ../../bin/flutter test --local-engine=host_debug_unopt --local-engine-host=host_debug_unopt)
 ```
 
 ## Web engine
