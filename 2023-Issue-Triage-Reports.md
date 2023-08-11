@@ -1,3 +1,71 @@
+## 2023-08-11
+### Notable issues
+
+Lagging in iOS 16.6 iPhone high frame rates devices [#131319](https://github.com/flutter/flutter/issues/131319)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 166, closed 50 (30.12%).
+
+In total closed 112 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 21.43% |
+| Fixed | 38.39% |
+| Invalid | 29.46% |
+| Solved | 10.71% |
+
+Issues closed due to inactivity:  30
+
+Size of Triage backlog: 92
+
+#### Flutter/website
+
+New website issues triaged 6, closed 3 (50%)
+
+In total closed 4 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| fixed | 25.00% |
+| invalid | 75.00% |
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 1, closed 0 (0%)
+
+No issues  closed during the week
+
+#### Googleads-mobile-flutter
+
+New GoogleAds Flutter issues triaged 6, closed 4 (66.67%) 
+
+In total closed 5 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 80.00% |
+| invalid | 20.00% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 15, closed 5 (33.33%).
+
+In total closed 18 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 16.67% |
+| invalid | 27.78% |
+| no-response | 27.78% |
+| solution-provided | 5.56% |
+| fixed | 11.11% |
+| user | 11.11% |
+
+
 ## 2023-08-04
 ### Notable issues
 
