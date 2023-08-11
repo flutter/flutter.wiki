@@ -20,7 +20,7 @@ In total closed 112 issues during the week.
 
 Issues closed due to inactivity:  30
 
-Size of Triage backlog: 92
+Size of Triage backlog: 183
 
 #### Flutter/website
 
