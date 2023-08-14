@@ -190,14 +190,17 @@ saying what your patch does and providing a link.
 
 ### Who
 
-Code should be reviewed by the owner (tech lead) of the area(s) of the codebase that you are changing,
-or someone to whom they have delegated that authority. (If you're not sure who that is, for the area
-of code you're dealing with, ask on Discord. See [[Chat]] for details.)
+PRs are assigned reviewers weekly. The precise process varies by team but tends to be combined with issue [[triage]].
 
+Code should be reviewed by the owner (tech lead) of the area(s) of the codebase that you are changing,
+or someone to whom they have delegated that authority.
 If anyone else leaves comments, please also wait for their approval (LGTM) before landing code.
 
-If you can't figure out who should review your code and GitHub's suggestions aren't useful to you then reach out on our
-[[Chat]] channels. The `#hackers-new` channel is a good place to ask for help if you're a new contributor.
+If nobody has reviewed your code after a week, then reach out on our [[Chat]] channels.
+The `#hackers-new` channel is a good place to ask for help if you're a new contributor.
+
+_For PRs affecting the `material` and `cupertino` libraries, team members are expected to seek reviewers directly;
+they will not be assigned during PR triage._
 
 ### How
 
