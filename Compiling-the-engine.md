@@ -56,13 +56,20 @@ Run the following steps, from the `src` directory created in [Setting up the Eng
     * `./flutter/tools/gn --android --android-cpu x64 --unoptimized` for x64 emulators.
     * `./flutter/tools/gn --unoptimized` for host-side executables, needed to compile the code.
       * On macOS hosts, add the `--xcode-symlinks` argument when using Goma.
+      * On Apple Silicon ("M" chips), add `--mac-cpu arm64` to avoid using emulation.
+
+> 💡 **TIP**: When developing on a Mac with ARM (M CPU), prefer `host_debug_unopt_arm64`.
+>
+> You can continue to use `host_debug_unopt` (required for Intel Macs), but the engine will be run under Rosetta
+> which may be slower. See [Developing with Flutter on Apple Silicon](https://github.com/flutter/flutter/wiki/Developing-with-Flutter-on-Apple-Silicon)
+> for more information.
 
 4. Build your executables
     * `ninja -C out/android_debug_unopt` for device-side executables.
     * `ninja -C out/android_debug_unopt_arm64` for newer 64-bit Android devices.
     * `ninja -C out/android_debug_unopt_x86` for x86 emulators.
     * `ninja -C out/android_debug_unopt_x64` for x64 emulators.
-    * `ninja -C out/host_debug_unopt` for host-side executables.
+    * `ninja -C out/host_debug_unopt` (or `ninja -C out/host_debug_unopt_arm64`, see above) for host-side executables.
     * These commands can be combined. Ex: `ninja -C out/android_debug_unopt && ninja -C out/host_debug_unopt`
     * For MacOS, you will need older version of XCode(9.4 or below) to compile android_debug_unopt and android_debug_unopt_x86. If you only care about x64, you can ignore this
     * For Googlers, consider also adding the flag `--goma` to your gn command, then passing `-jn` to `ninja` (where `n` is the number of desired parallel jobs) to parallelize the build using Goma. The LUCI recipes pass `-j 200` to `ninja`, which works well there, but a good value will depend on your machine's network and disk bandwidth. If your Goma installation is anywhere other than `$HOME/goma`, you must set the environment variable `GOMA_DIR` to the installation path.
