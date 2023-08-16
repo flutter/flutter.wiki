@@ -41,11 +41,11 @@ dart run script/tool/bin/flutter_plugin_tools.dart drive-examples --packages=<na
 
 ### Integration tests
 
-To run the integration tests using Flutter driver (while in a plugin directory):
+To run the integration tests using Flutter test (while in a plugin directory):
 
 ```sh
 cd example
-flutter drive --driver test_driver/integration_test.dart --target integration_test/<name_of_test_file>.dart
+flutter test integration_test
 ```
 
 (optionally including a `-d <device>` flag to select the target device), or use the [repository tools `drive-examples` command](https://github.com/flutter/packages/blob/main/script/tool/README.md)
