@@ -18,8 +18,6 @@ For continuous analysis, use `flutter analyze --flutter-repo --watch`.
 If you omit the `--flutter-repo` option you may end up in a confusing state because that will
 assume you want to check a single package and the flutter repository has several packages.
 
-If you want to see how many members are missing dartdocs, provide the additional argument `--dartdocs`.
-
 You can use the `--write` argument with `--watch` to cause each update to write all the results to a file
 in ASCII. This can be used e.g. with Emacs' `compile` mode to quickly dump all the latest analysis results
 into the compilation buffer so that they are recognized as error messages that Emacs can jump to.
