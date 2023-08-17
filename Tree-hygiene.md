@@ -409,7 +409,7 @@ Implement the change you wish to see and run the existing tests against your new
 The "contributed tests" are:
 
 * Those in the [`customer_testing`](https://github.com/flutter/tests) shard on `flutter/flutter` PRs.
-* Additional test suites that we have been allowed to run but that are not public. (Notably, Google allows us to run several tens of thousands of proprietary tests on each commit.)
+* Additional test suites that we have been allowed to run but that are not public. (Notably, Google allows us to run several tens of thousands of [[proprietary tests|Understanding Google Testing]] on each commit.)
 
 There are no exemptions to this policy, because these tests run in our CI and breaking them will close the tree.
 
