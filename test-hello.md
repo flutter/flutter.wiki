@@ -1,1 +1,1 @@
-contents of the test page
+looks like subdirectories don't work
