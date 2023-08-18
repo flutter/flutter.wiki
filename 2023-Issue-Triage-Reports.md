@@ -1,7 +1,7 @@
 ## 2023-08-18
 ### Notable issues
 
-IconTreeShakerException: Font subsetting failed with exit code 255 [132711](https://github.com/flutter/flutter/issues/132711)
+IconTreeShakerException: Font subsetting failed with exit code 255 [#132711](https://github.com/flutter/flutter/issues/132711)
 
 ### Issue counts
 
@@ -20,7 +20,7 @@ In total closed 86 issues during the week.
 
 Issues closed due to inactivity:  19
 
-Size of backlog: 191
+Size of backlog: 189
 
 #### Flutter/website
 
