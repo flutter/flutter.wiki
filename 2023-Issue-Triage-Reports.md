@@ -1,3 +1,68 @@
+## 2023-08-18
+### Notable issues
+
+IconTreeShakerException: Font subsetting failed with exit code 255 [132711](https://github.com/flutter/flutter/issues/132711)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 149, closed 46 (30.87%).
+
+In total closed 86 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 29.07% |
+| Fixed | 30.23% |
+| Invalid | 26.74% |
+| Solved | 13.95% |
+
+Issues closed due to inactivity:  19
+
+Size of backlog: 191
+
+#### Flutter/website
+
+New website issues triaged 8, closed 3 (37.5%)
+
+In total closed 7 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| fixed | 42.86% |
+| invalid | 57.14% |
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 2, closed 0 (0%)
+
+No issues  closed during the week
+
+#### Googleads-mobile-flutter
+
+New GoogleAds Flutter issues triaged 3, closed 0 (0%) 
+
+In total closed 1 issue during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| invalid | 100.00% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 20, closed 4 (20%).
+
+In total closed 19 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| invalid | 21.05% |
+| no-response | 31.58% |
+| solution-provided | 5.26% |
+| fixed | 31.58% |
+| user | 10.53% |
+
 ## 2023-08-11
 ### Notable issues
 
