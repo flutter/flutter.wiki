@@ -191,6 +191,25 @@ VSCode can provide some IDE features using the [C/C++ extension](https://marketp
 
 Intellisense can also use our `compile_commands.json` for more robust functionality. Either symlink `src/out/compile_commands.json` to the project root at `src` or provide an absolute path to it in the `c_cpp_properties.json` config file. See ["compile commands" in the c_cpp_properties.json reference](https://code.visualstudio.com/docs/cpp/c-cpp-properties-schema-reference). This will likely resolve the basic issues mentioned above.
 
+For example, in `src/.vscode/settings.json`:
+
+```json
+{
+  "clangd.path": "/Users/{{NAME}}/Developer/engine/src/buildtools/mac-arm64/clang/bin/clangd",
+  "clangd.arguments": [
+    "--compile-commands-dir=/Users/{{NAME}}/Developer/engine/src/out/host_debug_unopt_arm64"
+  ],
+  "clang-format.executable": "/Users/{{NAME}}/Developer/engine/src/buildtools/mac-arm64/clang/bin/clang-format"
+}
+```
+
+... which is built with:
+
+```shell
+# M1 Mac (host_debug_unopt_arm64)
+./tools/gn --unopt --mac-cpu arm64 --enable-impeller-vulkan --enable-unittests
+```
+
 For adding IDE support to the Java code in the engine with VSCode, see ["Using VSCode as an IDE for the Android Embedding"](https://github.com/flutter/flutter/wiki/Setting-up-the-Engine-development-environment#using-vscode-as-an-ide-for-the-android-embedding-java).
 
 ## Zed Editor
