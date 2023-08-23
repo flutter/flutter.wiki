@@ -57,6 +57,20 @@ Prework: Ensure Flutter's release infrastructure is branched for the current ver
 
 Hot-fixes follow the same release process.
 
+## FAQ
+
+### What is packaging?
+
+Packaging is the process of creating an offline zip that includes everything needed to run flutter. Generally, it's a git checkout with `flutter precache` run.
+
+### What version strategy does Flutter use?
+
+Flutter does not use semver. Generally, our increments happen based on time intervals. Z is incremented whenever we ship a weekly hotfix.
+
+### Why do releases require a force push?
+
+Since `stable` and `beta` are branches, new Y releases require a force push. This is due to us not merging the release branch back into main.
+
 ## See also
 
 - [[Cherrypicks|Flutter Cherrypick Process]]
