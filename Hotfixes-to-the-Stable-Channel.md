@@ -24,6 +24,12 @@ https://github.com/flutter/flutter/wiki/Hotfix-Documentation-Best-Practices
 
 INTERNAL NOTE
 --> 
+## Flutter 3.13 Changes
+
+### [3.13.1](https://github.com/flutter/flutter/releases/tag/3.13.1) (August 23, 2023)
+
+* [flutter/132711](https://github.com/flutter/flutter/issues/132711) - Fix IconTreeShakerException: Font subsetting failed with exit code 255
+* [flutter/132803](https://github.com/flutter/flutter/issues/132803) - Fix Xcode 15 build failure due to DT_TOOLCHAIN_DIR
 
 ## Flutter 3.10 Changes
 
