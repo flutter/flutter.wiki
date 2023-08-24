@@ -35,9 +35,9 @@ This is a rare race condition where your PR was submitted shortly after getting 
 
 ## FAQ
 
-### My CL is deleted on Google Testing, why and how do I resolve this?
+### My CL reached max number of retry, why and how do I resolve this?
 
-A deleted CL imply that some unrecoverable errors have happened. Please ask a Googler to investigate.
+Reaching max number of retry implies that some unrecoverable errors have happened. Please ask a Googler to investigate.
 
 One of the most common cause of such an error is a merge conflict. A merge conflict could happen when the base commit of your pull request is newer than the base commit of flutter in Google code base. 
 
