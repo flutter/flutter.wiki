@@ -31,7 +31,7 @@ INTERNAL NOTE
 * [flutter/132883](https://github.com/flutter/flutter/issues/132883) - Fixes an issue where Flutter apps would not compile when using custom icon fonts that contain spaces.
 * [flutter/132959](https://github.com/flutter/flutter/issues/132959) - Fixes an issue where macOS applications using plugins with Xcode 15 would not compile.
 * [flutter/132763](https://github.com/flutter/flutter/issues/132763) - Fixes auto-correction position in iOS 17.
-* [flutter/132982](https://github.com/flutter/flutter/issues/132982) - Fixes an issue where applications would freeze if the app was minimized while an animation was occurring. 
+* [flutter/132982](https://github.com/flutter/flutter/issues/132982) - [Impeller] Fixes an issue where applications would freeze if the app was minimized while an animation was occurring. 
 
 ## Flutter 3.10 Changes
 
