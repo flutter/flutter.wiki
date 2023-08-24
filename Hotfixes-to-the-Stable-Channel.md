@@ -28,8 +28,10 @@ INTERNAL NOTE
 
 ### [3.13.1](https://github.com/flutter/flutter/releases/tag/3.13.1) (August 23, 2023)
 
-* [flutter/132711](https://github.com/flutter/flutter/issues/132711) - Fix IconTreeShakerException: Font subsetting failed with exit code 255
-* [flutter/132803](https://github.com/flutter/flutter/issues/132803) - Fix Xcode 15 build failure due to DT_TOOLCHAIN_DIR
+* [flutter/132883](https://github.com/flutter/flutter/issues/132883) - Fixes an issue where Flutter apps would not compile when using custom icon fonts that contain spaces.
+* [flutter/132959](https://github.com/flutter/flutter/issues/132959) - Fixes an issue where macOS applications using plugins with Xcode 15 would not compile.
+* [flutter/132763](https://github.com/flutter/flutter/issues/132763) - Fixes auto-correction position in iOS 17.
+* [flutter/132982](https://github.com/flutter/flutter/issues/132982) - Fixes an issue where applications would freeze if the app was minimized while an animation was occurring. 
 
 ## Flutter 3.10 Changes
 
