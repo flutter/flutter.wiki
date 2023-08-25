@@ -127,7 +127,7 @@ A whole host of problems can occur when configuring Goma. For example:
 The following script automatically fetches/updates/launches the correct version of Goma.
 Simply place the function in your `.bashrc` or `.zshrc`, and run `run_goma` before starting to build with Goma for the day.
 
-If Goma stops working correctly for any reason, just kill Goma and re-run the script: `killall compiler_proxy; run_goma`
+If Goma stops working correctly for any reason, just re-run the command: `run_goma`
 
 ```bash
 ###############################################################################
@@ -153,6 +153,9 @@ function run_goma {
   else
     echo 'fuchsia/third_party/goma/client/${platform}  integration' | cipd ensure -ensure-file - -root "$GOMA_DIR"
   fi
+
+  # Kill Goma if it's currently running.
+  killall compiler_proxy
 
   # Authenticate
   "$GOMA_DIR/goma_auth" login
