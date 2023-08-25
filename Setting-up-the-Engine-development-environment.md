@@ -131,7 +131,7 @@ If Goma stops working correctly for any reason, just re-run the command: `run_go
 
 ```bash
 ###############################################################################
-## An idempotent command to automatically fetches and launches the correct Goma
+## An idempotent command to automatically fetch and launch the correct Goma
 ## distribution for building Flutter Engine.
 ## 
 ## Simply place this in your `.bashrc` or `.zshrc` and run `run_goma` before
