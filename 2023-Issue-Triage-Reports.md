@@ -1,3 +1,68 @@
+## 2023-08-25
+### Notable issues
+
+Web apps fail to render on iOS 14 devices with canvaskit
+https://github.com/flutter/flutter/issues/132927
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 165, closed 53 (32.12%).
+
+In total closed 106 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 27.36% |
+| Fixed | 29.25% |
+| Invalid | 23.58% |
+| Solved | 19.81% |
+
+Issues closed due to inactivity:  24
+
+Size of backlog: 169
+
+#### Flutter/website
+
+New website issues triaged 2, closed 1 (50%)
+
+In total closed 5 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| fixed | 80.00% |
+| invalid | 20.00% |
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 0, closed 0 (0%)
+
+No issues  closed during the week
+
+#### Googleads-mobile-flutter
+
+New GoogleAds Flutter issues triaged 4, closed 1 (25.00%) 
+
+In total closed 2 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| invalid | 100.00% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 12, closed 2 (16.67%).
+
+In total closed 11 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| invalid | 27.27% |
+| no-response | 36.36% |
+| solution-provided | 9.09% |
+| fixed | 27.27% |
+
 ## 2023-08-18
 ### Notable issues
 
