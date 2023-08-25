@@ -114,30 +114,57 @@ Run the following steps to set up your environment:
 
 For Googlers, Goma (go/ma) is a distributed compiler service that can vastly speed up build
 times. There are two ways to get Goma and use it in the Engine build:
-1. Download it directly from CIPD and manually install it.
-2. Set an additional variable in your `.gclient` file.
+1. Manage Goma with a script (recommended).
+2. Set an additional variable in your `.gclient` file, which will have `gclient` download and launch Goma for you.
 
-### Manual
+### Manage Goma with a script (recommended)
 
-The following one-time setup can be used to fetch and run a Goma client, which is
-preconfigured to use the correct RBE for building Flutter Engine:
+A whole host of problems can occur when configuring Goma. For example:
+* It's easy to wind up inadvertently launching Chromium's version of Goma because it ships with `depot_tools`.
+* Certain environment variables are also required for remote builds to work on MacOS, otherwise Goma will silently fallback to slow building in the background.
+* If you've accidentally launched the wrong version of Goma and are trying to start the correct one, the correct version of Goma will fail to launch -- Goma's launch script prints a message warning about this, but it's easy to miss in the sea of logs.
+
+The following script automatically fetches/updates/launches the correct version of Goma.
+Simply place the function in your `.bashrc` or `.zshrc`, and run `run_goma` before starting to build with Goma for the day.
+
+If Goma stops working correctly for any reason, just kill Goma and re-run the script: `killall compiler_proxy; run_goma`
 
 ```bash
-    #!/bin/bash
+###############################################################################
+## An idempotent command to automatically fetches and launches the correct Goma
+## distribution for building Flutter Engine.
+## 
+## Simply place this in your `.bashrc` or `.zshrc` and run `run_goma` before
+## intending to build Flutter Engine using Goma.
+##
+function run_goma {
+  set -x
 
-    # Customize this to where you would like Goma to be installed.
-    export GOMA_DIR="$HOME/flutter_goma"
+  # Customize this to where you would like Goma to be installed.
+  export GOMA_DIR="$HOME/flutter_goma"
 
-    # Download client. Assumes cipd from depot_tools is on path.
-    # NOTE: There is no arm64 Mac distribution of Goma, so you'll need to replace
-    #       `${platform}` with `mac-amd64` below if running an Apple Silicon Mac.
+  # Download client. Assumes cipd from depot_tools is on path.
+  if [[ "$(uname)" == "Darwin" && "$(uname -m)" == "arm64" ]]
+  then
+    # NOTE: There is no arm64 Mac distribution of Goma, so we need to
+    #       explicitly use the `mac-amd64` package instead of
+    #       `${platform}` if running an Apple Silicon Mac.
+    echo 'fuchsia/third_party/goma/client/mac-amd64  integration' | cipd ensure -ensure-file - -root "$GOMA_DIR"
+  else
     echo 'fuchsia/third_party/goma/client/${platform}  integration' | cipd ensure -ensure-file - -root "$GOMA_DIR"
+  fi
 
-    # Authenticate
-    "$GOMA_DIR/goma_auth.py" login --browser
+  # Authenticate
+  "$GOMA_DIR/goma_auth" login
 
-    # Start Goma
-    "$GOMA_DIR/goma_ctl.py" ensure_start
+  # Start Goma
+  GOMA_LOCAL_OUTPUT_CACHE_DIR="$GOMA_DIR/.goma_cache" "$GOMA_DIR/goma_ctl.py" ensure_start
+
+  # On macOS, have the build access xcode through symlinks in the build root. Required for goma builds to work.
+  if [[ "$(uname)" == "Darwin" ]]
+    then export FLUTTER_GOMA_CREATE_XCODE_SYMLINKS=1
+  fi
+}
 ```
 
 ### `.gclient` variable
