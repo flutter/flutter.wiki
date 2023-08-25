@@ -125,7 +125,7 @@ A whole host of problems can occur when configuring Goma. For example:
 * If you've accidentally launched the wrong version of Goma and are trying to start the correct one, the correct version of Goma will fail to launch -- Goma's launch script prints a message warning about this, but it's easy to miss in the sea of logs.
 
 The following script automatically fetches/updates/launches the correct version of Goma.
-Simply place the function in your `.bashrc` or `.zshrc`, and run `run_goma` before starting to build with Goma for the day.
+Simply place the function in your `.bashrc` or `.zshrc`, and then run `run_goma` in the terminal you'll be using to build Flutter Engine.
 
 If Goma stops working correctly for any reason, just re-run the command: `run_goma`
 
