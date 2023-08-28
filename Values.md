@@ -53,7 +53,7 @@ We encourage a bias towards action. It's better to try something and be wrong, t
 
 # Support
 
-When we think about whether we claim to "support" something, e.g. whether Flutter supports Windows 7, we use the following frame of reference. We document [which platforms we consider to fall into each category](https://flutter.dev/docs/development/tools/sdk/release-notes/supported-platforms) on flutter.dev.
+When we think about whether we claim to "support" something, e.g. whether Flutter supports Windows 7, we use the following frame of reference. We document [which platforms we consider to fall into each category](https://docs.flutter.dev/reference/supported-platforms) on flutter.dev.
 
 ### Areas of support
 
