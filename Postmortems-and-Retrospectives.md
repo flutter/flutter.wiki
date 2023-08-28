@@ -12,7 +12,7 @@ When adding a new incident, start from the [[postmortem template]].
 * [Postmortem: Flutter Gold Summer 2020 Outages](https://docs.google.com/document/d/1cZi84iWFJa9l7TIhSZEnhZlg7bBBIoJLjzx-uLUSLzI/edit?usp=sharing)
 * [Postmortem: Pub.dev outage 2021-03-24](https://docs.google.com/document/d/1hBVi6_1FXoY1hG9zgKFUkqreP7UsnaF4EGspIJh0E2g/edit?hl=en)
 * [[Postmortem: Windows Defender alert on 2023-03-26]]
-* [[Postmortem: flutter.dev outage on 2023-08-26]]
+* [[Postmortem: flutter.dev outage on August 26 2023]]
 
 ## Retrospectives
 
