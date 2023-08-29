@@ -9,3 +9,4 @@ This is an index of team-facing documentation for the [flutter/packages reposito
 - [[Setting up the Packages development environment]]
 - [[Understanding Packages tests]]
 - [[Releasing a Plugin or Package]]
+- [[Updating Packages repo for a stable release]]
