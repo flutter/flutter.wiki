@@ -26,6 +26,10 @@ INTERNAL NOTE
 --> 
 ## Flutter 3.13 Changes
 
+### [3.13.2](https://github.com/flutter/flutter/releases/tag/3.13.2) (August 30, 2023)
+
+* [flutter/132764](https://github.com/flutter/flutter/pull/132764) - Fixes lower bound of children from TwoDimensionalChildBuilderDelegate. 
+
 ### [3.13.1](https://github.com/flutter/flutter/releases/tag/3.13.1) (August 23, 2023)
 
 * [flutter/132883](https://github.com/flutter/flutter/issues/132883) - Fixes an issue where Flutter apps would not compile when using custom icon fonts that contain spaces.
