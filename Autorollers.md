@@ -35,8 +35,6 @@ The bot updates <https://github.com/flutter/flutter/blob/master/bin/internal/eng
 
 Our [breaking change policy](https://github.com/flutter/flutter/wiki/Tree-hygiene#handling-breaking-changes) disallows making changes to the engine that require changes to the framework. If you find the need to do this, you should instead make a soft-breaking change which you can land in multiple phases, as described in that process.
 
-If for some reason you need an exemption to this policy, contact @Hixie. 
-
 ### Doing a manual roll
 
 To roll the engine manually in the case you have a breaking change exemption, you'll need to land the change to `engine.version` manually in the same PR to the framework as the one where you fix the framework to work with the new API.
