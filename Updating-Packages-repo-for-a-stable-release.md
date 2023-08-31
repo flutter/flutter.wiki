@@ -11,5 +11,6 @@ This page describes the process of updating flutter/packages after a stable Flut
 
   * Per [repo policy](https://github.com/flutter/flutter/wiki/Contributing-to-Plugins-and-Packages#version), we do not version-bump these changes, so the associated `update-release-info` command should use `--version=next`.
   * This must be done in the same PR as the previous step, or CI will fail.
+* The [release action](https://github.com/flutter/packages/blob/e7d812cefce083fa09762d25cd42303737d05b9f/.github/workflows/release.yml#L34) should be updated to use the new stable.
 
 Many of these steps can be done separately, but they can also be done in combined PRs (as few as one). As an example, 3.13 was done in two PRs: [#4370](https://github.com/flutter/packages/pull/4730) and  [#4371](https://github.com/flutter/packages/pull/4731).
