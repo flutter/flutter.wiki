@@ -19,6 +19,7 @@ Make sure you have the following dependencies available:
    [depot_tools](https://commondatastorage.googleapis.com/chrome-infra-docs/flat/depot_tools/docs/html/depot_tools_tutorial.html#_setting_up)**
     * Add the `depot_tools` directory to the *front* of your `PATH`.
  * On macOS and Linux: `curl` and `unzip` (used by `gclient sync`).
+ * On Linux: The `pkg-config` package.
  * On Windows:
    - Visual Studio 2017 or later (required for non-Googlers only).
    - [Windows 10 SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-sdk/) (required for non-Googlers only). Be sure to install the "Debugging Tools for Windows" feature.
@@ -93,11 +94,6 @@ Run the following steps to set up your environment:
    - `git remote add origin git@github.com:<your github id>/engine.git`
    - `cd ..` (Return to the `src` directory that `gclient sync` created
    in your `engine` directory.)
-1. If you're on Linux, you may need to use your distro's package
-   manager to ensure these dependencies are installed:
-  `pkg-config`, and `freetype2-dev`. For example, on a system using
-   `apt`, you'd run:
-   - `sudo apt install pkg-config freetype2-dev`
 1. If you're on Mac:
     - install Oracle's Java JDK, version 1.8 or later
 1. If you're planning on working on the
