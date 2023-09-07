@@ -12,21 +12,7 @@ CI often runs commands via the `script/tool_runner.sh` script. This is just a th
 
 ## Infrastructure
 
-Currently flutter/packages has two different CI infrastructures: Cirrus, and LUCI. The repository is [currently being migrated to LUCI](https://github.com/flutter/flutter/issues/114373), so over time Cirrus tests will be replaced by LUCI tests.
-
-### Cirrus
-
-This was previously the core CI system for flutter/packages, but its usage is decreasing in favor of LUCI. For details, see [its documentation](https://cirrus-ci.org/guide/quick-start/).
-
-#### Results
-
-Cirrus results only show up [in the GitHub UI](https://github.com/flutter/packages/commits/main/packages): click a check mark (passed), red X (failed) or yellow circle (running) for the list of tasks. Since GitHub shows both Cirrus and LUCI results, **the GitHub UI is the source of truth for flutter/packages**. The tree is closed if the top row on that page—which is also shown as the header on [the main repo page](https://github.com/flutter/packages)—is a red X.
-
-(While there is a [Packages dashboard](https://flutter-dashboard.appspot.com/#/build?repo=packages&branch=main) like there is for other Flutter repositories, it does **not** show Cirrus results, so it will **not** show correct tree status when the only failures are in Cirrus tasks.)
-
-#### Configuration
-
-Cirrus tasks are configured in `.cirrus.yml`. To find the commands corresponding to a given failing task and step, look in that file for `name: your-task-name-here`, then within that the `your_step_here_script` entry. The lines within that script step are the shell commands run by that step.
+flutter/packages uses the same LUCI infrastructure as most of the rest of Flutter. The main exception is the `release` step, which uses GitHub Actions.
 
 ### LUCI
 
@@ -34,11 +20,21 @@ This is the CI system used by flutter/flutter and flutter/engine. For informatio
 
 #### Results
 
-Results for LUCI runs are available both in the GitHub UI described above, and [the Packages dashboard](https://flutter-dashboard.appspot.com/#/build?repo=packages&branch=main).
+Results for LUCI runs are available on [the Packages dashboard](https://flutter-dashboard.appspot.com/#/build?repo=packages&branch=main).
 
 #### Configuration
 
 LUCI tasks are configured in `.ci.yaml`, and files in `.ci/`. To find the commands corresponding to a given failing target and task, look in `.ci.yaml` for `name: your-target-name-here`, find the YAML file listed in the `target_file` entry, and look in `.ci/targets/that_yaml_file_name.yaml`. Each task will be an entry in that file, which runs `script` (a file relative to the repository root, usually either `script/tool_runner.sh` or in `.ci/scripts/`), optionally with given `args`.
+
+### GitHub Actions
+
+#### Results
+
+GitHub Actions results only show up [in the GitHub UI](https://github.com/flutter/packages/commits/main/packages): click a check mark (passed), red X (failed) or yellow circle (running) for the list of tasks.
+
+#### Configuration
+
+GitHub Actions tasks are configured in `.github/workflows/`.
 
 ## Test matrix
 
@@ -100,22 +96,6 @@ This section doesn't cover flakes. While these failures are easily confused with
 
 This category covers anything that is a function of the CI infrastructure itself: services, machines, etc. It occurs across all repositories, but instances may be specific to one repository.
 
-### Cirrus
-
-Cirrus tasks are run via the Cirrus service, but with the Linux tasks running on GCP VMs. The images are controlled by a combination of `cirrus.yml` and `.ci/Dockerfile`.
-
-Potential failures include:
-- Linux VM changes: The Dockerfile is not hermitic ([#84712](https://github.com/flutter/flutter/issues/84712)) and can be recreated unexpectedly (e.g., [#85041](https://github.com/flutter/flutter/issues/85041)). If this happens, Linux tasks can have unexpected failures due to version changes of dependencies (e.g., Java, Chrome).
-- Authentication issues between Cirrus and GCP (e.g., [#84990](https://github.com/flutter/flutter/issues/84990)).
-
-#### Distinguishing features
-- Likely to have the same failures on `stable` and `master` runs.
-- May affect many packages, but only on one host platform.
-
-#### Investigation & resolution tips
-- When investigating failures with Cirrus, both Cirrus support and the Flutter infrastructure team may need to be involved to isolate the cause and to resolve the failure.
-- Rollbacks are generally not possible
-
 ### LUCI
 
 LUCI tasks are run on Flutter-infrastructure-managed VMs, using an [out-of-repo recipe](https://flutter.googlesource.com/recipes/+/main/recipes/packages/packages.py). Since LUCI images are changed by infrastructure team rollouts, and recipes are out-of-repo, almost any LUCI change is out of band. Potential failure sources include:
@@ -123,7 +103,7 @@ LUCI tasks are run on Flutter-infrastructure-managed VMs, using an [out-of-repo 
 - Recipe changes (very uncommon now that the recipe is generic).
 
 #### Distinguishing features
-- Only the LUCI tests, or one specific set of LUCI hosts, are broken.
+- May affect all of the LUCI tests.
 - Image changes generally result in builds not proceeding at all due to missing dependencies.
 - Recipe changes generally cause setup failures or failure to start the test.
 
@@ -144,7 +124,7 @@ Integration tests on Android are run in real devices through the Firebase Test L
   - `firebase_test_lab` timing out is almost always related to this. Either because of devices becoming unavailable, or by a temporary lack of resource availability.
 
 #### Investigation & resolution tips
-- Check the [Deprecation List](https://firebase.google.com/docs/test-lab/android/available-testing-devices#deprecated_devices) in the Firebase documentation, and see if it affects any of the devices used by the [script](https://github.com/flutter/packages/blob/aae841aa5a7062f05e0aba4f9304dd605dbbc2b2/.cirrus.yml#L217).
+- Check the [Deprecation List](https://firebase.google.com/docs/test-lab/android/available-testing-devices#deprecated_devices) in the Firebase documentation, and see if it affects any of the devices [used by the script](https://github.com/flutter/packages/blob/1598ccd896653cbe40b7401fb0eafd890e784b39/.ci/targets/android_device_tests.yaml#L14).
 - Pick another device that is more available and update the script. See a [sample PR](https://github.com/flutter/plugins/pull/4436).
   - It is likely that `flutter/engine` and `flutter/flutter` have had the same problem. Use the same devices picked by them.
 
