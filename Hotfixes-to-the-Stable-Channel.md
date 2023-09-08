@@ -26,6 +26,14 @@ INTERNAL NOTE
 --> 
 ## Flutter 3.13 Changes
 
+### [3.13.3](https://github.com/flutter/flutter/releases/tag/3.13.3) (September 7, 2023)
+
+* [flutter/133147](https://github.com/flutter/flutter/issues/133147) - fixes image-picker crashes on iOS
+* [flutter/133069](https://github.com/flutter/flutter/issues/133069) - fixes issue where console prints dart:ui_web warnings in new flutter project
+* [flutter/133441](https://github.com/flutter/flutter/issues/133441) - fixes issue where `flutter upgrade` crashes and reports "unknown flutter tag".
+* [flutter/133055](https://github.com/flutter/flutter/issues/133055) - fixes issue where running `flutter doctor` crashes on FileSystemException
+* [flutter/132788](https://github.com/flutter/flutter/issues/132788) - fixes a visual overflow caused by SliverMainAxisGroup where clip behavior isn’t applied
+
 ### [3.13.2](https://github.com/flutter/flutter/releases/tag/3.13.2) (August 30, 2023)
 
 * [flutter/132764](https://github.com/flutter/flutter/pull/132764) - Fixes lower bound of children from TwoDimensionalChildBuilderDelegate. 
