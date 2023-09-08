@@ -1,3 +1,68 @@
+## 2023-09-08
+### Notable issues
+
+Camera CameraCaptureSession.close() crash https://github.com/flutter/flutter/issues/114012
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 157, closed 46 (29.3%).
+
+In total closed 91 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 35.16% |
+| Fixed | 18.68% |
+| Invalid | 31.87% |
+| Solved | 14.29% |
+
+Issues closed due to inactivity:  24
+
+Size of backlog: 175
+
+#### Flutter/website
+
+New website issues triaged 2, closed 0 (0%)
+
+In total closed 2 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| fixed | 100.00% |
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 0, closed 0 (0%)
+
+No issues  closed during the week
+
+#### Googleads-mobile-flutter
+
+New GoogleAds Flutter issues triaged 2, closed 1 (50.00%) 
+
+In total closed 2 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| invalid | 100.00% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 16, closed 4 (25.00%).
+
+In total closed 14 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| no-response | 42.86% |
+| solution-provided | 14.29% |
+| duplicate | 14.29% |
+| invalid | 21.43% |
+| fixed | 7.14% |
+
+
 ## 2023-09-01
 ### Notable issues
 
