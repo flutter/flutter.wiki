@@ -42,6 +42,7 @@ Flutter Wiki
 - [Updating Material Design Fonts & Icons](https://github.com/flutter/flutter/wiki/Updating-Material-Design-Fonts-&-Icons)
 - [[Postmortems and Retrospectives]]
 - [[Hotfix Documentation Best Practices]]
+- [[In case of emergency]]
 
 ## Framework repo
 - [[Setting up the Framework development environment]]
