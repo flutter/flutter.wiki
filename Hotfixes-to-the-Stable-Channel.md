@@ -26,6 +26,14 @@ INTERNAL NOTE
 --> 
 ## Flutter 3.13 Changes
 
+### [3.13.4](https://github.com/flutter/flutter/releases/tag/3.13.4) (September 13, 2023)
+* [dart/53449](https://github.com/dart-lang/sdk/issues/53449) - Fixes a dart2js issue causing a compiler crash when using a typed record pattern outside of the scope of a function body.
+* [dart/53450](https://github.com/dart-lang/sdk/issues/53450) - Fixes a pause in the debugger when reaching an unhandled exception. 
+* [flutter/133658](https://github.com/flutter/flutter/issues/133658) - Fixes crash when using the --analyze-size argument.
+* [flutter/133890](https://github.com/flutter/flutter/issues/133890) - Fixes incorrect autocorrect highlights in text fields in iOS 17. 
+* [flutter/134468](https://github.com/flutter/flutter/issues/134468) - Fixes an issue where users are not able to input text for IME language in iOS 17.
+* [flutter/45742](https://github.com/flutter/engine/pull/45742) - Fixes CVE-2023-4863 - Security vulnerability in WebP.
+
 ### [3.13.3](https://github.com/flutter/flutter/releases/tag/3.13.3) (September 7, 2023)
 
 * [flutter/133147](https://github.com/flutter/flutter/issues/133147) - fixes image-picker crashes on iOS
