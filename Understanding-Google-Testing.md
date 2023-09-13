@@ -33,6 +33,17 @@ If a Googler has verified the goldens are expected, the Googler can update inter
 
 This is a rare race condition where your PR was submitted shortly after getting approved. Due to the infra only scraping every 30 mins, you can submit without it ever running. We suggest using the "autosubmit" label as it'll ensure this check gets run before submitted.
 
+### I am a Googler, I don't want Google Testing to run and how do I manually set Google Testing to pass?
+
+Click on "details" page, and then click on "View more details on Flutter Roll on Borg" to go to the dashboard. 
+![Screenshot 2023-09-12 at 5 10 11 PM](https://github.com/flutter/flutter/assets/38773539/9a91f43c-e7ce-46a9-8a19-1407e049cbd7)
+
+Finally, click on the "set Github Status" button to set Google Testing to pass.
+
+![Screenshot 2023-09-12 at 5 13 26 PM](https://github.com/flutter/flutter/assets/38773539/afaac7f9-6528-42b6-9275-e572ff0037ac)
+
+
+
 ## FAQ
 
 ### My CL reached max number of retry, why and how do I resolve this?
