@@ -4,6 +4,8 @@ The Flutter team uses a Discord server, which you are [invited to join](https://
 
 We recommend you use the same display name on Discord and GitHub.
 
+(Our Flutter Discord server is unrelated to the [r/FlutterDev Discord server](https://www.reddit.com/r/FlutterDev/), which is where the r/FlutterDev community shares their apps, discusses Flutter, and so on. When in doubt, remember: our server has Dash as an icon!)
+
 ## Existing channels
 
 We have different channels for different purposes (this list is not exhaustive):
