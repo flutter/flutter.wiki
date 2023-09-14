@@ -1,5 +1,6 @@
 # Chatting on Discord
 
+<img src="https://github.com/flutter/flutter/assets/551196/1381071b-e482-4e07-b096-60e9219d3ff7" width=300 align=right alt="">
 The Flutter team uses a Discord server, which you are [invited to join](https://discord.gg/BS8KZyg). The server is open to the public, though some channels are intended only for people who are actively contributing. See the #welcome channel for instructions on posting to the server (you won't be able to see the channels until you acknowledge the rules there).
 
 We recommend you use the same display name on Discord and GitHub.
