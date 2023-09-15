@@ -1,7 +1,73 @@
+## 2023-09-15
+### Notable issues
+
+* This issue seems serious, it causes the app to freeze completely [#134716](https://github.com/flutter/flutter/issues/134716)
+* Password bar in the keyboard is flashing when using TextField with AutofillHints.password on iOS 17
+[#134723](https://github.com/flutter/flutter/issues/134723)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 181, closed 56 (29.83%).
+
+In total closed 106 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 30.19% |
+| Fixed | 29.25% |
+| Invalid | 22.64% |
+| Solved | 17.92% |
+
+Issues closed due to inactivity:  27
+
+Size of backlog: 174
+
+#### Flutter/website
+
+New website issues triaged 5, closed 0 (0%)
+
+In total closed 4 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| fixed | 100.00% |
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 1, closed 0 (0%)
+
+No issues  closed during the week
+
+#### Googleads-mobile-flutter
+
+New GoogleAds Flutter issues triaged 5, closed 2 (40.00%) 
+
+In total closed 3 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 100.00% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 20, closed 5 (25.00%).
+
+In total closed 11 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| no-response | 27.27% |
+| solution-provided | 36.36% |
+| duplicate | 9.09% |
+| invalid | 27.27% |
+
+
 ## 2023-09-08
 ### Notable issues
 
-Camera CameraCaptureSession.close() crash https://github.com/flutter/flutter/issues/114012
+Camera CameraCaptureSession.close() crash [#114012](https://github.com/flutter/flutter/issues/114012)
 
 ### Issue counts
 
@@ -129,8 +195,8 @@ In total closed 4 issues during the week.
 ## 2023-08-25
 ### Notable issues
 
-Web apps fail to render on iOS 14 devices with canvaskit
-https://github.com/flutter/flutter/issues/132927
+Web apps fail to render on iOS 14 devices with canvaskit [#132927](https://github.com/flutter/flutter/issues/132927)
+
 
 ### Issue counts
 
