@@ -65,9 +65,16 @@ One of the most common cause of such an error is a merge conflict. A merge confl
 For example, as shown in the picture: suppose your pull request has a base commit of B and a head commit of C, then the content of your
 pull request would be `diff: B -> C`. Now, suppose the latest flutter commit in Google codebase is at commit A. When Google Testing tests the content of your pull request against the internal codebase, we patch the file diff `B->C` to the base commit A. And therefore a merge conflict happens. Since merge conflicts could not be resolved without human intervention, Google Testing would quickly exhaust the max number of retries.
 
-**To resolve a merge conflict, there are three ways**:
+#### **To resolve a merge conflict, there are three ways**:
 1. rebase you pull request to the latest commit in Google codebase (commit A in the example), and then rerun Google Testing. When submitting the pull request, rebase to head and ignore Google Testing. <br />You can find the lastest commit in Google codebase by finding the latest commit on the most recent release candidate branch (branches with the name flutter-x.y-candidate.z)
-2. wait for commits in Google codebase to catch up. As time goes on, more flutter commits roll into Google codebase through flutter rolls. Therefore the commits gap in between google codebase and github is filled, and merge conflict might be resolved. <br />However, if flutter rolls are blocked and lagging with a high latency (you can observe the latency on the frob dashboard), a merge conflict is likely to happen.
+2. wait for commits in Google codebase to catch up, and then rerun Google Testing.<br />
+2.1. When to rerun?<br />
+After flutter rolls land in google codebase. If you subscribe to the g/flutter-rolls mailing list, you will get an email when a new flutter roll lands in google codebase. The merge conflict is resolved when a flutter roll lands in google codebase and fills in the commit gap between the base commits.<br /><br />
+2.2 How to rerun?<br />
+You can push an empty commit to rerun Google Testing. For example, `git commit --allow-empty -m "rerun Google Testing"`.<br /><br />
+2.3 why the wait?<br />
+As time goes on, more flutter commits roll into Google codebase through flutter rolls. Therefore the commits gap in between google codebase and github is filled, and merge conflict might be resolved. <br />However, if flutter rolls are blocked and lagging with a high latency (you can observe the latency on the frob dashboard), a merge conflict is likely to happen. <br />
+
 3. If you are a Googler, you can override Google testing and manually set it to pass.
 
 why do we not pull in the base commits when running Google Testing? 
