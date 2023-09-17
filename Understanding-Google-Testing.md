@@ -46,7 +46,7 @@ This is a rare race condition where your PR was submitted shortly after getting 
 
 ![Screenshot 2023-09-12 at 5 13 26 PM](https://github.com/flutter/flutter/assets/38773539/afaac7f9-6528-42b6-9275-e572ff0037ac)
 
-**Note:** Only override Google Testing when it is low risk. It is not recommended to override Google Testing if your PR is going to cause many internal failures after merge, in which case it might get reverted. Try using [the other two options listed in the FAQ section](https://github.com/flutter/flutter/wiki/Understanding-Google-Testing/_edit#my-cl-reached-max-number-of-retry-why-and-how-do-i-resolve-this) 
+**Note:** Only override Google Testing when it is low risk. It is not recommended to override Google Testing if your PR is going to cause many internal failures after merge, in which case it might get reverted. Try using [the other two options listed in the FAQ section](https://github.com/flutter/flutter/wiki/Understanding-Google-Testing#my-cl-reached-max-number-of-retry-why-and-how-do-i-resolve-this) 
 
 ### I am a Googler, how do I file internal bugs?
 
