@@ -35,10 +35,14 @@ This is a rare race condition where your PR was submitted shortly after getting 
 
 ### I am a Googler, I don't want Google Testing to run and how do I manually set Google Testing to pass?
 
-Click on "details" page, and then click on "View more details on Flutter Roll on Borg" to go to the dashboard. 
+1. On your Pull Request, find the failed Google Testing check, and click on "details".
+![Screenshot 2023-09-16 at 10 14 02 PM](https://github.com/flutter/flutter/assets/38773539/b33e0e5f-e082-453d-9a12-8c98b9c25541)
+
+
+2. At the bottom of details page, click on "View more details on Flutter Roll on Borg" and navigate to FRoB dashboard. <br />
 ![Screenshot 2023-09-12 at 5 10 11 PM](https://github.com/flutter/flutter/assets/38773539/9a91f43c-e7ce-46a9-8a19-1407e049cbd7)
 
-Finally, click on the "set Github Status" button to set Google Testing to pass.
+3. Finally, on FRoB dashboard click the "set Github Status" button to set Google Testing to pass.
 
 ![Screenshot 2023-09-12 at 5 13 26 PM](https://github.com/flutter/flutter/assets/38773539/afaac7f9-6528-42b6-9275-e572ff0037ac)
 
