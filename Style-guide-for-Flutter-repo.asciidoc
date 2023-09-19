@@ -3,7 +3,7 @@
 :toclevels: 99
 
 Summary
------
+-------
 
 Optimize for readability. Write detailed documentation.
 Make error messages useful.
