@@ -2,7 +2,7 @@
 :toc-title:
 :toclevels: 99
 
-tl;dr
+Summary
 -----
 
 Optimize for readability. Write detailed documentation.
