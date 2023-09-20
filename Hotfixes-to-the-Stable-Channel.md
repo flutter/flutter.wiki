@@ -27,7 +27,7 @@ INTERNAL NOTE
 ## Flutter 3.13 Changes
 
 ### [3.13.5](https://github.com/flutter/flutter/releases/tag/3.13.5) (September 20, 2023)
-[flutter/134825](https://github.com/flutter/flutter/issues/134825) - Fixes an issue where apps built in profile mode would not install or run on physical iOS 17 devices.
+* [flutter/134825](https://github.com/flutter/flutter/issues/134825) - Fixes an issue where apps built in profile mode would not install or run on physical iOS 17 devices.
 
 ### [3.13.4](https://github.com/flutter/flutter/releases/tag/3.13.4) (September 13, 2023)
 * [dart/53449](https://github.com/dart-lang/sdk/issues/53449) - Fixes a dart2js issue causing a compiler crash when using a typed record pattern outside of the scope of a function body.
