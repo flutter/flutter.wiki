@@ -26,7 +26,7 @@ INTERNAL NOTE
 --> 
 ## Flutter 3.13 Changes
 
-### [3.13.6](https://github.com/flutter/flutter/releases/tag/3.13.5) (September 20, 2023)
+### [3.13.5](https://github.com/flutter/flutter/releases/tag/3.13.5) (September 20, 2023)
 [flutter/134825](https://github.com/flutter/flutter/issues/134825) - Fixes an issue where apps built in profile mode would not install or run on physical iOS 17 devices.
 
 ### [3.13.4](https://github.com/flutter/flutter/releases/tag/3.13.4) (September 13, 2023)
