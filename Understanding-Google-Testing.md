@@ -67,7 +67,7 @@ pull request would be `diff: B -> C`. Now, suppose the latest flutter commit in 
 
 ### **To resolve a merge conflict, there are three ways**:
 
-1. wait for commits in Google codebase to catch up, and then rerun Google Testing.<br />
+#### 1. wait for commits in Google codebase to catch up, and then rerun Google Testing.<br />
 1.1. When to rerun?<br />
 After flutter rolls land in google codebase. If you subscribe to the g/flutter-rolls mailing list, you will get an email when a new flutter roll lands in google codebase. The merge conflict is resolved when a flutter roll lands in google codebase and fills in the commit gap between the base commits.<br /><br />
 1.2 How to rerun?<br />
@@ -75,7 +75,7 @@ You can push an empty commit to rerun Google Testing. For example, `git commit -
 1.3 why the wait?<br />
 As time goes on, more flutter commits roll into Google codebase through flutter rolls. Therefore the commits gap in between google codebase and github is filled, and merge conflict might be resolved. <br />However, if flutter rolls are blocked and lagging with a high latency (you can observe the latency on the frob dashboard), a merge conflict is likely to happen. <br />
 
-2. If you are a Googler, you can override Google testing and manually set it to pass.<br />
+#### 2. If you are a Googler, you can override Google testing and manually set it to pass.<br />
 2.1 how to override?<br />
 https://github.com/flutter/flutter/wiki/Understanding-Google-Testing#i-am-a-googler-i-dont-want-google-testing-to-run-and-how-do-i-manually-set-google-testing-to-pass. <br /><br />
 2.2 when to override?<br />
