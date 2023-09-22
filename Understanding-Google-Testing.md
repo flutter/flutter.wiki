@@ -65,7 +65,7 @@ One of the most common cause of such an error is a merge conflict. A merge confl
 For example, as shown in the picture: suppose your pull request has a base commit of B and a head commit of C, then the content of your
 pull request would be `diff: B -> C`. Now, suppose the latest flutter commit in Google codebase is at commit A. When Google Testing tests the content of your pull request against the internal codebase, we patch the file diff `B->C` to the base commit A. And therefore a merge conflict happens. Since merge conflicts could not be resolved without human intervention, Google Testing would quickly exhaust the max number of retries.
 
-### **To resolve a merge conflict **:
+### **To resolve a merge conflict**:
 
 #### 1. wait for commits in Google codebase to catch up, and then rerun Google Testing.<br />
 1.1. When to rerun?<br />
