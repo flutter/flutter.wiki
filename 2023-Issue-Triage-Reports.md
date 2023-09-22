@@ -1,3 +1,73 @@
+## 2023-09-22
+### Notable issues
+
+No major issues to report for this week 
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 140, closed 33 (23.57%).
+
+In total closed 81 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 27% |
+| Fixed | 37% |
+| Invalid | 20% |
+| Solved | 16% |
+
+Issues closed due to inactivity:  20
+
+Size of backlog: 169
+
+#### Flutter/website
+
+New website issues triaged 4, closed 0 (0%)
+
+In total closed 2 issues during the week
+
+| Reason for closing  |  |
+| -- | -- |
+| fixed | 100.00% |
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 3, closed 1 (33.3%)
+
+1 issue closed during the week
+
+| Reason for closing | | 
+| -- | -- |
+| invalid | 100% |
+
+#### Googleads-mobile-flutter
+
+New GoogleAds Flutter issues triaged 2, closed 1 (50%) 
+
+In total closed 1 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| invalid | 100.00% |
+
+#### Flutterfire
+
+New Flutterfire issues triaged 19, closed 7 (36.84%).
+
+In total closed 19 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 11%
+| fixed | 21% |
+| invalid | 16% |
+| no-response | 26% |
+| solution-provided | 16% | 
+| user issue | 11% |
+
+
 ## 2023-09-15
 ### Notable issues
 
