@@ -1835,6 +1835,9 @@ the features.
 
 ### Import conventions
 
+Under lib/src, for in-folder import use relative import. For cross-folder import,
+import the entire package with absolute import.
+
 When importing the `rendering.dart` library into higher level libraries,
 if you are creating new
 `RenderObject` subclasses, import the entire library. If you are only
