@@ -60,7 +60,7 @@ In total closed 12 issues during the week.
 
 #### FirebaseUI-Flutter
 
-New Flutterfire issues triaged 1, closed 0 (0%).
+New FirebaseUI-Flutter issues triaged 1, closed 0 (0%).
 
 No issue closed during the week
 
