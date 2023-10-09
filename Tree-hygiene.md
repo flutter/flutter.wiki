@@ -285,34 +285,6 @@ revert (roll back) the check-in (even if it isn't yours). Do not attempt to forw
 There is no shame in making mistakes! Reverts happen all the time and are a normal part of engineering.
 
 
-### How to revert a patch
-
-To revert a patch:
-
-1. Navigate to the closed pull request that contains the changes we need to revert and click the revert button.
-   ![](https://user-images.githubusercontent.com/32242716/196801450-3cd11c84-3a63-4b9a-ac52-4506acfba391.png)
-
-2. Make sure your revert PR description says why the original PR is being reverted.
-
-3. Add the `revert` label to the PR.
-   Add the `warning: land on red to fix tree breakage` label if reverting this PR will solve the problem
-   that closed the tree (i.e. if the PR had post-submit breakage and the revert will fix it).
-   (Skip this step for repositories that don't have these labels defined.)
-
-4. Click the "Create pull request" button.
-
-5. Find somebody to review the PR. The `#tree-status` channel on our Discord server (see [[Chat]]) is a good place
-   to find someone who can review the PR. They need only confirm that this is a direct revert of the previous PR.
-
-6. If the commit you are reverting is the very latest commit on the tree, then you do not need to wait for precommit
-   tests before landing it (since by definition you are bringing the tree back to a known configuration). Just land
-   the revert as soon as you have a review. Otherwise, add the `autosubmit` label once the PR is reviewed.
-
-7. Tell the person whose patch you reverted that you reverted their patch, and leave a comment on the PR that you reverted.
-
-8. Reopen any issues that were closed when the original PR landed.
-
-
 ### Avoid "Revert "Revert "Revert "Revert "Fix foo"""" commit messages
 
 Please limit yourself to one "Revert" per commit message, otherwise we won't
