@@ -26,6 +26,9 @@ INTERNAL NOTE
 --> 
 ## Flutter 3.13 Changes
 
+### [3.13.7](https://github.com/flutter/flutter/releases/tag/3.13.7) (October 11, 2023)
+* [flutter/135442](https://github.com/flutter/flutter/issues/135442) - Fix Xcode 15 launch failure with iOS 17
+
 ### [3.13.6](https://github.com/flutter/flutter/releases/tag/3.13.6) (September 27, 2023)
 * [flutter/133013](https://github.com/flutter/flutter/issues/133013) - [Impeller] Fix issues with PNG decompression
 * [flutter/132838](https://github.com/flutter/flutter/issues/132838)  - Fix clip Imagefilter.blur on iOS
