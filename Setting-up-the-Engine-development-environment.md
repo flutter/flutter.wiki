@@ -88,7 +88,7 @@ Run the following steps to set up your environment:
    - `cd src/flutter` (This was created in your `engine` directory
    by `gclient sync`.)
    - `git remote add upstream git@github.com:flutter/engine.git` (So
-   that you fetch from the master `flutter/engine` repository, not
+   that you fetch from the main `flutter/engine` repository, not
    your clone, when running `git fetch` et al.)
    - `git remote rm origin` (Remove the old `origin` so we can replace it.)
    - `git remote add origin git@github.com:<your github id>/engine.git`
