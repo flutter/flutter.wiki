@@ -26,6 +26,16 @@ INTERNAL NOTE
 --> 
 ## Flutter 3.13 Changes
 
+### [3.13.8](https://github.com/flutter/flutter/releases/tag/3.13.8) (October 18, 2023)
+* [dart/53747](https://github.com/dart-lang/sdk/issues/53747) -  Fixes a visual issue in the Dart VM preventing users from seeing variable values when debugging.
+* [flutter/136371](https://github.com/flutter/flutter/issues/136371) - [iOS] Fixes rendering issues when using advanced blends under transformations in iOS applications.
+* [flutter/136372 ](https://github.com/flutter/flutter/issues/136372) - [iOS] Fixes rendering issues when using drawPoints in save layers in iOS applications.
+* [flutter/136373](https://github.com/flutter/flutter/issues/136373) - [iOS] Fixes rendering issues when using image filters in iOS applications.
+* [flutter/136552](https://github.com/flutter/flutter/issues/136552) - [iOS] Fixes issues with voice over when visiting a PlatformView in iOS applications.
+* [flutter/136654](https://github.com/flutter/flutter/issues/136654) - [Android] Fixes rendering issues when using PlatformViews in Android applications on high refresh rate phones.
+* [flutter/136388](https://github.com/flutter/flutter/issues/136388) - [Android] Clarify error output when users use flutter create on Android applications when Java versions are incompatible. 
+* [flutter/136680](https://github.com/flutter/flutter/issues/136680) - [Windows] Clarify error output when attempting to run/build a Flutter app on Windows when the Flutter SDK is installed on a different drive.
+
 ### [3.13.7](https://github.com/flutter/flutter/releases/tag/3.13.7) (October 11, 2023)
 * [flutter/135442](https://github.com/flutter/flutter/issues/135442) - Fix Xcode 15 launch failure with iOS 17
 
