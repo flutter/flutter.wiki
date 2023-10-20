@@ -53,6 +53,7 @@ In total closed 25 issues during the week.
 | Reason for closing  |  |
 | -- | -- |
 | fixed | 16.00% |
+| Duplicate  | 24.00% |
 | user | 12.00% |
 | invalid | 8.00% |
 | no-response | 28.00% |
