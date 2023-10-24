@@ -25,6 +25,7 @@ If you intend to contribute to Flutter, welcome! You are encouraged to start wit
 * [Flaky tests](https://github.com/flutter/flutter/wiki/Issue-hygiene#flaky-tests)
 * [[flutter.dev is down|In case of emergency]]
 * [Issue prioritization](https://github.com/flutter/flutter/wiki/Issue-hygiene#priorities)
+* [Labels](https://github.com/flutter/flutter/wiki/Issue-hygiene#labels)
 * [Milestones](https://github.com/flutter/flutter/wiki/Issue-hygiene#milestones)
 * [Plugin compatibility policy](https://github.com/flutter/flutter/wiki/Style-guide-for-Flutter-repo#plugin-compatibility)
 * [Reviewing code](https://github.com/flutter/flutter/wiki/Tree-hygiene#how-to-review-code)
