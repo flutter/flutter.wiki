@@ -129,6 +129,78 @@ Flutter infrastructure provides multiple functionality through self-service serv
    <td>Flutter Github Wiki page under the “Android Development” Section.
    </td>
   </tr>
+  <tr>
+   <td>Rerun GitHub presubmit test using command line
+   </td>
+   <td>Run presubmit tasks using `reset-try-task` end point and gcloud CLI.
+   </td>
+   <td> Googlers
+   </td>
+   <td><a href="https://g3doc.corp.google.com/company/teams/flutter/go/flutter-luci-playbook#manually-trigger-try-pre-submit-builds">Link</a>
+   </td>
+   <td>Source code is available <a href="https://github.com/flutter/cocoon/blob/main/app_dart/lib/src/request_handlers/reset_try_task.dart">here</a>
+   </td>
+  </tr>
+  <tr>
+   <td>Rerun postsubmit test from Flutter build dashboard
+   </td>
+   <td>Re-run presubmit tasks from the go/flutter-dashboard.
+   </td>
+   <td> Googlers
+   </td>
+   <td><a href="https://screenshot.googleplex.com/3CgvqjbPEuoLzXs">Link</a>
+   </td>
+   <td>Source code is available <a href="https://g3doc.corp.google.com/company/teams/flutter/go/flutter-dashboard">go/flutter-dashboard</a>
+   </td>
+  </tr>
+  <tr>
+   <td>Run a test multiple times in parallel via LED
+   </td>
+   <td>Run a shard test against a pull request to validate changes/fixes in parallel.
+   </td>
+   <td> Googlers
+   </td>
+   <td><a href="https://g3doc.corp.google.com/company/teams/flutter/infrastructure/playbook.md?cl=head#run-a-shard-multiple-times-in-parallel-via-led">Link</a>
+   </td>
+   <td>N/A
+   </td>
+  </tr>
+  <tr>
+   <td>Create a CIPD package
+   </td>
+   <td>Getting access to write cipd packages and create/upload packages in flutter CIPD namespaces.
+   </td>
+   <td> Flutter contributors
+   </td>
+   <td><a href="https://github.com/flutter/cocoon/tree/main/cipd_packages">Link</a>
+   </td>
+   <td>Flutter public CIPD namespace: <a href="https://chrome-infra-packages.appspot.com/p/flutter">flutter</a>
+   </td>
+  </tr>
+  <tr>
+   <td>Request write access to non-prod GCP projects
+   </td>
+   <td>
+   </td>
+   <td> Googlers
+   </td>
+   <td><a href="https://g3doc.corp.google.com/company/teams/flutter/go/flutter-aod#available-groups">Link</a>
+   </td>
+   <td>N/A
+   </td>
+  </tr>
+  <tr>
+   <td>View Infra SLO metrics
+   </td>
+   <td>DataSite with links to a collection of Engineering Productivity dashboards including infrastructure, release and rolls.
+   </td>
+   <td> Googlers
+   </td>
+   <td><a href="https://data.corp.google.com/sites/dash_infra_metrics_datasite/infra_slo_metrics/">Link</a>
+   </td>
+   <td>N/A
+   </td>
+  </tr>
 </table>
 
 
