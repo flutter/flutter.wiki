@@ -220,9 +220,7 @@ As a reviewer, you are the last line of defense.
 0. Did the author sign the CLA? If not, ask them to do so and don't look at the code.
 1. Take a step back. What problem is the PR trying to solve? Is it a real problem?
 2. What other solutions could we consider? What could we do to make this even better?
-3. Is it the best API? See our [philosophy](https://github.com/flutter/flutter/wiki/Style-guide-for-Flutter-repo#philosophy) section. Look for state duplication, synchronous slow work, complecting, global state,
-overly-specific APIs, API cliffs and API oceans, API design in a vacuum (without a customer). If these terms
-don't make sense, read the style guide again. :-)
+3. Is it the best API? See our [philosophy](https://github.com/flutter/flutter/wiki/Style-guide-for-Flutter-repo#philosophy) section. Look for state duplication, synchronous slow work, complecting, global state, overly-specific APIs, API cliffs and API oceans, API design in a vacuum (without a customer). If these terms don't make sense, read the style guide again. :-)
 4. Is it the best implementation? Again, see our [style guide](https://github.com/flutter/flutter/wiki/Style-guide-for-Flutter-repo#coding-patterns-and-catching-bugs-early), in particular its section on good coding patterns. Are there hacks? Are we taking on more technical debt? Think of ways in which the code could break.
 5. Is it testable? Is it tested? **All code must be tested.** Are there asserts? Encourage liberal use of assertions.
 6. Look for mistakes in indenting the code and other trivial formatting problems.
@@ -242,7 +240,7 @@ review a patch, you are sharing the responsibility for the patch with
 its author. You should only give an LGTM if you would feel confident
 answering questions about the code.
 
-In general, reviewers should favor approving a PR once it is in a state where it definitely improves the overall code health of the system being worked on, even if the PR isn't perfect.
+In general, reviewers should favor approving a PR once it is in a state where it definitely improves the overall code health of the system being worked on, even if the PR isn't perfect. Reviewers should also provide positive feedback throughout the process, to offset the impact of the stream of critiques that is code review.
 
 Reviewers should always feel free to leave comments expressing that something could be better, but if it's not very important, prefix it with something like "Shouldn't block this PR but: " to let the author know that it's just a point of polish that they could choose to ignore in the current PR (these should be documented in TODO comments with a tracking issue).
 
@@ -259,6 +257,8 @@ When commenting on a PR, keep in mind the following mantra:
 * Provide next steps. Set expectations.
 
 It's better to close a PR than to leave it in limbo.
+
+_See also: [How to review a Flutter PR](https://docs.google.com/presentation/d/1apKVLEAEqxINby49JhLWSLI-CMH0nxCcnrf90nW4cts/edit?usp=sharing) presentation_
 
 ### What (to do when the patch is abandoned)
 
