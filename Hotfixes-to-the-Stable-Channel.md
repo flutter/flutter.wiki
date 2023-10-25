@@ -27,7 +27,7 @@ INTERNAL NOTE
 ## Flutter 3.13 Changes
 
 ### [3.13.9](https://github.com/flutter/flutter/releases/tag/3.13.9) (October 25, 2023)
-* [dart/53784](https://github.com/dart-lang/sdk/issues/53784) - [dart2js] Fixes compatiblity with Node.js 21
+* [dart/53784](https://github.com/dart-lang/sdk/issues/53784) - [dart2js] Fixes compatibility with Node.js 21
 
 ### [3.13.8](https://github.com/flutter/flutter/releases/tag/3.13.8) (October 18, 2023)
 * [dart/53747](https://github.com/dart-lang/sdk/issues/53747) -  Fixes a visual issue in the Dart VM preventing users from seeing variable values when debugging.
