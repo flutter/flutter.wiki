@@ -1,6 +1,6 @@
 ## Flutter Self Service Index
 
-Flutter infrastructure provides multiple functionality through self-service services. Most of these services are available to any member of the Flutter GitHub organization.
+Flutter provides multiple functionality through self-service services. Most of these services are available to any member of the Flutter GitHub organization.
 
 
 ### Audiences
