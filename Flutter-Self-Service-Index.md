@@ -222,7 +222,7 @@ Flutter provides multiple functionality through self-service services. Most of t
    </td>
   </tr>
   <tr>
-   <td>Requesting 1P cherry picks
+   <td>Request 1P cherry picks
    </td>
    <td>Request approvals for cherry picks to release candidate branches
    </td>
