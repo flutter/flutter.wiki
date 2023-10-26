@@ -178,18 +178,6 @@ Flutter infrastructure provides multiple functionality through self-service serv
    </td>
   </tr>
   <tr>
-   <td>Request write access to non-prod GCP projects
-   </td>
-   <td>
-   </td>
-   <td> Googlers
-   </td>
-   <td><a href="https://g3doc.corp.google.com/company/teams/flutter/go/flutter-aod#available-groups">Link</a>
-   </td>
-   <td>N/A
-   </td>
-  </tr>
-  <tr>
    <td>View Infra SLO metrics
    </td>
    <td>DataSite with links to a collection of Engineering Productivity dashboards including infrastructure, release and rolls.
@@ -231,6 +219,18 @@ Flutter infrastructure provides multiple functionality through self-service serv
    <td><a href="https://github.com/flutter/engine/security/code-scanning">Link</a>
    </td>
    <td><a href="https://github.com/flutter/engine/security">Engine github security tab</a>.
+   </td>
+  </tr>
+  <tr>
+   <td>Request write access to non-prod GCP projects
+   </td>
+   <td>
+   </td>
+   <td> Googlers
+   </td>
+   <td><a href="https://g3doc.corp.google.com/company/teams/flutter/go/flutter-aod#available-groups">Link</a>
+   </td>
+   <td>N/A
    </td>
   </tr>
 </table>
