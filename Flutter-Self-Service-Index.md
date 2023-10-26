@@ -168,7 +168,7 @@ Flutter provides multiple functionality through self-service services. Most of t
   <tr>
    <td>Create a CIPD package
    </td>
-   <td>Getting access to write cipd packages and create/upload packages in flutter CIPD namespaces.
+   <td>Create and add the package build scripts to cocoon to enable auto building and uploading to flutter CIPD namespaces.
    </td>
    <td> Flutter contributors
    </td>
