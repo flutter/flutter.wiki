@@ -295,7 +295,7 @@ Flutter provides multiple functionality through self-service services. Most of t
    </td>
    <td> Googlers
    </td>
-   <td><a href="https://g3doc.corp.google.com/company/teams/flutter/go/flutter-aod#available-groups">Link</a>
+   <td><a href="https://g3doc.corp.google.com/company/teams/flutter/security/gcp_security/aod_roles_for_dash_projects.md?cl=head#available-groups">Link</a>
    </td>
    <td>N/A
    </td>
