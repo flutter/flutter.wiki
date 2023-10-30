@@ -221,11 +221,11 @@ For example, in `src/.vscode/settings.json`:
 
 ```json
 {
-  "clangd.path": "/Users/{{NAME}}/Developer/engine/src/buildtools/mac-arm64/clang/bin/clangd",
+  "clangd.path": "buildtools/mac-arm64/clang/bin/clangd",
   "clangd.arguments": [
-    "--compile-commands-dir=/Users/{{NAME}}/Developer/engine/src/out/host_debug_unopt_arm64"
+    "--compile-commands-dir=out/host_debug_unopt_arm64"
   ],
-  "clang-format.executable": "/Users/{{NAME}}/Developer/engine/src/buildtools/mac-arm64/clang/bin/clang-format"
+  "clang-format.executable": "buildtools/mac-arm64/clang/bin/clang-format"
 }
 ```
 
