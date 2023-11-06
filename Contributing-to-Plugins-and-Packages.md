@@ -202,17 +202,19 @@ We are investigating ways to streamline this, but currently the process for a mu
     $ dart run script/tool/bin/flutter_plugin_tools.dart make-deps-path-based --target-dependencies=video_player_platform_interface,video_player_android
     ```
 
-1. Upload that PR and get it reviewed and into a state where the only test failure is the one complaining that you can't publish a package that has dependency overrides.
+1. Upload that PR and get it into a state where the only test failure is the one complaining that you can't publish a package that has dependency overrides, then go through the normal process of getting reviews and approvals.
     * The overall review is completed first to prevent situations where part of the overall change (usually a platform interface change) lands but the rest is never landed, or where the review of the changes in a higher-level part of the change (the app-facing and/or implementation packages) identifies issues in the lower-level parts.
 
-1. Create a new PR that has only the platform interface package changes from the PR above, and ask the reviewers of the main package to review that.
+1. **Once the combined PR is approved**, create a new PR that has only the platform interface package changes from the PR above, and ask the reviewers of the main package to review that.
+    * This review is generally trivial (unless the CI finds an issue that wasn't noticed in the main PR) since it's a subset of the PR that was already reviewed.
 
-1. Once it has been reviewed (which should be trivial given the review above), landed, and published, update the initial PR to:
+1. Once it has been reviewed, landed, and published, update the initial PR to:
     * remove the changes that are part of the other PR,
     * replace the dependency overrides on the platform interface package with a dependency on the published version, and
     * merge in (or rebase to) the latest version of `master`.
 
 1. If there are any dependency overrides remaining, repeat the previous two steps with those packages. There should never be interdependencies between platform implementation packages, so all implementations should be able to be handled in a single new PR.
+    * If new functionality is being added to the API surface of the app-facing package, be sure to update the version constraints of the implementation packages in its `pubspec.yaml`. Even though it's possible to compile with only the interface package's constraint updated, we don't want clients of the package who update without using `pub upgrade` to have surprising failures (e.g., `UnimplementedError`s) when using the new functionality due to not having the updated platform packages that implement the new feature.
 
 1. Once there are no dependency overrides, ask the reviewer to land the main PR.
 
