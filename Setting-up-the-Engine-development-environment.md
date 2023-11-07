@@ -261,7 +261,7 @@ To set up:
 
 ### Using VSCode as an IDE for the Android Embedding [Java]
 
-1. Install the extensions vscjava.vscode-java-pack and vscjava.vscode-java-dependency. 
+1. Install the extensions vscjava.vscode-java-pack (Extension Pack for Java) and vscjava.vscode-java-dependency (Project Manager for Java). 
 
 1. Right click on the `shell/platform/android` folder in the engine source and click on `Add Folder to Java Source Path`. This creates an anonymous workspace and turns those files from ["syntax mode"](https://code.visualstudio.com/docs/java/java-project#_syntax-mode) to "compile mode". At this point, you should see a lot of errors since none of the external imports are found. 
 
