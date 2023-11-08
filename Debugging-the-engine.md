@@ -22,14 +22,8 @@ to run an app with the local engine where `XXXX` should be replaced with the ver
 > which may be slower. See [Developing with Flutter on Apple Silicon](https://github.com/flutter/flutter/wiki/Developing-with-Flutter-on-Apple-Silicon)
 > for more information.
 
-<!-- TODO(matanl): https://github.com/flutter/flutter/issues/132245, update this. -->
 
 It is important to always have a `host_XXXX` version of the engine built when using a local engine since Flutter uses the host build's version of Dart.
-
-> ⚠️ **WARNING**: As of [#132245](https://github.com/flutter/flutter/issues/132245), `--local-engine-host` will be mandatory.
->
-> If you're currently relying on the host engine being implicitly defined, you will need to update your workflow to explicitly specify the host engine.
-> For example, if you're currently running `flutter run --local-engine=android_debug_unopt`, you will need to run `flutter run --local-engine=android_debug_unopt --local-engine-host=host_debug_unopt` instead.
 
 ### Using Visual Studio Code
 
