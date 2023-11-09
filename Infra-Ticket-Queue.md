@@ -36,7 +36,7 @@ The ticket queue should only be used for issues that fall into the following cat
 Below are instructions for infra oncall on how to process the ticket queue. It describes the processes that oncall should follow, along with useful tips and tricks. If you are on call and see a problem or omission on this page, please change it!
 
 ## Triaging
-SLO: A ticket in the queue will be triaged within 4 business hours.
+SLO: A ticket in the queue will be triaged within 4 business hours provided it is opened during regularly kept office hours. Otherwise it will be triaged the following business day.
 
 In the beginning of a week, an oncall should sweep [10 new infra issues](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+-project%3Aflutter%2Fflutter%2F171+label%3A%22team%3A+infra%22+sort%3Aupdated) in case they ought to be put into the infra ticket queue. This is needed for people to get familiar with this process.
 
