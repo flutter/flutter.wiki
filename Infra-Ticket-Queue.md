@@ -1,6 +1,6 @@
 # Quick Links
 *   [Ticket queue kanban board](https://github.com/orgs/flutter/projects/81)
-*   [Build and performance dashboards](https://flutter-dashboard.appspot.com/)
+*   [Build dashboards](https://flutter-dashboard.appspot.com/)
 *   [Current on-call](https://rotations.corp.google.com/rotation/5729708174999552) (Google internal link)
 
 # Background
@@ -17,14 +17,14 @@ IMPORTANT: Whenever you have a request for the infra team, please file a ticket 
 When in doubt, ask on the `#hackers-infra` channel in [[Chat]].
 
 # How to File a Ticket as an Infra Customer
-1. Open a [new infra issue](https://github.com/flutter/flutter/issues/new?assignees=&labels=team%3A+infra&template=6_infrastructure.md&title=). (That template summarizes the information on this page.)
+1. Open a [new infra issue](https://github.com/flutter/flutter/issues/new?assignees=&labels=team-infra&projects=&template=6_infrastructure.yml). (That template summarizes the information on this page.)
 2. Add a descriptive **title**. A message like "Add a LUCI builder for linux web engine" or "Debug gallery startup" is much more helpful than "quick request" or "test doesn't work?".
 3. Clearly describe the issue or request in the description field. For example, if a ticket is requesting running several commands on the bots, the ticket should explain why, what commands are needed, on which bots and how to verify the results.
-4. Add the `team: infra` label and the `P0` label.
+4. Skip the priority label which infra on-call will add after triaging.
 5. **Add the project "Infra Ticket Queue".** This is the step that is important to get it into the queue!
-6. Click the **create** button. No need to set an **assignee**; infra on-call will handle all new tickets.
+6. Click the **Submit new issue** button. No need to set an **assignee**; infra on-call will handle all new tickets.
 
-The ticket queue should only be used for issues that fall into the following categories, which should be very rare:
+Please note that **the ticket queue is meant for high priority P0 and P1 issues** and should not be used to file low priority issues like feature requests or minor bugs. We have another separate weekly triage meeting that will look through ALL of the open infra issues. The ticket queue should only be used for issues that fall into the following categories, which should be very rare:
 
   * Build break or regression.
   * Critical work is blocked without a workaround.
@@ -37,8 +37,6 @@ Below are instructions for infra on-call on how to process the ticket queue. It 
 
 ## Triaging
 SLO: A ticket in the queue will be triaged within 4 business hours provided it is opened during regularly kept office hours (9 a.m. to 5 p.m. PST). Otherwise it will be triaged the following business day.
-
-Please note that **the ticket queue is meant for high priority P0 and P1 issues** and should not be used to file low priority issues like feature requests or minor bugs. We have another separate weekly triage meeting that will look through ALL of the open infra issues.
 
 The issue priorities can be found [here](https://github.com/flutter/flutter/wiki/Issue-hygiene#priorities). Issues that are **not P0 or P1** will still be seen (during the infra weekly triage meeting) but do not belong on the ticket queue.
 
@@ -63,7 +61,7 @@ From the top of the priority queue down, on-call makes sure that someone is work
 2. Start working on the ticket
     *   Set the status to "in progress", typically by dragging its card to the **In progress** column.
     *   Add a comment, if you think it helps.
-3. Tickets should be updated once every hour or so, since many people may be blocked and will be waiting for updates.
+3. P0 issue should be updated daily and P1 issue should be updated weekly, since many people may be blocked and will be waiting for updates. 
 4. Update the ticket's workflow state when you reach a stopping point
     *   If it's closed, move it to **Done**.
     *   If it's blocked on something else, make it clear in the comments.
