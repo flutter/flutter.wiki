@@ -38,15 +38,18 @@ Below are instructions for infra oncall on how to process the ticket queue. It d
 ## Triaging
 SLO: A ticket in the queue will be triaged within 4 business hours provided it is opened during regularly kept office hours (9 a.m. to 5 p.m. PST). Otherwise it will be triaged the following business day.
 
-In the beginning of a week, an oncall should sweep [10 new infra issues](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+-project%3Aflutter%2Fflutter%2F171+label%3A%22team%3A+infra%22+sort%3Aupdated) in case they ought to be put into the infra ticket queue. This is needed for people to get familiar with this process.
+Please note that **the ticket queue is meant for high priority P0 and P1 issues** and should not be used to file low priority issues like feature requests or minor bugs. We have another separate weekly triage meeting that will look through ALL of the open infra issues.
 
-New, untriaged tickets will be in the **New** column on [the project board](https://github.com/flutter/flutter/projects/171).
+The issue priorities can be found [here](https://github.com/flutter/flutter/wiki/Issue-hygiene#priorities). Issues that are **not P0 or P1** will still be seen (during the infra weekly triage meeting) but do not belong on the ticket queue.
+
+New, un-triaged tickets will be in the **New** column in [the ticket queue](https://github.com/orgs/flutter/projects/81/views/1).
 
 When a new ticket comes in, an oncall should:
-1. Duplicate or close the ticket immediately if appropriate.
-2. Move it out of the ticket queue (and remove the `P0` label) if it's actually a feature request, or bug report that will require more than 8 business hours, or something else that is not time-sensitive (see the criteria above).
-3. Check the issue summary and description. If the summary isn't clear, clarify it.
+1. Double check to see if the issue is a duplicate and close with a reference to the existing open issue.
+2. Check the issue summary and description. If the summary isn't clear, clarify it.
+3. Validate that the priority of the issue is accurate.
 4. Move triaged issues to the **Triaged** column.
+5. Assign the issue to the correct team member.
 
 This is meant to be quick and mechanical, and doesn't require a lot of thought. Even if you don't have time to take any immediate action, it's helpful to keep the new column empty. Your marking it triaged also lets the ticket creator know that someone has seen it.
 
