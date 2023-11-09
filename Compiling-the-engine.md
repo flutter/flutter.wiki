@@ -55,7 +55,6 @@ Run the following steps, from the `src` directory created in [Setting up the Eng
     * `./flutter/tools/gn --android --android-cpu x86 --unoptimized` for x86 emulators.
     * `./flutter/tools/gn --android --android-cpu x64 --unoptimized` for x64 emulators.
     * `./flutter/tools/gn --unoptimized` for host-side executables, needed to compile the code.
-      * On macOS hosts, add the `--xcode-symlinks` argument when using Goma.
       * On Apple Silicon ("M" chips), add `--mac-cpu arm64` to avoid using emulation.
 
 > 💡 **TIP**: When developing on a Mac with ARM (M CPU), prefer `host_debug_unopt_arm64`.
@@ -63,6 +62,8 @@ Run the following steps, from the `src` directory created in [Setting up the Eng
 > You can continue to use `host_debug_unopt` (required for Intel Macs), but the engine will be run under Rosetta
 > which may be slower. See [Developing with Flutter on Apple Silicon](https://github.com/flutter/flutter/wiki/Developing-with-Flutter-on-Apple-Silicon)
 > for more information.
+
+    * On macOS hosts, add the `--xcode-symlinks` argument to all commands when using Goma.
 
 4. Build your executables
     * `ninja -C out/android_debug_unopt` for device-side executables.
