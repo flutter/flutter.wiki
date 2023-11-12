@@ -360,6 +360,9 @@ is identified, check if it's an expected trade-off. If so, remove the `P0` label
 if there's any way to mitigate the regression. If not, revert the leaf commit in the source repo
 and let the auto-roller apply that revert. Once the revert is rolled into Flutter, close the issue.
 
+## Handling interdependent/multi-repo changes
+
+If you're working on a feature that requires changes in both the [framework](https://github.com/flutter/flutter) and [engine](https://github.com/flutter/flutter) repos, you'll need to make 2 separate PRs. In such situation CI on the framework PR may fail because it depends on engine code that is not (yet) on engine repo's main branch. In such situation, you need to land the changes in the engine first, wait for them to roll into the framework's main branch, and then rebase your framework PR.
 
 ## Handling breaking changes
 
