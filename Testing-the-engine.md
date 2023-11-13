@@ -30,7 +30,12 @@ testing/run_tests.py --type=engine
 ```
 
 from the `flutter` directory, after building the engine variant to test
-(by default `host_debug_unopt`).
+(by default `host_debug_unopt`). To use a different variant (e.g. if you use
+an Apple Silicon Mac), run:
+
+```
+testing/run_tests.py --type=engine --variant=host_debug_unopt_arm64
+```
 
 Behind the scenes, those tests in the same directory are built together as a
 testonly executable when you build the engine variant. The `run_tests.py` script
