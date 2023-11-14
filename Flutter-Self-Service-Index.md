@@ -300,6 +300,18 @@ Flutter provides multiple functionality through self-service services. Most of t
    <td>N/A
    </td>
   </tr>
+  <tr>
+   <td>Rolling non-auto-updating 3p mirrored deps
+   </td>
+   <td>Dependencies on mirrors that do not automatically roll changes from their upstream might need to be manually rolled
+   </td>
+   <td> Googlers
+   </td>
+   <td><a href="https://g3doc.corp.google.com/company/teams/flutter/security/third_party_deps/index.md?cl=head#rolling-mirrored-dependencies">Link</a>
+   </td>
+   <td>N/A
+   </td>
+  </tr>
 </table>
 
 
