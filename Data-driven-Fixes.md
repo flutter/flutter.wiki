@@ -228,6 +228,7 @@ The `kind` key is required. The value of the `kind` key is a string indicating t
 - [rename](#rename)
 - [renameParameter](#renameParameter)
 - [changeParameterType](#changeParameterType)
+- [replacedBy](#replacedBy)
 
 Individual kinds of changes are described in the section below, titled by the kind.
 
