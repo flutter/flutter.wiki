@@ -47,8 +47,16 @@ runs them, run `dart dev/bots/test.dart` and `dart --enable-asserts dev/bots/ana
 
 If you've built your own flutter engine (see [[Setting up the Engine development environment]]), you
 can pass `--local-engine` to change what flutter shell `flutter test` uses. For example,
-if you built an engine in the `out/host_debug_unopt` directory, you can pass
-`--local-engine=host_debug_unopt --local-engine-host=host_debug_unopt` to run the tests in that engine.
+if you built an engine in the `out/host_debug_unopt` directory, you can use:
+
+```
+flutter test \
+  --local-engine=host_debug_unopt \
+  --local-engine-host=host_debug_unopt
+```
+
+to run the tests in the locally built engine. Note that in this case you need to specify `host_debug_unopt`
+as both arguments.
 
 To learn how to see how well tested the codebase is, see [[Test coverage for package:flutter]].
 
