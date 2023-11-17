@@ -1,3 +1,69 @@
+## 2023-11-17
+### Notable issues
+
+Share button in textfield menu crashes app on iPad [#138550](https://github.com/flutter/flutter/issues/138550)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 119, closed 35 (29.41%).
+
+In total closed 68 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 20.59% |
+| Fixed | 27.94% |
+| Invalid | 33.82% |
+| Solved | 17.65% |
+
+Issues closed due to inactivity:  19
+
+Size of backlog: 110
+
+#### Flutter/website
+
+New website issues triaged 5, closed 1 (20.00%)
+
+In total closed 2 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| invalid  | 50% |
+| fixed | 50% |
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 2, closed 0 (0%)
+
+No issue closed during the week.
+
+#### Flutterfire
+
+New Flutterfire issues triaged 18, closed 3 (16.67%).
+
+In total closed 7 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| fixed | 14.29% |
+| duplicate  | 15.38% |
+| solution-provided | 14.29% |
+| user | 28.57% |
+
+#### FirebaseUI-Flutter
+
+New FirebaseUI-Flutter issues triaged 2, closed 0 (0%).
+
+In total closed 3 issues during the week
+
+| Reason for closing | | 
+| -- | -- | 
+| user | 50.00% |
+| solution-provided | 50.00% |
+
+
 ## 2023-11-10
 ### Notable issues
 
