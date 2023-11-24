@@ -1,3 +1,65 @@
+## 2023-11-24
+### Notable issues
+
+Overscroll effect isn’t rendered properly when scrolling with backdrop filter blur on 3.16 [138940](https://github.com/flutter/flutter/issues/138940)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 142, closed 38 (26.76%).
+
+In total closed 68 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 25.00% |
+| Fixed | 30.88% |
+| Invalid | 26.47% |
+| Solved | 17.65% |
+
+Issues closed due to inactivity:  33
+
+Size of backlog: 101
+
+#### Flutter/website
+
+New website issues triaged 7, closed 3 (42.86%)
+
+In total closed 4 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| invalid  | 75.00% |
+| fixed | 25.00% |
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 2, closed 0 (0%)
+
+No issue closed during the week.
+
+#### Flutterfire
+
+New Flutterfire issues triaged 21, closed 3 (14.29%).
+
+In total closed 7 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| fixed | 28.57% |
+| duplicate  | 14.29% |
+| solution-provided | 28.57% |
+| user | 14.29% |
+| invalid | 14.29% |
+
+#### FirebaseUI-Flutter
+
+New FirebaseUI-Flutter issues triaged 1, closed 0 (0%).
+
+No issue closed during the week.
+
+
 ## 2023-11-17
 ### Notable issues
 
