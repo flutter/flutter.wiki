@@ -27,8 +27,11 @@ INTERNAL NOTE
 
 ## Flutter 3.16 Changes
 
-### [3.16.1](https://github.com/flutter/flutter/releases/tag/3.16.1) (November 27, 2023)
+### [3.16.2](https://github.com/flutter/flutter/releases/tag/3.16.2) (November 30, 2023)
+* [flutter/138535](https://github.com/flutter/flutter/issues/138535) - Fixes android execution failed for task ':app:mergeDebugNativeLibs'.
+* [engine/138598](https://github.com/flutter/flutter/issues/138598) - Fixes SVG rendering issue on IOS.
 
+### [3.16.1](https://github.com/flutter/flutter/releases/tag/3.16.1) (November 27, 2023)
 * [flutter/138030](https://github.com/flutter/flutter/issues/138030) - Fixes file deletion crash which can occur during iOS archive.
 * [flutter/134716](https://github.com/flutter/flutter/issues/134716) - Fix iOS 17 keyboard freeze when switching languages
 * [flutter/138180](https://github.com/flutter/flutter/issues/138180) - Prevents a crash in flutter doctor for macOS users who have an IntelliJ or Android Studio installation with a missing CFBundleIdentifier in its plist.
