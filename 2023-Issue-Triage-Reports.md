@@ -1,3 +1,79 @@
+## 2023-12-01
+### Notable issues
+
+- Specifying filter quality for `Transform.scale()` clips the child content on web [#139028](https://github.com/flutter/flutter/issues/139028)
+- [Impeller] ImageFiltered flickers when widget is rendered on top [#139294](https://github.com/flutter/flutter/issues/139294)
+- Nested MenuAnchors throw ‘A TextEditingController was used after being disposed’ when MenuItem is selected [#139266](https://github.com/flutter/flutter/issues/139266)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 156, closed 20 (12.82%).
+
+In total closed 75 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 24% |
+| Fixed | 44% |
+| Invalid | 15% |
+| Solved | 17% |
+
+Issues closed due to inactivity: 26
+
+Size of backlog: 111
+
+#### Flutter/website
+
+New website issues triaged 5, closed 1 (20%)
+
+In total closed 5 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate  | 20% |
+| fixed | 80% |
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 1, closed 1 (100%)
+
+In total closed 1 issue during the week.
+
+| Reason for closing | | 
+| -- | -- | 
+| fixed | 100% |
+
+
+#### Flutterfire
+
+New Flutterfire issues triaged 15, closed 4 (26.67%).
+
+In total closed 34 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| fixed | 41.18% |
+| duplicate  | 8.82% |
+| invalid | 8.82% |
+| no-response | 20.59% |
+| solution-provided | 17.65% |
+| user issue | 2.94% |
+
+#### FirebaseUI-Flutter
+
+New FirebaseUI-Flutter issues triaged 2, closed 0 (0%).
+
+In total closed 3 issue during the week
+
+| Reason for closing | | 
+| -- | -- | 
+| fixed | 33.3% |
+| no-response | 33.3% |
+| solution-provided | 33.3% |
+
+
 ## 2023-11-24
 ### Notable issues
 
