@@ -1,6 +1,6 @@
 ## tl;dr
 
-- Regressions should be reverted first and questions asked later. Bringing the tree to green is higher priority.
+- Regressions should be [reverted first](https://github.com/flutter/flutter/wiki/Landing-Changes-With-Autosubmit) and questions asked later. Bringing the tree to green is higher priority.
 - A breaking change is one that breaks the tests in the flutter/tests repo, and those need a migration guide.
 - Expect that a new patch will be reviewed within two weeks, unless it is fixing a P0 bug in which case it should be reviewed the same day. If it has not been reviewed in that timeframe, reach out on [[Chat]]. Remember that reviewers are human beings with additional professional and personal responsibilities.
 
@@ -283,6 +283,8 @@ If a check-in has caused a regression on the main branch (sometimes "master") fo
 revert (roll back) the check-in (even if it isn't yours). Do not attempt to forward-fix post-submit test failures.
 
 There is no shame in making mistakes! Reverts happen all the time and are a normal part of engineering.
+
+To revert a PR, just add the `revert` label to it. _For more details, see [[Landing Changes With Autosubmit]]._
 
 
 ### Avoid "Revert "Revert "Revert "Revert "Fix foo"""" commit messages
