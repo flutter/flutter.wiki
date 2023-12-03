@@ -1032,6 +1032,28 @@ anyway. It should also be avoided in very large functions.
 It incurs runtime overhead in maintaining and using an iterator, and space overhead for the compiler 
 to actually desugar the generator into something that uses an iterator class.
 
+Writing tests
+-------------
+
+### Make each test entire self-contained
+
+Embrace code duplication in tests. It makes it easier to make new tests by copying and pasting them and
+tweaking a few things.
+
+Avoid using `group`, `setUp`, `tearDown`, and similar features. They make writing tests easier but
+make maintaining them, debugging them, and refactoring code much harder. (These are commonly used in
+Flutter's codebase today, but that is almost always a mistake. When you are editing a file that uses
+those features, aim to reduce the number of tests using them while you're there.)
+
+Avoid global variables, or variables shared among multiple tests. It's much easier to understand a
+test if everything is local to the test.
+
+### Prefer more test files, avoid long test files
+
+Avoid adding tests to files that already have more than one or two hundred lines of code. It's easier
+to understand a test file when it has only a few related tests, rather than when it has an entire test
+suite. (It also makes developing the tests faster because you can run the test file faster.)
+
 Naming
 ------
 
