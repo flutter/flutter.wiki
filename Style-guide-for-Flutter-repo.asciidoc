@@ -105,7 +105,7 @@ proper fix for a problem rather than just applying a band-aid.
 When you fix a bug, first write a test that fails, then fix the bug
 and verify the test passes.
 
-When you implement a new feature, write tests for it. See also: https://github.com/flutter/flutter/wiki/Running-and-writing-tests[Running and writing tests].
+When you implement a new feature, write tests for it. (See also: https://github.com/flutter/flutter/wiki/Running-and-writing-tests[Running and writing tests], and the section on writing tests below.)
 
 Check the code coverage
 to make sure every line of your new code is tested. See also: https://github.com/flutter/flutter/wiki/Test-coverage-for-package%3Aflutter[Test coverage for package:flutter].
@@ -1047,6 +1047,8 @@ those features, aim to reduce the number of tests using them while you're there.
 
 Avoid global variables, or variables shared among multiple tests. It's much easier to understand a
 test if everything is local to the test.
+
+(It's fine to factor out code into functions that are called by tests.)
 
 ### Prefer more test files, avoid long test files
 
