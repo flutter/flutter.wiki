@@ -1,3 +1,69 @@
+## 2023-12-08
+### Notable issues
+
+- [Android][iOS] Builds generated on different machines have different sizes [#137990](https://github.com/flutter/flutter/issues/137990)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 164, closed 38 (23.17%).
+
+In total closed 92 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 34% |
+| Fixed | 18% |
+| Invalid | 24% |
+| Solved | 24% |
+
+Issues closed due to inactivity: 19
+
+Size of backlog: 121
+
+#### Flutter/website
+
+New website issues triaged 3, closed 0 (0%)
+
+In total closed 1 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| fixed | 100% |
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 1, closed 0 (0%)
+
+No issues closed during the week.
+
+#### Flutterfire
+
+New Flutterfire issues triaged 15, closed 4 (26.67%).
+
+In total closed 20 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| fixed | 15% |
+| duplicate  | 5% |
+| invalid | 5% |
+| no-response | 60% |
+| solution-provided | 15% |
+
+
+#### FirebaseUI-Flutter
+
+New FirebaseUI-Flutter issues triaged 0, closed 0 (0%).
+
+In total, closed 1 issue during the week 
+
+| Reason for closing | | 
+| -- | -- |
+| solution-provided | 100% |
+
+
 ## 2023-12-01
 ### Notable issues
 
