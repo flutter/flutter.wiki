@@ -1,3 +1,65 @@
+## 2023-12-15
+### Notable issues
+
+No major issues to report for this week 
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 155, closed 42 (27.1%).
+
+In total closed 95 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 26.32% |
+| Fixed | 27.37% |
+| Invalid | 28.42% |
+| Solved | 17.89% |
+
+Issues closed due to inactivity: 29
+
+Size of backlog: 125
+
+#### Flutter/website
+
+New website issues triaged 2, closed 0 (0%)
+
+In total closed 3 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| fixed | 66.67% |
+| duplicate | 33.33% |
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 3, closed 0 (0%)
+
+No issues closed during the week.
+
+#### Flutterfire
+
+New Flutterfire issues triaged 18, closed 3 (16.67%).
+
+In total closed 22 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| fixed | 22.73% |
+| invalid | 9.09% |
+| no-response | 40.91% |
+| solution-provided | 9.09% |
+| user | 18.18% |
+
+#### FirebaseUI-Flutter
+
+New FirebaseUI-Flutter issues triaged 1, closed 0 (0%).
+
+No issue closed during the week 
+
+
 ## 2023-12-08
 ### Notable issues
 
