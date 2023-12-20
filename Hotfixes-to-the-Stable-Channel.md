@@ -27,6 +27,12 @@ INTERNAL NOTE
 
 ## Flutter 3.16 Changes
 
+### [3.16.5](https://github.com/flutter/flutter/releases/tag/3.16.5) (December 20, 2023)
+* [flutter/138711](https://github.com/flutter/flutter/issues/138711) - Fixes AvailabilityVersionCheck failure on iOS
+* [flutter/139571](https://github.com/flutter/flutter/issues/139571) - Fixes AnimatedOpacity affecting blended color overlay render
+* [flutter/139294](https://github.com/flutter/flutter/issues/139294) - Fixes ImageFiltered flickers when widget is rendered on top
+* [flutter/138193](https://github.com/flutter/flutter/issues/138193) - Fixes testMultiplePlatformViewsWithOverlays test on MacOS
+
 ### [3.16.4](https://github.com/flutter/flutter/releases/tag/3.16.4) (December 13, 2023)
 * [flutter/139180](https://github.com/flutter/flutter/issues/139180) - Fix tool crash on flutter create when unable to run Java.
 * [flutter/138434](https://github.com/flutter/flutter/issues/138434) - Fix tool crash on deleting directories that do not exist
