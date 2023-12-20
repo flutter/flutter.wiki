@@ -136,7 +136,7 @@ Flutter provides multiple functionality through self-service services. Most of t
    </td>
    <td> Googlers
    </td>
-   <td><a href="https://g3doc.corp.google.com/company/teams/flutter/go/flutter-luci-playbook#manually-trigger-try-pre-submit-builds">Link</a>
+   <td><a href="https://g3doc.corp.google.com/company/teams/flutter/infrastructure/playbook.md?cl=head#manually-trigger-try-pre-submit-builds">Link</a>
    </td>
    <td>Source code is available <a href="https://github.com/flutter/cocoon/blob/main/app_dart/lib/src/request_handlers/reset_try_task.dart">here</a>
    </td>
@@ -144,7 +144,7 @@ Flutter provides multiple functionality through self-service services. Most of t
   <tr>
    <td>Rerun postsubmit test from Flutter build dashboard
    </td>
-   <td>Re-run presubmit tasks from the go/flutter-dashboard.
+   <td>Re-run postsubmit tasks from the go/flutter-dashboard.
    </td>
    <td> Googlers
    </td>
