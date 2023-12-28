@@ -33,7 +33,7 @@ Flutter GPU is currently unfinished, extremely experimental, and not well docume
         path: ../engine/src/flutter/lib/gpu
     ```
 1. From here, you can import the API and begin using it.
-    ```
+    ```dart
     import 'package:flutter_gpu/gpu.dart' as gpu;
     ```
     Check out this [examples repository](https://github.com/bdero/flutter-gpu-examples), which includes an example of [drawing a triangle](https://github.com/bdero/flutter-gpu-examples/blob/master/lib/triangle.dart), among other things.
