@@ -1035,7 +1035,7 @@ to actually desugar the generator into something that uses an iterator class.
 Writing tests
 -------------
 
-### Make each test entire self-contained
+### Make each test entirely self-contained
 
 Embrace code duplication in tests. It makes it easier to make new tests by copying and pasting them and
 tweaking a few things.
@@ -1049,6 +1049,10 @@ Avoid global variables, or variables shared among multiple tests. It's much easi
 test if everything is local to the test.
 
 (It's fine to factor out code into functions that are called by tests.)
+
+_Remember, even if_ you _can use these features in a good way, the next person to edit your file likely
+will not. For example, using `group` only to group related tests would be fine, but the next person
+to edit the file will think it's ok to also use `group` to share a variable between tests._
 
 ### Prefer more test files, avoid long test files
 
