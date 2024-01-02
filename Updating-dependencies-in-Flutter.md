@@ -14,7 +14,7 @@ You can then re-run `flutter update-packages --force-upgrade`.
 
 ## To update a single dependency for cherrypicks:
 
-Sometimes you need to update a single dependency as a [cherrypick to a release candidate branch](https://github.com/flutter/flutter/wiki/Flutter-Cherrypick-Process/6327de92a0fbb6e64753a2cdf24b56feccc4d955). 
+Sometimes you need to update a single dependency as a [cherrypick to a release candidate branch](https://github.com/flutter/flutter/wiki/Flutter-Cherrypick-Process). 
 
 In that case, you can run:
 
