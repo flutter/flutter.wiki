@@ -35,14 +35,14 @@ Open the [Framework build dashboard].
    If the tree is closed but there are yellow boxes with an exclamation point, that means that the failed tests are automatically re-running themselves. The tree is not fully closed until there are solid red boxes or red boxes with exclamation points. You can begin investigation as soon as you notice the tree going red, but it is suggested not to begin escalation until re-runs have completed.
 1. Identify which test within the shard failed, and try to locate obvious errors or failures in the logs. This procedure will be different if the failure is in [devicelab](#handling-a-devicelab-failure) or [LUCI](#handling-a-luci-failure).
 1. Update the [tree-status channel] on [Discord] with an announcement that the tree is red, the affected shard(s), and the failure message from the logs.
-1. Cross reference the failure with the commit in question. If it is obvious the PR in question caused the failure, [revert](#-reverting-commits) immediately.
+1. Cross reference the failure with the commit in question. If it is obvious the PR in question caused the failure, [revert](#reverting-commits) immediately.
 1. Search through the [Flutter issues] for any existing issues with the same error. Some flakes are not specific to a specific test suite, but are nonetheless flakes and should not require a revert.
-1. If the failure is happening on an engine roll, [escalate to the engine sheriff](#-handling-an-engine-roll-failure).
-1. If the test failure is not a known flake or infrastructure issue, [revert it immediately](#-reverting-commits).
+1. If the failure is happening on an engine roll, [escalate to the engine sheriff](#handling-an-engine-roll-failure).
+1. If the test failure is not a known flake or infrastructure issue, [revert it immediately](#reverting-commits).
 1. Escalate to the [test owner][TESTOWNERS].
 1. When the tree reopens, announce it in the [tree-status channel] on [Discord].
-1. If the tree is open, investigate green exclamation point squares, which are tests that have failed, rerun, and then passed.  They may be [flaky and warrant an investigation](#-handling-a-flaky-test).  They also may have hit an intermittent infrastructure issue.
-1. Check [benchmarks](#-handling-a-benchmark-regression) for regressions. File issues and escalate.
+1. If the tree is open, investigate green exclamation point squares, which are tests that have failed, rerun, and then passed.  They may be [flaky and warrant an investigation](#handling-a-flaky-test).  They also may have hit an intermittent infrastructure issue.
+1. Check [benchmarks](#handling-a-benchmark-regression) for regressions. File issues and escalate.
 
 Unmute the [tree-status channel] and [hackers-infra channel] on [Discord]. Contributors are encouraged to escalate tree closures to you. Respond there as quickly as possible.
 
@@ -155,7 +155,7 @@ The bulk of communication happens on [Discord].
 * [Why Flutter Releases Break]
 * [Flutter Infra Ticket process]
 
-[infrastructure ticket]: #-filing-an-infra-ticket
+[infrastructure ticket]: #filing-an-infra-ticket
 
 [flutter/flutter]: https://github.com/flutter/flutter
 [Flutter issues]: https://github.com/flutter/flutter/issues
