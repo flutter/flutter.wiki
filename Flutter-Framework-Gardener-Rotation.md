@@ -126,7 +126,7 @@ If it's noise, accept the benchmark by clicking the checkbox in the triage detai
 1. Open a [new infra issue].
 1. Add a descriptive title. A message like "Add a LUCI builder for linux web engine" or "Debug gallery startup" is much more helpful than "quick request" or "test doesn't work?".
 1. Clearly describe the issue or request in the description field. For example, if a ticket is requesting running several commands on the bots, the ticket should explain why, what commands are needed, on which bots and how to verify the results.
-1. Add the "team: infra" label and a priority label:
+1. Add the `team: infra` label and a priority label:
    * `P0` (immediate): Such as a build break or regression.
       * Fix as soon as possible, before any other work.
       * Should be very rare, and only used when critical work is blocked without a workaround.
