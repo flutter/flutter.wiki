@@ -10,7 +10,7 @@ The framework gardener's core responsibilities are:
 * Ensure bugs/investigations are delegated and taken care of by the right person, which may be themself.
 
 Gardener responsibility does not include:
-* Work beyond working hours.  **Tree redness does not trump work-life balance.**  Contributors may escalate issues outside of the gardener's working hours, but the gardener is not responsible for responding until the next work day.
+* Work beyond working hours. **Tree redness does not trump work-life balance.** Contributors may escalate issues outside of the gardener's working hours, but the gardener is not responsible for responding until the next work day.
 * Personally investigate issues or fix bugs, unless the right person to investigate and fix is the gardener themself.
 
 As such, the gardener should use their badge and hat to:
@@ -31,8 +31,7 @@ Before heading out on holiday, or if you get to your shift and find you can't do
 
 ## Periodic scan
 Open the [Framework build dashboard].
-1. If the tree is closed, identify which test shards are failing.  
-   If the tree is closed but there are yellow boxes with an exclamation point, that means that the failed tests are automatically re-running themselves. The tree is not fully closed until there are solid red boxes or red boxes with exclamation points. You can begin investigation as soon as you notice the tree going red, but it is suggested not to begin escalation until re-runs have completed.
+1. If the tree is closed, identify which test shards are failing. If there are yellow boxes with an exclamation point, that means that the failed tests are automatically re-running themselves. The tree is not fully closed until there are solid red boxes or red boxes with exclamation points. You can begin investigation as soon as you notice the tree going red, but it is suggested not to begin escalation until re-runs have completed.
 1. Identify which test within the shard failed, and try to locate obvious errors or failures in the logs. This procedure will be different if the failure is in [devicelab](#handling-a-devicelab-failure) or [LUCI](#handling-a-luci-failure).
 1. Update the [tree-status channel] on [Discord] with an announcement that the tree is red, the affected shard(s), and the failure message from the logs.
 1. Cross reference the failure with the commit in question. If it is obvious the PR in question caused the failure, [revert](#reverting-commits) immediately.
@@ -41,7 +40,7 @@ Open the [Framework build dashboard].
 1. If the test failure is not a known flake or infrastructure issue, [revert it immediately](#reverting-commits).
 1. Escalate to the [test owner][TESTOWNERS].
 1. When the tree reopens, announce it in the [tree-status channel] on [Discord].
-1. If the tree is open, investigate green exclamation point squares, which are tests that have failed, rerun, and then passed.  They may be [flaky and warrant an investigation](#handling-a-flaky-test).  They also may have hit an intermittent infrastructure issue.
+1. If the tree is open, investigate green exclamation point squares, which are tests that have failed, rerun, and then passed. They may be [flaky and warrant an investigation](#handling-a-flaky-test). They also may have hit an intermittent infrastructure issue.
 1. Check [benchmarks](#handling-a-benchmark-regression) for regressions. File issues and escalate.
 
 Unmute the [tree-status channel] and [hackers-infra channel] on [Discord]. Contributors are encouraged to escalate tree closures to you. Respond there as quickly as possible.
@@ -58,7 +57,7 @@ Escalate to the [test owner][TESTOWNERS]. File GitHub issues if none are already
 ### Handling a devicelab failure
 See [Why Flutter Devicelab Tests Break].
 1. If devicelab square (Android, Apple, or Windows icon) is red or yellow, click the square and click the _Download All Logs_ button. Note these logs may include the output from several test runs, since they will automatically rerun on failure to detect flakes.
-1. If many different tests are failing on the same agent, this may be an indication of infra failure.  File an [infrastructure ticket] if needed.
+1. If many different tests are failing on the same agent, this may be an indication of infra failure. File an [infrastructure ticket] if needed.
 1. Note that phones occasionally require manual reboot. If this occurs, escalate on the [hackers-infra channel] on [Discord] file an [infrastructure ticket].
 
 ### Handling a Firebase Test Lab failure
@@ -73,7 +72,7 @@ The devices in the Firebase test lab are not managed by the Flutter infra team.
 1. File an [infrastructure ticket] if needed.
 
 ### Reverting commits
-If the test failure is not a known flake or infrastructure issue, revert the commit immediately.  Hints that the commit caused the test failure:
+If the test failure is not a known flake or infrastructure issue, revert the commit immediately. Hints that the commit caused the test failure:
 1. Compilation failure. Every test will fail.
 1. The failing test sounds like it could be related to the commit.
 1. Analyzer issues.
@@ -81,11 +80,11 @@ If the test failure is not a known flake or infrastructure issue, revert the com
 Revert the commit:
 1. Create a revert pull request from the bad merged pull request via the "Revert" button at the bottom.
 1. Add the `revert` label to the PR to allow the bot to land it without approval.
-1. Add the original author to the as a reviewer so they are notified.  If they are not a member of [flutter-hackers], also include the original pull request reviewers.
+1. Add the original author to the as a reviewer so they are notified. If they are not a member of [flutter-hackers], also include the original pull request reviewers.
 1. In "Related Issues" add a link to any GitHub issues that describe the failure.
 1. @ mention the author in the [tree-status channel] with a link to the revert pull request. If they are unavailable, send an email. If they are not a [Flutter committer][flutter-hackers] and are not on Discord, escalate to the reviewers of the original pull request.
 1. As soon as the `analyze-linux` test passes, merge it. You do not need to wait for all presubmit tests to pass, or for an LGTM.
-1. Reopen any issues that were automatically closed by the original commit.  Add a comment: "This has been reverted with pull request #1234."
+1. Reopen any issues that were automatically closed by the original commit. Add a comment: "This has been reverted with pull request #1234."
 
 ### Handling a flaky test
 Flakes are particularly productivity-killing since they silently trigger all of the key problems the gardener is meant to prevent: red tree status. As such flakes should be treated in the same way a reproducible breakage is treated -- as though it were always failing.
