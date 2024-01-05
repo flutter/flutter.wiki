@@ -72,12 +72,12 @@ The devices in the Firebase test lab are not managed by the Flutter infra team.
 1. File an [infrastructure ticket] if needed.
 
 ### Reverting commits
-If the test failure is not a known flake or infrastructure issue, revert the commit immediately. Hints that the commit caused the test failure:
-1. Compilation failure. Every test will fail.
-1. The failing test sounds like it could be related to the commit.
-1. Analyzer issues.
+If the test failure is not a known flake or infrastructure issue, revert the commit immediately.
 
-Revert the commit:
+If the commit landed within the last 24 hours:
+1. Locate the patch PR and add the `Revert` label. Our infrastructure will automatically create a revert PR and land it.
+
+If the commit could not be automatically reverted:
 1. Create a revert pull request from the bad merged pull request via the "Revert" button at the bottom.
 1. Add the `revert` label to the PR to allow the bot to land it without approval.
 1. Add the original author to the as a reviewer so they are notified. If they are not a member of [flutter-hackers], also include the original pull request reviewers.
