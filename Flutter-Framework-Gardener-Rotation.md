@@ -94,7 +94,9 @@ If you see a test failure that appears to be a flake:
 1. If the test has neither been recently introduced, nor recently changed, disable the test. The test owner will turn it back on or delete the test as part of their investigation.
 
 ### Handling an engine roll failure
-If the failure is happening on an engine roll, Contact the [Engine Sheriff chat]. They will handle pausing the autoroller and reverting commits as needed.
+If the failure is happening on an engine roll, contact the [Engine Sheriff chat] so the engine sheriff can locate and revert the engine or upstream commit(s) causing the issue.
+
+Coordinate with the engine sheriff on pausing and unpausing the [Engine to Framework autoroller] during this process.
 
 ### Handling a benchmark regression
 Check [framework benchmarks] for regressions. File issues and escalate.
@@ -180,3 +182,5 @@ The bulk of communication happens on [Discord].
 [Code/Test Owners for flutter/flutter]: https://goto.google.com/flutter-owners
 [Flutter Infra Ticket process]: https://goto.google.com/flutter-infra-ticket-queue
 [On-call scheduling for Flutter]: https://docs.google.com/document/d/1i-11by4J3zvxWG3qLMm4MKfJ8DrjIJna6DPA9tBmJWc/edit#heading=h.w8bl5vic6x95
+
+[Engine to Framework autoroller]: https://autoroll.skia.org/r/flutter-engine-flutter-autoroll?tab=status
