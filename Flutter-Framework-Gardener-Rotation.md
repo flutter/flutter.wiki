@@ -23,8 +23,6 @@ As such, the gardener should use their badge and hat to:
 ## Rotation
 Rotations are managed in the [Rotations tool]. The [Framework Gardener calendar] can be added to your calendar. Both of these links are currently Google internal.
 
-The gardener log can be viewed at [go/flutter-gardener-log] (Google internal).
-
 Team members are not expected to participate in multiple Flutter rotations. For example, those on the engine rotation are exempt and vice versa. New team members should be added to a single rotation, depending on the team to which they belong.
 
 Before heading out on holiday, or if you get to your shift and find you can't do it, check the upcoming rotations and find a volunteer to swap shifts with while you're out. During some holiday periods when many team members are out and activity is particularly low on the tree, it may not be essential to have a dedicated gardener.
@@ -175,7 +173,6 @@ The bulk of communication happens on [Discord].
 
 [Rotations tool]: https://rotations.corp.google.com/rotation/5721991649689600
 [Framework Gardener calendar]: https://calendar.google.com/calendar/render?cid=c_him0pti4q5k4h9999u2dv9oouk@group.calendar.google.com
-[go/flutter-gardener-log]: https://goto.google.com/flutter-gardener-log
 
 [Flutter Engine Sheriff Playbook]: https://goto.google.com/engine-sheriff
 [Why Flutter Devicelab Tests Break]: https://goto.google.com/flutter-devicelab-break
