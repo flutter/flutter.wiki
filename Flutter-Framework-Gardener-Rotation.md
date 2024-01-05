@@ -139,13 +139,15 @@ If it's noise, accept the benchmark by clicking the checkbox in the triage detai
 1. Add the project "Infra Ticket Queue".
 1. Click the create button. No need to set an assignee; infra oncall will handle all new tickets.
 
-## Communication channels
+## Communication channels (public)
 The bulk of communication happens on [Discord].
 * Tree closure escalation and announcements: [tree-status channel].
 * Infra issues: [hackers-infra channel]
+* Infrastructure tickets: File an [infrastructure ticket].
+
+## Communication channels (Google-internal)
 * Engine issues: [🐣 Flutter Engine Sheriff ($USERNAME) ⛑️][Engine Sheriff chat] (Google internal)
 * LUCI help chat: [LUCI Users][LUCI Users chat] (Google internal)
-* Infrastructure tickets: File an [infrastructure ticket].
 
 ## References
 * [Flutter Engine Sheriff Playbook] (Google internal)
