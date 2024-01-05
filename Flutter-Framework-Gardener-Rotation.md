@@ -147,12 +147,9 @@ The bulk of communication happens on [Discord].
 * LUCI help chat: [LUCI Users][LUCI Users chat] (Google internal)
 * Infrastructure tickets: File an [infrastructure ticket].
 
-## References (Google internal)
-* [Code/Test Owners for flutter/flutter] 
-* [Flutter Engine Sheriff Playbook]
-* [Why Flutter Devicelab Tests Break]
-* [Why Flutter Releases Break]
-* [Flutter Infra Ticket process]
+## References
+* [Flutter Engine Sheriff Playbook] (Google internal)
+* [On-call scheduling for Flutter]
 
 [infrastructure ticket]: #filing-an-infra-ticket
 
@@ -177,10 +174,6 @@ The bulk of communication happens on [Discord].
 [Framework Gardener calendar]: https://calendar.google.com/calendar/render?cid=c_him0pti4q5k4h9999u2dv9oouk@group.calendar.google.com
 
 [Flutter Engine Sheriff Playbook]: https://goto.google.com/engine-sheriff
-[Why Flutter Devicelab Tests Break]: https://goto.google.com/flutter-devicelab-break
-[Why Flutter Releases Break]: https://goto.google.com/why-flutter-releases-break
-[Code/Test Owners for flutter/flutter]: https://goto.google.com/flutter-owners
-[Flutter Infra Ticket process]: https://goto.google.com/flutter-infra-ticket-queue
 [On-call scheduling for Flutter]: https://docs.google.com/document/d/1i-11by4J3zvxWG3qLMm4MKfJ8DrjIJna6DPA9tBmJWc/edit#heading=h.w8bl5vic6x95
 
 [Engine to Framework autoroller]: https://autoroll.skia.org/r/flutter-engine-flutter-autoroll?tab=status
