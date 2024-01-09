@@ -24,9 +24,9 @@ Types of integration tests (based on how they are being executed):
 
 The word `DeviceLab` initially was used to represent targets running in Flutter's self-maintained hardware lab where bots are connected with a physical device. Later it has been extended to represent targets that use the test harness `test_runner.dart` which is located under `dev/devicelab/bin`. All these targets need an entry defined under `dev/devicelab/bin/tasks`, and they include ones that do not need a physical device (known as host only tests).
 
-`Shard` tests are using the test harness `test.dart`, which is expected to support targets that are shardable to run in parallel. However, people have been adding random tests as `Shard`, even though these tests are not feasible to shard. These tests have only a single shard running a block of scripts.
+`Shard` tests are using the test harness `test.dart`, which supports targets that are shardable to run in parallel. Additionally it supports tests with a single shard, which means these tests are not feasible to run in parallel. These tests have only a single shard running a block of scripts.
 
-There is where overlap happens between `DeviceLab` and `Shard` and confusion occurs. For example a single shard test can also run under the `DeviceLab` test harness. 
+There is an overlap happens between `DeviceLab` and `Shard`: a single shard test can also run under the `DeviceLab` test harness. 
 
 ## Where to add an integration test
 Most likely, we can fit a new integration test to existing types, like `DeviceLab`, `Shard` or other case-by-case tests that use their own **`recipes`** in addition to `DeviceLab` and `Shard`, e.g. firebaselab, packaging, docs, etc. If your new test doesn't fit in any of these (very rarely), it may need a new recipe.
@@ -34,7 +34,12 @@ Most likely, we can fit a new integration test to existing types, like `DeviceLa
 > [!NOTE]  
 > **`Recipes`** are just python scripts detailing steps to setup env. and execute corresponding test harness. Different recipes basically mean different test harness with different environment setup.
 
-For the two main types (`DeviceLab`/`Shard`), if a new integration test that is not suitable for sharding, we should consider adding it as a `DeviceLab` targets instead of a `Shard` targets with a single shard.
+For the two main types (`DeviceLab`/`Shard`):
+* if a new integration test needs a physical device, it should be under `DeviceLab`
+* if a new integration test doesn't need a physical device but needs to collect benchmarks, it should be under host only `Devicelab`
+* if a new integration test need to run in parallel with sharding, it should be under `Shard`
+* others should be good with either host only `DeviceLab` or `Shard` with a single shard.
+
 ## How to add an integration test as a `DeviceLab` target
 
 Please refer to how to write a [`DeviceLab` test](https://github.com/flutter/flutter/tree/master/dev/devicelab#writing-tests) and how to add it to [continuous integration](https://github.com/flutter/flutter/tree/master/dev/devicelab#adding-tests-to-continuous-integration).
@@ -43,9 +48,10 @@ Quick steps:
 * creates a test file under `dev/devicelab/bin/tasks/<test>.dart`
 * adds a new [.ci.yaml](https://github.com/flutter/flutter/blob/master/.ci.yaml) entry by mirroring an existing target with `recipe: devicelab_drone` (see .ci.yaml [readme](https://github.com/flutter/cocoon/blob/main/CI_YAML.md))
   * begins with `bringup: true`
+  * specifies `device_type` or `device_os` if needed
   * removes `bringup: true` after validated in post-submit CI (in staging pool).
 * adds an ownership entry to [TESTOWNERS](https://github.com/flutter/flutter/blob/master/TESTOWNERS)
-* duplicates entries for multiple platforms if needed
+* adds entries for other platforms if needed
 
 ## How to add an integration test as a `Shard` target
 
@@ -53,7 +59,7 @@ Please refer to [steps-to-add-a-new-framework-test-shard](https://github.com/flu
 
 ## How to add an integration tests with Android emulator support
 
-In this section we will slowly build a new target for the `Linux` platform that will run in the `DeviceLab` with an Android emulator. Note: this belongs to the `DeviceLab` host only category mentioned above.
+In this section we will slowly build a new target for the `Linux` platform that will run in the `DeviceLab` with an Android emulator. Note: it is also supported in `Shard`.
 
 ### Name and platform
 
