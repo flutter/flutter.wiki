@@ -55,7 +55,7 @@ Please refer to [steps-to-add-a-new-framework-test-shard](https://github.com/flu
 
 In this section we will slowly build a new target for the `Linux` platform that will run in the `DeviceLab` with an Android emulator. Note: this belongs to the `DeviceLab` host only category mentioned above.
 
-### Name and Pplatform
+### Name and platform
 
 To add a test in the Framework Repository with Android Emulators via the DeviceLab recipe, you will not have to do anything on the recipe side of the code as simply specifying the configuration will allow you to create an Android Emulator on demand. Using other custom tests will possibly require changes in the recipes repository.
 
