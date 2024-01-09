@@ -64,7 +64,7 @@ When adding a new target you must make sure that the target platform is Linux. T
 
 This means that you can define your new target as something like:
 
-```
+```yaml
 - name: linux new_test_to_add
 ```
 
@@ -76,7 +76,7 @@ When creating a test to run in the “devicelab as host only”* you will need t
 
 You will need to add the following dimensions:
 
-```
+```yaml
 dimensions:
   kvm: "1",
   cores: "8"
@@ -86,7 +86,7 @@ It is important to note that the platform definition is inherited by the target 
 
 So if we are building a new target for the Devicelab with emulator support our target should look like this:
 
-```
+```yaml
 - name: linux new_test_to_add
   dimensions:
     kvm: "1"
@@ -99,7 +99,7 @@ The next thing needed is to tell the CI framework that we would like to run with
 
 Adding this the new target should look like this:
 
-```
+```yaml
 - name: linux new_test_to_add
   dimensions:
     kvm: "1"
@@ -112,7 +112,7 @@ Adding this the new target should look like this:
 
 Finally in order to tell the CI to generate an Android emulator for the test you need to tell it which virtual device api level to use. This is done by adding a dependency for the api level as so:
 
-```
+```yaml
 - name: linux new_test_to_add
   dimensions:
     kvm: "1"
@@ -133,7 +133,7 @@ The dimensions are a way to use the correct machine type with the supported virt
 
 So finally let us assume that we added a new Devicelab test called the 'new_test_to_add' and that we already have our test file added into the flutter repo. Using the above we have the following target:
 
-```
+```yaml
 - name: Linux new_test_to_add
     recipe: devicelab/devicelab_drone
     dimensions:
