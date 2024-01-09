@@ -1,6 +1,6 @@
 This wiki is for [Framework](https://github.com/flutter/flutter) CI, and is not applicable to other repositories like Engine, Packages. The integration test is referred to an end-to-end target/test presented in [Flutter build dashboard](https://flutter-dashboard.appspot.com/#/build), which is an one-on-one mapping to the entries listed in the [.ci.yaml](https://github.com/flutter/flutter/blob/master/.ci.yaml) file.
 
-### Overview
+## Overview
 Types of integration tests (based on how they are being executed):
 * DeviceLab
   * Uses test harness: [`test_runner.dart`](https://github.com/flutter/flutter/blob/master/dev/devicelab/bin/test_runner.dart)
@@ -8,6 +8,7 @@ Types of integration tests (based on how they are being executed):
   * This consists of two types further
     * One needs a physical phone (a valid value for either `device_type` or `device_os` in [.ci.yaml](https://github.com/flutter/flutter/blob/master/.ci.yaml))
     * The other runs on a host only testbed (either `none` or not defined for both `device_type` or `device_os` in [.ci.yaml](https://github.com/flutter/flutter/blob/master/.ci.yaml))
+      * `DeviceLab` here for host only testbed is a legacy name which refers to using the `devicelab_drone.py` recipes and relying on a `task.dart` file defined under `dev/devicelab/bin/tasks`. But this does NOT need a physical device. In the long term, we may want to rename to avoid confusion.
 * Shard
   * Uses test harness: [`test.dart`](https://github.com/flutter/flutter/blob/master/dev/bots/test.dart)
   * Relies on recipe: [`flutter_drone.py`](https://flutter.googlesource.com/recipes/+/refs/heads/main/recipes/flutter/flutter_drone.py)
@@ -27,14 +28,14 @@ The word `DeviceLab` initially was used to represent targets running in Flutter'
 
 There is where overlap happens between `DeviceLab` and `Shard` and confusion occurs. For example a single shard test can also run under the `DeviceLab` test harness. 
 
-### Where to add an integration test
+## Where to add an integration test
 Most likely, we can fit a new integration test to existing types, like `DeviceLab`, `Shard` or other case-by-case tests that use their own **`recipes`** in addition to `DeviceLab` and `Shard`, e.g. firebaselab, packaging, docs, etc. If your new test doesn't fit in any of these (very rarely), it may need a new recipe.
 
 > [!NOTE]  
 > **`Recipes`** are just python scripts detailing steps to setup env. and execute corresponding test harness. Different recipes basically mean different test harness with different environment setup.
 
-For the two main types (`DeviceLab`/`Shard), if a new integration test that is not suitable for sharding, we should consider adding it as a `DeviceLab` targets instead of a `Shard` targets with a single shard.
-### How to add an integration test as a `DeviceLab` target
+For the two main types (`DeviceLab`/`Shard`), if a new integration test that is not suitable for sharding, we should consider adding it as a `DeviceLab` targets instead of a `Shard` targets with a single shard.
+## How to add an integration test as a `DeviceLab` target
 
 Please refer to how to write a [`DeviceLab` test](https://github.com/flutter/flutter/tree/master/dev/devicelab#writing-tests) and how to add it to [continuous integration](https://github.com/flutter/flutter/tree/master/dev/devicelab#adding-tests-to-continuous-integration).
 
@@ -46,33 +47,29 @@ Quick steps:
 * adds an ownership entry to [TESTOWNERS](https://github.com/flutter/flutter/blob/master/TESTOWNERS)
 * duplicates entries for multiple platforms if needed
 
-### How to add an integration test as a `Shard` target
+## How to add an integration test as a `Shard` target
 
 Please refer to [steps-to-add-a-new-framework-test-shard](https://github.com/flutter/flutter/wiki/Adding-a-new-Test-Shard#steps-to-add-a-new-framework-test-shard).
 
-## How to add an integration tests with Android Emulator Support
+## How to add an integration tests with Android emulator support
 
-In this section we will slowly build a new target for the linux platform that will run in the Devicelab with an Android Emulator.
+In this section we will slowly build a new target for the `Linux` platform that will run in the `DeviceLab` with an Android emulator. Note: this belongs to the `DeviceLab` host only category mentioned above.
 
-## Adding a new Target
+### Name and Pplatform
 
-### Name and Platform
+To add a test in the Framework Repository with Android Emulators via the DeviceLab recipe, you will not have to do anything on the recipe side of the code as simply specifying the configuration will allow you to create an Android Emulator on demand. Using other custom tests will possibly require changes in the recipes repository.
 
-There are two main ways to add a test in the Framework Repository with Android Emulators right out of the box. Via the DeviceLab recipe or the Shard recipe. In both cases you will not have to do anything on the recipe side of the code as simply specifying the configuration will allow you to create an Android Emulator on demand. Using other custom tests will possibly require changes in the recipes repository.
-
-When adding a new target you must make sure that the target platform is Linux. This is done through the name of the target. Currently there are a few platforms already defined in the .ci.yaml file that you can take advantage of, I would recommend the linux, linux_android, linux_pixel_pro7 or linux_samsung_a02. It would probably be best to start with the linux platform definition first depending on your needs.
-
-This means that you can define your new target as something like:
+When adding a new target make sure that the target platform is `Linux`. This is done through the name of the target. This means that you can define your new target as something like:
 
 ```yaml
 - name: linux new_test_to_add
 ```
 
-This tells the CI that you want to use the linux platform and your test is named 'new_test_to_add.' See [.ci.yaml] (https://github.com/flutter/cocoon/blob/main/CI_YAML.md) for more details.
+This tells the CI that you want to use the `Linux` platform and your test is named `new_test_to_add`. See [.ci.yaml] (https://github.com/flutter/cocoon/blob/main/CI_YAML.md) for more details.
 
-### Target Dimensions
+### Target dimensions
 
-When creating a test to run in the “devicelab as host only”* you will need to add a “dimensions” field to the target at the top level. This is a way to tell the LUCI framework that we need a specific machine that supports the virtualization necessary to run an emulator. 
+When creating a test to run in the `DeviceLab you will need to add a `dimensions` field to the target at the top level. This is a way to tell the CI that we need a specific machine that supports the virtualization necessary to run an emulator. 
 
 You will need to add the following dimensions:
 
@@ -82,9 +79,7 @@ dimensions:
   cores: "8"
 ```
 
-It is important to note that the platform definition is inherited by the target definition and some of these dimensions may already be defined there. If that is the case then you can safely omit them here.
-
-So if we are building a new target for the Devicelab with emulator support our target should look like this:
+Building a new target for the `DeviceLab` with emulator support our target should look like this:
 
 ```yaml
 - name: linux new_test_to_add
@@ -93,9 +88,9 @@ So if we are building a new target for the Devicelab with emulator support our t
     cores: "8"
 ```
 
-### Specifying No Attached Device
+### Specifying no attached device
 
-The next thing needed is to tell the CI framework that we would like to run without an attached device. This is done by specifying the device_type in the properties of the target.
+The next thing needed is to tell the CI framework that we would like to run without an attached device. This is done by specifying the `device_type` in the properties of the target.
 
 Adding this the new target should look like this:
 
@@ -125,13 +120,13 @@ Finally in order to tell the CI to generate an Android emulator for the test you
       ]
 ```
 
-These three things are common to all emulator tests running within the framework repository whether it is a Devicelab test or a Shard test. the difference is the recipe that is used which is described above (`devicelab/devicelab_drone` for devicelab or `flutter/flutter_drone` for shard tests). 
+These three things are common to all emulator tests running within the framework repository. 
 
-The dimensions are a way to use the correct machine type with the supported virtualization, the dependency on the android_virtual_device tells the recipes framework that an emulator was requested and which api level to use and finally the device_type tells it to use a machine without a connected device. This will avoid issues with multiple devices found during testing.
+The `dimensions` are a way to use the correct machine type with the supported virtualization, the `dependency` on the android_virtual_device tells the recipes framework that an emulator was requested and which api level to use and finally the `device_type` tells it to use a machine without a connected device. This will avoid issues with multiple devices found during testing.
 
-### Putting it all Together
+### Putting it all together
 
-So finally let us assume that we added a new Devicelab test called the 'new_test_to_add' and that we already have our test file added into the flutter repo. Using the above we have the following target:
+So finally let us assume that we added a new `DeviceLab` test called the 'new_test_to_add' and that we already have our test file added into the flutter repo. Using the above we have the following target:
 
 ```yaml
 - name: Linux new_test_to_add
@@ -142,7 +137,7 @@ So finally let us assume that we added a new Devicelab test called the 'new_test
     properties:
       device_type: "none"
       tags: >
-        ["devicelab", "linux"]
+        ["devicelab", "linux", "hostonly"]
       task_name: new_test_to_add
       dependencies: >-
         [
@@ -150,7 +145,7 @@ So finally let us assume that we added a new Devicelab test called the 'new_test
         ]
 ```
 
-You will notice that task_name is new and the tags are new. The task_name tests the devicelab_drone recipe the name of your test script (minus the .dart suffix) and the tags are set to "devicelab" and "linux." The tags allow infra to perform statistical analysis based on these in order to monitor SLO for task times, execution time as well as many other metrics.
+You will notice that `task_name` is new and the `tags` are new. The `task_name` is the name of your test script (minus the .dart suffix) and the tags allow infra to perform statistical analysis based on these in order to monitor SLO for task times, execution time as well as many other metrics.
 
-The above target can be added and run assuming there exists a new_test_to_add.dart file in the flutter repo. There are a many other options that can be added to the target in order to do more things with the CI for your particular test. 
+The above target can be added and run assuming there exists a ·new_test_to_add.dart· file in the Flutter repo.
  
