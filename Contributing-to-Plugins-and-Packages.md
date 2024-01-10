@@ -11,7 +11,7 @@ In most cases, the easiest way to create them is to use [the `update-release-inf
 Any change that needs to be published in order to take effect must update the version in `pubspec.yaml`. There are very few exceptions:
 - PRs that only affect tests.
 - PRs that only affect unpublished parts of example apps.
-- PRs that only affect local development (e.g., changes to ignored lints).
+- PRs that only affect local development of the package (e.g., changes to ignored lints).
 - Breaking change batching (see below).
 - Non-code changes that we make to future-proof development in some way, but don't directly benefit clients. Examples of this include
     - Updating the minimum Dart or Flutter SDK for all packages when we adjust our test matrix.
