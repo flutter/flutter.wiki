@@ -12,7 +12,7 @@ Flutter Wiki
 - [[Chat]] on Discord
 - [[Design documents]]
 - [Code of Conduct](https://github.com/flutter/flutter/blob/master/CODE_OF_CONDUCT.md)
-- [[Issue triage reports]] ([latest](https://github.com/flutter/flutter/wiki/2023-Issue-Triage-Reports))
+- [[Issue triage reports]] ([latest](https://github.com/flutter/flutter/wiki/2024-Issue-Triage-Reports))
 
 ## Process
 - Our [[Values]]
