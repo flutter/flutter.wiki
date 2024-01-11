@@ -27,7 +27,11 @@ INTERNAL NOTE
 
 ## Flutter 3.16 Changes
 
-### [3.16.6](https://github.com/flutter/flutter/releases/tag/3.16.5) (January 10, 2024)
+### [3.16.7](https://github.com/flutter/flutter/releases/tag/3.16.7) (January 11, 2024)
+* [dart/54427](https://github.com/dart-lang/sdk/issues/54427) - Upgrades Dart DevTools to version 2.28.5.
+* [dart/54428](https://github.com/dart-lang/sdk/issues/54428) - Fixes an issue with serving static DevTools assets.
+
+### [3.16.6](https://github.com/flutter/flutter/releases/tag/3.16.6) (January 10, 2024)
 * [flutter/141017](https://github.com/flutter/flutter/issues/141017) - Migrates event sent with every command for analytics.
 * [flutter/136060](https://github.com/flutter/flutter/issues/136060) - Fixes Xcode 15 crashes EXC_BAD_ACCESS when using the Networking framework.
 * [flutter/140416](https://github.com/flutter/flutter/issues/140416) - Fixes PathNotFoundException deleting temp dir in IOSCoreDeviceControl._listCoreDevices.
