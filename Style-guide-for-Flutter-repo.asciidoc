@@ -1160,6 +1160,12 @@ Do not use debugging variables or methods (or classes) in production code.
 In other words, do not use the `library` keyword, unless it is a
 documented top-level library intended to be imported by users.
 
+### Avoid "new/old/legacy" modifiers in code
+
+The definition of "New" changes as code grows and time passes. If the code
+needed a replacement version the odds of needing another replacement in the
+future is higher. Instead find a name that represents the idea being being used 
+or replaced. 
 
 Comments
 --------
