@@ -26,6 +26,8 @@ INTERNAL NOTE
 --> 
 
 ## Flutter 3.16 Changes
+### [3.16.8](https://github.com/flutter/flutter/releases/tag/3.16.8) (January 17, 2024)
+* [dart/54494](https://github.com/dart-lang/sdk/issues/54494) - Fix Dart2js stack overflow in value range analysis.
 
 ### [3.16.7](https://github.com/flutter/flutter/releases/tag/3.16.7) (January 11, 2024)
 * [dart/54427](https://github.com/dart-lang/sdk/issues/54427) - Upgrades Dart DevTools to version 2.28.5.
