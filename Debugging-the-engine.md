@@ -79,17 +79,13 @@ You can also set a breakpoint directly with [lldb](https://lldb.llvm.org/tutoria
 
 See https://github.com/flutter/engine/blob/master/sky/tools/flutter_gdb#L13
 
-## Debugging Android builds with Android Studio
+## Debugging native engine code on Android with Android Studio
 
-First, import the Android embedding into Android studio.
-
-1. Import the `engine/src/flutter/shell/platform/android` subdirectory as a new project. It's important to pick this specific directory. IntelliJ needs this as the root in order to make sense of the package structure.
-2. Mark the project as depending on the engine's SDK and Java versions (currently 29 and 8). The option should be visible under `File > Project Structure > Project Settings > Project`.
-3. (Optional) Manually tell the IDE to look for any JARs needed by the embedding code in `engine/src/third_party/android_embedding_dependencies/lib` to fix "Missing import" errors. The option should be visible under `File > Project Structure > Modules`, then by selecting the `android` module and clicking on the `Dependencies` tab.
-
-Next, build and run a flutter app using `flutter run --local-engine`. It may be helpful to [configure the Android app to wait for the local debugger on start](<https://developer.android.com/reference/android/os/Debug.html#waitForDebugger()>).
-
-Then hit the "Attach debugger" button in Android Studio, click "Show all processes" in the pop up, and select your app from the list and hit OK.
+1. Build the local engine with the `--no-stripped` flag.
+2. Decide on a Flutter app that you with to debug and run it with `flutter run` and the local engine flags. i.e.: `--debug --local-engine-src-path path/to/my/engine/src --local-engine=android_debug_unopt_arm64`
+3. Open Android Studio and use `File > Profile or Debug APK`. The location of the debug build APK should be `build/app/outputs/apk/debug/app-debug.apk` under the Flutter app project.
+4. To attach the debugger, use `Run > Attach Debugger to Android Process`. For "Use Android Debugger Settings from" choose `[Use default settings]`, and for "Debug Type" choose `Native Only`.
+5. Once attached, you can use Android Studio to open local engine C++ source files and set breakpoints.
 
 ## Debugging Windows builds with Visual Studio
 
