@@ -1,3 +1,71 @@
+## 2024-01-19
+### Notable issues
+
+* [Android][iOS] Builds generated on different machines have different sizes [#137990](https://github.com/flutter/flutter/issues/137990)
+* Textfield vertical alignment center off with outline input border [#124852](https://github.com/flutter/flutter/issues/124852)
+* [web] Flutter web hot restart not reflecting changes[#141588]( https://github.com/flutter/flutter/issues/141588)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 133, closed 37 (27.82%).
+
+In total closed 90 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 26.67% |
+| Fixed | 30.00% |
+| Invalid | 23.33% |
+| Solved | 20.00% |
+
+Issues closed due to inactivity: 10
+
+Size of backlog: 122
+
+#### Flutter/website
+
+New website issues triaged 4, closed 2 (50%)
+
+In total closed 2 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 100% |
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 3, closed 0 (0%)
+
+No issues closed during the week.
+
+#### Flutterfire
+
+New Flutterfire issues triaged 8, closed 1 (12.50%).
+
+In total closed 20 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| user | 10.00% |
+| fixed | 25.00% |
+| no-response | 10.00% |
+| invalid | 10.00% |
+| solution-provided | 40.00% |
+| duplicate | 5.00% |
+
+#### FirebaseUI-Flutter
+
+New FirebaseUI-Flutter issues triaged 0, closed 0 (0%).
+
+In total closed 2 issue during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| no-response | 100.00% |
+
+
 ## 2024-01-12
 ### Notable issues
 
