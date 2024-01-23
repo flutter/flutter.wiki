@@ -8,7 +8,7 @@ The engine repository is where we build the library that executes Dart code. It 
 
 The flutter repository is where we build our framework that wraps the engine's APIs and makes them easy to use. This library is intentionally optional when using Flutter; it could be entirely replaced without affecting the engine.
 
-The plugins and packages repos are where we put the packages we ship to pub, each of which are also separate products.
+There's also the [packages](https://github.com/flutter/packages) repo is where we put the packages we ship to pub, each of which are also separate products.
 
 ## Clean separation
 
