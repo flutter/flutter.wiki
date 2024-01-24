@@ -10,18 +10,15 @@ From [Flutter tree dashboard](https://flutter-dashboard.appspot.com/#/build), a 
 [[/images/task_flake_test_runner.png|width=300px]]
 
 # Preventing flaky tests
-## Adding a new DeviceLab test
+## [Adding a new DeviceLab test](https://github.com/flutter/flutter/tree/master/dev/devicelab#writing-tests)
 DeviceLab tests are located under [`/dev/devicelab/bin/tasks`](https://github.com/flutter/flutter/tree/master/dev/devicelab/bin/tasks). If you plan to add a new DeviceLab test, please follow
 * Create a PR to add test files
   * Make sure an ownership entry is created for the test in [TESTOWNERS](https://github.com/flutter/flutter/blob/master/TESTOWNERS) file
-* Enable the test in the staging env. first for validation - make sure 50 consecutive successful runs without any flakiness issue
-  * How: add the new test to the appropriate platform in [devicelab_staging_config.star](https://github.com/flutter/infra/blob/master/config/devicelab_staging_config.star)
-  * Monitor the test execution in the [milo dashboard](https://ci.chromium.org/p/flutter/g/devicelab_staging/console)
-* If no flakiness issue pops up, then enable the test in the prod env. and you will see the new test in the [build dashboard](https://flutter-dashboard.appspot.com/#/build).
-  * How
-    * Add the new test to the appropriate platform in [devicelab_config.star](https://github.com/flutter/infra/blob/master/config/devicelab_config.star)
-    * Enable the test to [build dashboard](https://flutter-dashboard.appspot.com/#/build) by adding an entry in [.ci.yaml](https://github.com/flutter/flutter/blob/master/.ci.yaml)
-
+* Enable the test in staging pool first
+  * Use `bringup: true` in .ci.yaml
+  * Monitor the test execution in the [flutter dashboard](https://flutter-dashboard.appspot.com/#/build)
+* If no flakiness issue pops up, then enable the test in the prod env.
+  * Switch `bringup` to `true`.
 
 # Detecting flaky tests
 On a weekly basis, [an automation script](https://github.com/flutter/cocoon/blob/main/app_dart/lib/src/request_handlers/file_flaky_issue_and_pr.dart) will scan through test execution statistics over the past 15 days and identify top flaky ones
