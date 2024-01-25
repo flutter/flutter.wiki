@@ -420,9 +420,7 @@ Regions are maximally unindented before being injected into the markdown files (
 
 ### Swift Formatter
 
-Currently the CI does not run Swift formatter. You should install and run [swift-format](https://github.com/apple/swift-format) on your local machines (`swift-format format -i -r /path/to/your/code`). 
-
-If you also contribute to the flutter engine, there is [an issue](https://github.com/flutter/flutter/issues/41129#issuecomment-1400812109) with the swift-format under `depot_tools`. Make sure to set up the export path properly to run your own copy of swift-format instead of the one under `depot_tools`.  
+If you also contribute to the flutter engine, there is [an issue](https://github.com/flutter/flutter/issues/41129#issuecomment-1400812109) with the swift-format under `depot_tools`. Make sure to set up the export path properly to run [your own copy of `swift-format`](https://github.com/apple/swift-format) instead of the one under `depot_tools`.  
 
 ### Testing
 
