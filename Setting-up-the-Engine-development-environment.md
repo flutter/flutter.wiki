@@ -126,6 +126,13 @@ Simply place the function in your `.bashrc` or `.zshrc`, and then run `run_goma`
 If Goma stops working correctly for any reason, just re-run the command: `run_goma`
 
 ```bash
+###############################################################################
+## An idempotent command to automatically fetch and launch the correct Goma
+## distribution for building Flutter Engine.
+## 
+## Simply place this in your `.bashrc` or `.zshrc` and run `run_goma` in the
+## terminal you intend to use when building Flutter Engine.
+##
 function run_goma {
   set -x
 
