@@ -26,6 +26,10 @@ INTERNAL NOTE
 --> 
 
 ## Flutter 3.16 Changes
+
+### [3.16.9](https://github.com/flutter/flutter/releases/tag/3.16.9) (January 25, 2024)
+* [dart/54699](https://github.com/dart-lang/sdk/issues/54699) - Fix an issue that causes Flutter apps to freeze when breakpoints are added to multiple isolates at the same time and an issue that causes Flutter apps to crash during hot reload.
+
 ### [3.16.8](https://github.com/flutter/flutter/releases/tag/3.16.8) (January 17, 2024)
 * [dart/54494](https://github.com/dart-lang/sdk/issues/54494) - Fix Dart2js stack overflow in value range analysis.
 
