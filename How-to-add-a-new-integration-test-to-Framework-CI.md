@@ -59,96 +59,35 @@ Please refer to [steps-to-add-a-new-framework-test-shard](https://github.com/flu
 
 ## How to add an integration tests with Android emulator support
 
-In this section we will slowly build a new target for the `Linux` platform that will run in the `DeviceLab` with an Android emulator. Note: it is also supported in `Shard`.
+In this section we will build a new target for the `Linux` platform that will run in the `DeviceLab` with an Android emulator. Note: it is also supported in `Shard`.
 
 ### Name and platform
 
 To add a test in the Framework Repository with Android Emulators via the DeviceLab recipe, you will not have to do anything on the recipe side of the code as simply specifying the configuration will allow you to create an Android Emulator on demand. Using other custom tests will possibly require changes in the recipes repository.
 
-When adding a new target make sure that the target platform is `Linux`. This is done through the name of the target. This means that you can define your new target as something like:
+When adding a new target make sure that the target platform is `Linux_android_emu`. This is done through the name of the target. This means that you can define your new target as something like:
 
 ```yaml
-- name: linux new_test_to_add
+- name: Linux_android_emu new_test_to_add
 ```
 
-This tells the CI that you want to use the `Linux` platform and your test is named `new_test_to_add`. See [.ci.yaml] (https://github.com/flutter/cocoon/blob/main/CI_YAML.md) for more details.
-
-### Target dimensions
-
-When creating a test to run in the `DeviceLab you will need to add a `dimensions` field to the target at the top level. This is a way to tell the CI that we need a specific machine that supports the virtualization necessary to run an emulator. 
-
-You will need to add the following dimensions:
-
-```yaml
-dimensions:
-  kvm: "1",
-  cores: "8"
-```
-
-Building a new target for the `DeviceLab` with emulator support our target should look like this:
-
-```yaml
-- name: linux new_test_to_add
-  dimensions:
-    kvm: "1"
-    cores: "8"
-```
-
-### Specifying no attached device
-
-The next thing needed is to tell the CI framework that we would like to run without an attached device. This is done by specifying the `device_type` in the properties of the target.
-
-Adding this the new target should look like this:
-
-```yaml
-- name: linux new_test_to_add
-  dimensions:
-    kvm: "1"
-    cores: "8"
-  properties:
-    device_type: "none"
-```
-
-### Specifying API Level
-
-Finally in order to tell the CI to generate an Android emulator for the test you need to tell it which virtual device api level to use. This is done by adding a dependency for the api level as so:
-
-```yaml
-- name: linux new_test_to_add
-  dimensions:
-    kvm: "1"
-    cores: "8"
-  properties:
-    device_type: "none"
-    dependencies: >-
-      [
-        {"dependency": "android_virtual_device", "version": "34"}
-      ]
-```
-
-These three things are common to all emulator tests running within the framework repository. 
+This tells the CI that you want to use the `Linux` platform and your test is named `new_test_to_add`. See [.ci.yaml] (https://github.com/flutter/cocoon/blob/main/CI_YAML.md) for more details. The platform-level config already defines all necessary dimensions/properties that an emulator test needs.
 
 The `dimensions` are a way to use the correct machine type with the supported virtualization, the `dependency` on the android_virtual_device tells the recipes framework that an emulator was requested and which api level to use and finally the `device_type` tells it to use a machine without a connected device. This will avoid issues with multiple devices found during testing.
 
-### Putting it all together
+### Target configs
 
-So finally let us assume that we added a new `DeviceLab` test called the 'new_test_to_add' and that we already have our test file added into the flutter repo. Using the above we have the following target:
+Add any additional properties/dependencies your test may need.
 
 ```yaml
-- name: Linux new_test_to_add
+ name: Linux_android_emu new_test_to_add
     recipe: devicelab/devicelab_drone
-    dimensions:
-      kvm: "1"
-      cores: "8"
+    bringup: true
     properties:
-      device_type: "none"
       tags: >
-        ["devicelab", "linux", "hostonly"]
-      task_name: new_test_to_add
-      dependencies: >-
-        [
-          {"dependency": "android_virtual_device", "version": "34"}
-        ]
+        ["framework","hostonly","linux"]
+      task_name: android_views
+    timeout: 60
 ```
 
 You will notice that `task_name` is new and the `tags` are new. The `task_name` is the name of your test script (minus the .dart suffix) and the tags allow infra to perform statistical analysis based on these in order to monitor SLO for task times, execution time as well as many other metrics.
