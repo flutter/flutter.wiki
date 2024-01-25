@@ -126,17 +126,9 @@ Simply place the function in your `.bashrc` or `.zshrc`, and then run `run_goma`
 If Goma stops working correctly for any reason, just re-run the command: `run_goma`
 
 ```bash
-###############################################################################
-## An idempotent command to automatically fetch and launch the correct Goma
-## distribution for building Flutter Engine.
-## 
-## Simply place this in your `.bashrc` or `.zshrc` and run `run_goma` in the
-## terminal you intend to use when building Flutter Engine.
-##
 function run_goma {
   set -x
 
-  # Customize this to where you would like Goma to be installed.
   export GOMA_DIR="$HOME/flutter_goma"
 
   # Download client. Assumes cipd from depot_tools is on path.
@@ -153,8 +145,13 @@ function run_goma {
   # Kill Goma if it's currently running.
   killall compiler_proxy
 
-  # Authenticate
-  "$GOMA_DIR/goma_auth" login
+  # Check if we are logged into goma already.
+  "$GOMA_DIR/goma_auth" info
+  if [ $? -ne 0 ]
+  then
+    # Authenticate.
+    "$GOMA_DIR/goma_auth" login
+  fi
 
   # Start Goma
   GOMA_LOCAL_OUTPUT_CACHE_DIR="$GOMA_DIR/.goma_cache" "$GOMA_DIR/goma_ctl.py" ensure_start
