@@ -418,7 +418,7 @@ Regions are maximally unindented before being injected into the markdown files (
 
 3. After the plugin class is migrated to Swift, update `pluginClass` in `pubspec.yaml` ([example](https://github.com/flutter/packages/blob/617f9d99954fe394dc91258c431c9a2626921e08/packages/quick_actions/quick_actions_ios/pubspec.yaml#L16)). 
 
-### Swift Formatter
+### Format your Swift code
 
 1. Install [swift-format](https://github.com/apple/swift-format). If you also contribute to the flutter engine, there is [an issue](https://github.com/flutter/flutter/issues/41129#issuecomment-1400812109) with the swift-format under `depot_tools`. Make sure to set up the export path properly to run your own copy of `swift-format`. 
 
