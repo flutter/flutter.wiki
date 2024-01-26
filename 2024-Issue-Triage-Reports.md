@@ -1,3 +1,70 @@
+## 2024-01-26
+### Notable issues
+
+* [go_router_builder] universal link is not working with generated routes [#140909](https://github.com/flutter/flutter/issues/140909)
+* iOS 15+ save password prompt dismiss is pushing UI up and down [#112281](https://github.com/flutter/flutter/issues/112281)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 133, closed 32 (24.06%).
+
+In total closed 91 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 27.47% |
+| Fixed | 39.56% |
+| Invalid | 20.88% |
+| Solved | 12.09% |
+
+Issues closed due to inactivity: 29
+
+Size of backlog: 109
+
+#### Flutter/website
+
+New website issues triaged 3, closed 0 (0%)
+
+In total closed 2 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| fixed | 100% |
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 0, closed 0 (0%)
+
+No issues closed during the week.
+
+#### Flutterfire
+
+New Flutterfire issues triaged 19, closed 3 (15.79%).
+
+In total closed 16 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| user | 12.50% |
+| fixed | 12.50% |
+| no-response | 43.75% |
+| invalid | 18.75% |
+| solution-provided | 6.25% |
+| duplicate | 6.25% |
+
+#### FirebaseUI-Flutter
+
+New FirebaseUI-Flutter issues triaged 2, closed 0 (0%).
+
+In total closed 1 issue during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| user | 100.00% |
+
+
 ## 2024-01-19
 ### Notable issues
 
