@@ -26,7 +26,7 @@ This is because the packages in flutter/packages use a continuous release model 
 
 ### CHANGELOG
 
-All version changes must have an accompanying CHANGELOG update. Even version-exempt changes should usually update CHANGELOG by adding a special `NEXT` entry at the top of `CHANGELOG.md` (unless they only affect development of the package, such as test-only changes):
+All version changes must have an accompanying CHANGELOG update. Even version-exempt changes should often update CHANGELOG by adding a special `NEXT` entry at the top of `CHANGELOG.md` (unless they only affect development of the package, such as test-only changes):
 ```
 ## NEXT
 
@@ -36,9 +36,9 @@ All version changes must have an accompanying CHANGELOG update. Even version-exe
 ...
 ```
 
-This policy exists because some changes (e.g., updates to examples) that do not need to be published may still be of interest to clients of a package.
+This policy exists because some changes (e.g., certain updates to examples) that do not need to be published may still be of interest to clients of a package.
 
-(The `override: no changelog needed` label can be added to skip this check, but only if they are actually exempt per the policy above, or team members agree there is a compelling reason for a new exemption. Team members: please leave a comment when adding the `override` label explaining the reason for the override.)
+The tooling errs on the side of false positives, so will sometimes flag changes that should be exempt for one of the reasons listed above. In these cases, or if the reviewer feels that the change would not be relevant to package clients, they can add the `override: no changelog needed` label can to skip this check. Team members: please leave a comment when adding the `override` label explaining the reason for the override.
 
 #### CHANGELOG style
 
