@@ -1,3 +1,66 @@
+## 2024-02-02
+### Notable issues
+
+No major issues to report for this week 
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 140, closed 32 (22.86%).
+
+In total closed 90 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 22.22% |
+| Fixed | 37.78% |
+| Invalid | 20.00% |
+| Solved | 20.00% |
+
+Issues closed due to inactivity: 25
+
+Size of backlog: 101
+
+#### Flutter/website
+
+New website issues triaged 4, closed 0 (0%)
+
+In total closed 3 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| fixed | 100% |
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 2, closed 0 (0%)
+
+No issues closed during the week.
+
+#### Flutterfire
+
+New Flutterfire issues triaged 27, closed 1 (3.7%).
+
+In total closed 14 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| user | 14.29% |
+| fixed | 57.14% |
+| no-response | 21.43% |
+| solution-provided | 7.14% |
+
+#### FirebaseUI-Flutter
+
+New FirebaseUI-Flutter issues triaged 2, closed 1 (50%).
+
+In total closed 1 issue during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 100.00% |
+
 ## 2024-01-26
 ### Notable issues
 
