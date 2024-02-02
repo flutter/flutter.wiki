@@ -6,7 +6,10 @@ With branching and branch testability being supported for Flutter & Dart release
 **Note: This process applies to regressions from the previous release or serious bugs otherwise introduced by the current release.  Feature work is not considered for cherry-picking and will need to wait for the next release.**
 
 ## Automatically Creates a Cherry Pick Request
-If your cherry pick is expecting to have a merge conflict, please skip this section and following instructions in the FAQ section below to manually open a cherry pick request instead. 
+Eligibility:
+1. If your cherry pick is expecting to have a merge conflict, please skip this section and following instructions in the FAQ section below to manually open a cherry pick request instead. 
+2. Currently only works on framework PRs. Support for engine PRs are coming up soon (https://github.com/flutter/engine/pull/50265). 
+3. The PR to be cherry picked need to have a base commit after [https://github.com/flutter/flutter/pull/142058](https://www.google.com/url?q=https://github.com/flutter/flutter/pull/142058&sa=D&source=docs&ust=1706904517596608&usg=AOvVaw3cFfw8vyiBtY3EzM_N-PEi) if its Constraint
 
 For automatic cherry pick:
 1. Apply the `cp: beta` or `cp: stable` label to the pull request on flutter/flutter master. (you can find [beta](https://github.com/flutter/flutter/blob/beta/bin/internal/release-candidate-branch.version) and [stable](https://github.com/flutter/flutter/blob/stable/bin/internal/release-candidate-branch.version) candidate branch info by following the respective links)
