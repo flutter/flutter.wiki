@@ -17,7 +17,7 @@ For automatic cherry pick:
 3. If automatic cherry pick succeeds (no merge conflict), a new pull requested will be created. (you can find it under the pull request tab of flutter/flutter repository) Edit the cherry-pick details in the PR description of the generated pull request, and a release engineer will follow up on the request.
 4. If automatic cherry pick fails, a comment will be left on the original PR. In this case you will need to follow instructions in the FAQ section below to manually create a cherry pick PR.
 
-For manual cherry pick:
+For manual cherry pick:<br >
 refer to the FAQ section below
 
 ## Frequently asked questions
