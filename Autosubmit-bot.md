@@ -25,6 +25,16 @@ The Autosubmit bot will make several other checks to determine viability of the 
 * merge-ability - this is a GitHub status that says the code can be merged into the mainline branch.
 * code conflicts - the bot will check for this and notify the author in the event conflicts happen before merging of the pull request.
 
+## Submitting a Revert Request
+Autosubmit can also undo a change automatically simply by adding a label and a comment to a pull request. By adding the label 'revert' to a closed pull request the autosubmit bot will know to create a new request to revert this change and provide the specified reason in the body of the resulting revert request.
+
+## Conditions on creating a Revert Request
+* The initiator of the revert request must be a member of the flutter-hackers team.
+* The pull request being targeted for revert must have been merged less than 24 hours ago.
+* The initiator of the revert must supply a reason for the revert. In order to do this they must add a comment that begins with 'Reason for revert:' and then supply a reason for the revert.
+
+If an empty reason is supplied then the 'revert' label will be removed and a comment supplied that you must supply a reason.
+
 # How it Works
 ## Basic Design
 The Autosubmit bot is a service hosted within GCP that listens to GitHub's webhook events utilizing PubSub to store the messages it is interested in for further processing. A cron job calls the service every two minutes to look for new events from GitHub to see if any new pull requests need to be processed.
