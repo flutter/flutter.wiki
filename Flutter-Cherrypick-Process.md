@@ -7,12 +7,11 @@ With branching and branch testability being supported for Flutter & Dart release
 
 ## Automatically Creates a Cherry Pick Request
 Eligibility:
-1. If your cherry pick is expecting to have a merge conflict, please skip this section and following instructions in the FAQ section below to manually open a cherry pick request instead. 
-2. Currently only works on framework PRs. Support for engine PRs are coming up soon (https://github.com/flutter/engine/pull/50265). 
-3. The PR to be cherry picked need to have a base commit after [https://github.com/flutter/flutter/pull/142058](https://www.google.com/url?q=https://github.com/flutter/flutter/pull/142058&sa=D&source=docs&ust=1706904517596608&usg=AOvVaw3cFfw8vyiBtY3EzM_N-PEi)
+1. If your cherry pick is expecting to have a merge conflict, please skip this section and follow instructions in the FAQ section below to manually open a cherry pick request instead. 
+2. works on framework PRs that have a base commit after [01/24/2024](https://www.google.com/url?q=https://github.com/flutter/flutter/pull/142058&sa=D&source=docs&ust=1706904517596608&usg=AOvVaw3cFfw8vyiBtY3EzM_N-PEi), and works on engine PRs that have a base commit after [02/06/2024](https://github.com/flutter/engine/pull/50265)
 
 For automatic cherry pick:
-1. Apply the `cp: beta` or `cp: stable` label to the pull request on flutter/flutter master. (you can find [beta](https://github.com/flutter/flutter/blob/beta/bin/internal/release-candidate-branch.version) and [stable](https://github.com/flutter/flutter/blob/stable/bin/internal/release-candidate-branch.version) candidate branch info by following the respective links)
+1. Add the `cp: beta` or `cp: stable` label to the pull request on flutter/flutter master. (you can find [beta](https://github.com/flutter/flutter/blob/beta/bin/internal/release-candidate-branch.version) and [stable](https://github.com/flutter/flutter/blob/stable/bin/internal/release-candidate-branch.version) candidate branch info by following the respective links)
 2. Wait about 30 seconds.
 3. If automatic cherry pick succeeds (no merge conflict), a new pull requested will be created. (you can find it under the pull request tab of flutter/flutter repository) Edit the cherry-pick details in the PR description of the generated pull request, and a release engineer will follow up on the request.
 4. If automatic cherry pick fails, a comment will be left on the original PR. In this case you will need to follow instructions in the FAQ section below to manually create a cherry pick PR.
