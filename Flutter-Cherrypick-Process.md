@@ -7,7 +7,7 @@ With branching and branch testability being supported for Flutter & Dart release
 
 ## Automatically Creates a Cherry Pick Request
 Eligibility:
-1. If your cherry pick is expecting to have a merge conflict, please skip this section and follow instructions in the FAQ section below to manually open a cherry pick request instead. 
+1. If your cherry pick is expecting to have a merge conflict, please skip this section and follow instructions in the FAQ section below to manually open a cherry pick request instead. (e.g. PRs that contain change to .ci.yaml files are very likely to hit a merge conflict)
 2. works on framework PRs that have a base commit after [01/24/2024](https://www.google.com/url?q=https://github.com/flutter/flutter/pull/142058&sa=D&source=docs&ust=1706904517596608&usg=AOvVaw3cFfw8vyiBtY3EzM_N-PEi), and works on engine PRs that have a base commit after [02/06/2024](https://github.com/flutter/engine/pull/50265)
 
 For automatic cherry pick:
