@@ -1,3 +1,69 @@
+## 2024-02-09
+### Notable issues
+
+Cupertino icons are misaligned in latest beta [#143069](https://github.com/flutter/flutter/issues/143069)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 138, closed 43 (31.16%).
+
+In total closed 97 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 35.05% |
+| Fixed | 30.93% |
+| Invalid | 22.68% |
+| Solved | 11.34% |
+
+Issues closed due to inactivity: 35
+
+Size of backlog: 81
+
+#### Flutter/website
+
+New website issues triaged 3, closed 1 (33.33%)
+
+In total closed 1 issue during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| invalid | 100% |
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 1, closed 0 (0%)
+
+No issues closed during the week.
+
+#### Flutterfire
+
+New Flutterfire issues triaged 16, closed 2 (12.5%).
+
+In total closed 19 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| user | 10.53% |
+| fixed | 52.63% |
+| no-response | 21.05% |
+| solution-provided | 5.26% |
+| duplicate | 10.53% |
+
+#### FirebaseUI-Flutter
+
+New FirebaseUI-Flutter issues triaged 3, closed 0 (0%).
+
+In total closed 2 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| no-response | 50.00% |
+| solution-provided | 50.00% |
+
+
 ## 2024-02-02
 ### Notable issues
 
