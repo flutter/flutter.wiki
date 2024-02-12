@@ -16,7 +16,7 @@ Any change that needs to be published in order to take effect must update the ve
 - Non-code changes that we make to future-proof development in some way, but don't directly benefit clients. Examples of this include
     - Updating the minimum Dart or Flutter SDK for all packages when we adjust our test matrix.
     - Updating the minimum OS version of plugins to match changes to [Flutter support](https://docs.flutter.dev/reference/supported-platforms) (on `stable`).
-    - Updating the `compileSdkVersion` of Android plugin implementations.
+    - Updating the `compileSdk` of Android plugin implementations.
 
   (Unless you are a member of the Flutter team, you are likely not making changes that fall under this exemption.)
 
