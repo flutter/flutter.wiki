@@ -160,7 +160,7 @@ These steps build the desktop embedding, and the engine used by `flutter test` o
 
 4. `ninja -C out/host_debug_unopt` to build a desktop unoptimized binary.
     * If you skipped `--unoptimized`, use `ninja -C out/host_debug` instead.
-    * For Googlers, consider also using the `--goma` flag with gn, then building with `autoninja` to parallelize the build using Goma.
+    * For Googlers, consider also using the `--goma` flag with `gn` to parallelize the build using Goma.
 
 See [[The flutter tool]] for instructions on how to use the `flutter` tool with a local engine.
 You will typically use the `host_debug_unopt` build in this setup. Modifying dart sources in the engine will
@@ -320,7 +320,7 @@ ninja -C $ENGINE_DIR/out/fuchsia_debug_x64 flutter/shell/platform/fuchsia
 
   * If you used `--unoptimized`, use `ninja -C out/fuchsia_debug_unopt_x64` instead.
   * If you used `--runtime-mode=profile`, use `ninja -C out/fuchsia_profile_x64` instead.
-  * For Googlers, consider also using the `--goma` flag with `gn`, then building with `autoninja` to parallelize the build with Goma.
+  * For Googlers, consider also using the `--goma` flag with `gn` to parallelize the build with Goma.
 
 #### Deploying to Fuchsia
 
