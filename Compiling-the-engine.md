@@ -204,186 +204,49 @@ Also, be sure that Python27 is before any other python in your Path.
 
 ## Compiling for Fuchsia
 
-**If you're compiling and running a Fuchsia unit test locally, follow [these instructions](https://github.com/flutter/engine/blob/main/shell/platform/fuchsia/unit_tests.md) instead.**
+### Build components for Fuchsia
 
-**If you're compiling and running a Fuchsia integration test locally, follow [these instructions](https://github.com/flutter/engine/tree/main/shell/platform/fuchsia/flutter/tests/integration) instead.**
+1. If you'd like to run tests locally, run `gclient config --custom-var=run_fuchsia_emu=True` then `gclient sync`.
 
-These steps build the Fuchsia embedding (flutter_runner) and test FAR files that can be deployed to a Fuchsia device.
+It will set `"run_fuchsia_emu": True` in `"custom_vars"` section in `.gclient` file, and download necessary binaries and images to run tests on fuchsia emulators.
 
-Note these instructions assume use of `x64`, if `arm64` is needed then just substitute as appropriate.
+You will also need kvm enabled, or nested virtualization on the gcloud VMs. Fuchsia and the tests will all be executed on the qemu.
 
-Note these instructions assume the use of the $FUCHSIA_DIR and $ENGINE_DIR environment variables.  These point to the root of your Fuchsia source tree and the root of the Flutter engine source tree (src/ in your Flutter gclient checkout) respectively.
-
-### Fuchsia Source Checkout
-
-Testing the Fuchsia embedding requires a Fuchsia source checkout.  To get one, go to https://fuchsia.dev/fuchsia-src/get-started and follow the instructions to sync and build a Fuchsia checkout.  The `workstation` (e.x. `fx set workstation.nuc`) product uses Flutter as its primary shell and is the primary way of testing Flutter on Fuchsia changes.
-
-### IMPORTANT: Dart Version synchronization on Fuchsia
-
-The Fuchsia tree consumes the `flutter_runner` and associated Dart SDK as a set of prebuilts.  Flutter apps within the Fuchsia tree are built against the version of the Dart SDK in these prebuilts.  Because of this fact, developers must be careful to avoid any skew between the version of Dart VM built into the `flutter_runner` binary and the version of the Dart SDK & VM used by the Flutter toolchain (to compile Flutter apps from Dart code).  If there is any mismatch at all between the runner and toolchain, a runtime error results and Flutter won't work at all.
-
-There are two ways to build and deploy the Flutter and Dart runners for Fuchsia:
-
-1. Using scripts (easy and fast).
-2. Manually using git, GN and ninja (difficult and time-consuming but gives you more control over each step). We keep this workflow around for reference when the scripts do not work.
-
-### (NEW) Build and deploy the Flutter/Dart runners using scripts
-
-1. Set `$FUCHSIA_DIR` to your Fuchsia checkout and `$ENGINE_DIR` to the `src/` folder of your Engine checkout. For example for zsh, add these lines to your `~/.zprofile`:
-
-```sh
-export FUCHSIA_DIR=~/fuchsia
-export ENGINE_DIR=~/engine/src
-```
-
-2. Checkout the version of Flutter Engine that is used by Fuchsia.
-
-```sh
-$ENGINE_DIR/flutter/tools/fuchsia/devshell/checkout_fuchsia_revision.sh
-```
-
-3. Cherry-pick a script fix that hasn't landed in Fuchsia's revision yet.
+2. Prepare and build
 
 ```
-git -C $ENGINE_DIR/flutter cherry-pick -c abc70c72da3e157c65f5ed523d6fd7fdf9680840
+./flutter/tools/gn --fuchsia --no-lto
 ```
 
-4. Build and deploy the Flutter runners.
+  * It will create a `out/fuchsia_debug_x64`.
+  * Use `--fuchsia-cpu arm64` to build components for arm64. It will be created in a folder `out/fuchsia_debug_arm64`.
+  * Use `--runtime-mode=release` or `--runtime-mode=profile` to select other profiles as other platforms.
+  * Ignore `--no-lto` to use lto or link-time optimization.
 
-```sh
-$ENGINE_DIR/flutter/tools/fuchsia/devshell/build_and_copy_to_fuchsia.sh --no-lto
+```
+ninja -C out/fuchsia_debug_x64 -k 0
 ```
 
-  * Pass `--unoptimized` to disable C++ compiler optimizations.
-  * Add `--fuchsia-cpu x64` or `--fuchsia-cpu arm64` to target a particular architecture.  The default is x64.
-  * Add `--runtime-mode debug` or `--runtime-mode profile` to switch between JIT and AOT builds.  These correspond to a vanilla Fuchsia build and a `--release` Fuchsia build respectively.  The default is debug/JIT builds.
-  * Add `--no-prebuilt-dart-sdk` if you're testing changes to the Dart SDK in `third_party/dart`.
-  * For Googlers, add the `--goma` argument when using goma (speeds up the build), and add the `--xcode-symlinks` argument when using goma on macOS.
-  * Remove `--no-lto` if you care about performance or binary size; unfortunately it results in a *much* slower build.
+  * It builds all but ignores known errors.
+  * Or specify following targets to avoid using `-k 0`.
 
-5. Build and run Fuchsia using the instructions provided by `build_and_copy_to_fuchsia.sh`.
-
-### (OLD) Build and deploy the Flutter/Dart runners manually
-
-1. Update the Flutter Engine repo:
-
-```sh
-git -C $ENGINE_DIR/flutter checkout main
-git -C $ENGINE_DIR/flutter pull -p upstream
+```
+flutter/shell/platform/fuchsia:fuchsia \
+flutter/shell/platform/fuchsia/dart_runner:dart_runner_tests \
+fuchsia_tests
 ```
 
-2. If you want to checkout a specific git revision:
+  * Use `autoninja` if it's available.
+  * `-C out/fuchsia_release_x64` for release build; other configurations are similar with a different folder name in `out/`.
 
-```sh
-git -C $ENGINE_DIR/flutter checkout <hash>
+3. Run all tests locally
+
+```
+python3 flutter/tools/fuchsia/with_envs.py flutter/testing/fuchsia/run_tests.py
 ```
 
-To retrieve the version of Flutter engine in your Fuchsia source tree for this step, run:
-
-```sh
-cat $FUCHSIA_DIR/integration/jiri.lock | grep -A 1 "\"package\": \"flutter/fuchsia\""
-```
-
-Then checkout that git hash in step 2 under "Build the engine".
-
-If there are local changes to the Flutter engine that you want to test, make sure to base them on top of this revision.
-
-```sh
-git -C $ENGINE_DIR/flutter checkout -b <desired branch name>
-<....make your changes here and commit them...>
-```
-
-3. Update your dependencies:
-
-```sh
-cd $ENGINE_DIR
-gclient sync
-```
-
-4. Prepare your build files:
-
-```sh
-$ENGINE_DIR/flutter/tools/gn --fuchsia --no-lto
-```
-
-  * WARNING: see note `--unoptimized` disables C++ compiler optimizations. On macOS, binaries are emitted unstripped; on Linux, unstripped binaries are emitted  Note that tests and production components downstream don't use this flag.  It might be broken.  Use at your own risk.
-  * Add `--fuchsia-cpu=x64` or `--fuchsia-cpu=arm64` to target a particular architecture.  The default is x64.
-  * Add `--runtime-mode=debug` or `--runtime-mode=profile` to switch between JIT and AOT builds.  These correspond to a vanilla Fuchsia build and a `--release` Fuchsia build respectively.  The default is debug/JIT builds.
-  * For Googlers, add the `--goma` argument when using goma, and add the `--xcode-symlinks` argument when using goma on macOS.
-  * Remove `--no-lto` if you care about performance or binary size; unfortunately it results in a *much* slower build.
-
-5. Build a Fuchsia binary:
-
-```sh
-ninja -C $ENGINE_DIR/out/fuchsia_debug_x64 flutter/shell/platform/fuchsia
-``` 
-
-  * If you used `--unoptimized`, use `ninja -C out/fuchsia_debug_unopt_x64` instead.
-  * If you used `--runtime-mode=profile`, use `ninja -C out/fuchsia_profile_x64` instead.
-  * For Googlers, consider also using the `--goma` flag with `gn` to parallelize the build with Goma.
-
-#### Deploying to Fuchsia
-
-To test changes, you will first want to make all of the Flutter prebuilts writable:
-
-```sh
-chmod -R +w $FUCHSIA_DIR/prebuilt/third_party/flutter
-```
-
-After deploying any wanted changes to the Fuchsia checkout, update your Fuchsia device with any changes you made:
-
-```sh
-cd $FUCHSIA_DIR
-fx build && fx ota
-```
-
-#### Registering debug symbols
-
-You can register debug symbols for all engine artifacts to your Fuchsia checkout.  You need to do this once (and only once) for each subfolder under out/ you are interested in:
-
-```sh
-$ENGINE_DIR/fuchsia/sdk/linux/tools/x64/ffx debug symbol-index add $ENGINE_DIR/out/fuchsia_debug_x64/.build-id --build-dir $ENGINE_DIR/out/fuchsia_debug_x64
-```
-
-**Note:** Because of [fxbug.dev/45484](https://fxbug.dev/45484), `fx log` may have issues symbolize logs on other machines. It is recommended to run `fx log` from the same machine that you build from.
-
-#### Deploying flutter_runner
-
-First copy the `flutter_runner` binary itself to your Fuchsia checkout. For standard debug builds:
-
-```sh
-cp $ENGINE_DIR/out/fuchsia_debug_x64/flutter_jit_runner-0.far $FUCHSIA_DIR/prebuilt/third_party/flutter/x64/debug/jit/flutter_jit_runner-0.far
-```
-
-For `--release` Fuchsia builds (you must build Flutter with `--runtime-mode=profile`):
-
-```sh
-cp $ENGINE_DIR/out/fuchsia_profile_x64/flutter_aot_runner-0.far $FUCHSIA_DIR/prebuilt/third_party/flutter/x64/profile/aot/flutter_aot_runner-0.far
-```
-
-If you are changing the native hooks in `dart:ui`, `dart:zircon`, or `dart:fuchsia` you'll also want to update the `flutter_runner_patched_sdk` that is used in your fuchsia checkout (note the use of AOT/release in the destination, that is intentional).  Run:
-
-```sh
-cp -ra $ENGINE_DIR/out/fuchsia_debug_x64/flutter_runner_patched_sdk/* $FUCHSIA_DIR/prebuilt/third_party/flutter/x64/release/aot/flutter_runner_patched_sdk/
-```
-
-#### Deploying dart_runner
-
-Copy the `dart_runnner` binary to your Fuchsia checkout. For standard debug builds:
-
-```sh
-cp $ENGINE_DIR/out/fuchsia_debug_x64/dart_jit_runner-0.far $FUCHSIA_DIR/prebuilt/third_party/flutter/x64/debug/jit/dart_jit_runner-0.far
-```
-
-For `--release` Fuchsia builds (you must build Flutter with `--runtime-mode=profile`):
-
-```sh
-cp $ENGINE_DIR/out/fuchsia_profile_x64/dart_aot_runner-0.far $FUCHSIA_DIR/prebuilt/third_party/flutter/x64/profile/aot/dart_aot_runner-0.far
-```
-
-#### Running tests
-
-You can follow [this guide](https://github.com/flutter/engine/blob/main/shell/platform/fuchsia/unit_tests.md) to run the unit tests locally.
+  * It runs the tests in `out/fuchsia_debug_x64` by default. According to the configuration, it may take 5 minutes with regular gtest output to the terminal.
+  * Add `fuchsia_release_x64` at the end of the command for release build; other configurations are similar with a different folder name in `out/`.
 
 ## Compiling for the Web
 
