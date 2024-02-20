@@ -16,7 +16,7 @@ Make sure you have the following dependencies available:
  * An ssh client (used to authenticate with GitHub).
  * `python3` (used by many of our tools, including `gclient`).
  * **Chromium's
-   [depot_tools](https://commondatastorage.googleapis.com/chrome-infra-docs/flat/depot_tools/docs/html/depot_tools_tutorial.html#_setting_up)**
+   [depot_tools](https://commondatastorage.googleapis.com/chrome-infra-docs/flat/depot_tools/docs/html/depot_tools_tutorial.html#_setting_up)** (Which includes gclient)
     * Add the `depot_tools` directory to the *front* of your `PATH`.
  * On macOS and Linux: `curl` and `unzip` (used by `gclient sync`).
  * On Linux: The `pkg-config` package.
