@@ -98,7 +98,7 @@ able to assist you will be reduced.
 
 ## Locking an issue
 
-Closed issues that haven't received any activity in a [few weeks](https://github.com/flutter/flutter/blob/master/.github/lock.yml#L4)
+**Closed** issues that haven't received any activity in a [few weeks](https://github.com/flutter/flutter/blob/master/.github/lock.yml#L4)
 are automatically locked by a [bot](https://github.com/apps/lock). This is
 done to encourage developers to file new bugs, instead of piling comments
 on old ones.
