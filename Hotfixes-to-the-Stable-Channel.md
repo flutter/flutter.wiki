@@ -24,6 +24,10 @@ https://github.com/flutter/flutter/wiki/Hotfix-Documentation-Best-Practices
 
 INTERNAL NOTE
 --> 
+## Flutter 3.19 Changes
+
+### [3.19.1](https://github.com/flutter/flutter/releases/tag/3.19.1) (February 21, 2024)
+* [flutter/143574](https://github.com/flutter/flutter/issues/143574) - Fixes flutter web not allow `--flavor` while launching.
 
 ## Flutter 3.16 Changes
 
