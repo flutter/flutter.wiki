@@ -460,7 +460,7 @@ When deprecating features, be aware that *you* will not by default be informed w
 
 Deprecations are removed in a consistent "first-in-first-out" fashion. The lifetime for a Flutter deprecation is 1 year after reaching the stable channel, or after 4 stable releases, whichever is longer. Deprecations are still subject to the policy described on the [breaking changes page](https://flutter.dev/docs/release/breaking-changes) of the website. Where possible, prepare the dart fix tools and write appropriate migrations guides.
 
-This policy is currently enforced for `package:flutter` and `package:flutter_test`.
+This policy is currently enforced for `package:flutter`, `package:flutter_driver`, and `package:flutter_test`.
 
 ## Skipped Tests
 
