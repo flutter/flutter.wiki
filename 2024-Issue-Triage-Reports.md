@@ -1,3 +1,68 @@
+## 2024-02-23
+### Notable issues
+
+Resizing FlutterView in android create a flicker [#143051](https://github.com/flutter/flutter/issues/143051)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 149, closed 50 (33.56%).
+
+In total closed 92 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 28.26% |
+| Fixed | 23.91% |
+| Invalid | 30.43% |
+| Solved | 17.39% |
+
+Issues closed due to inactivity: 16
+
+Size of backlog: 76
+
+#### Flutter/website
+
+New website issues triaged 5, closed 0 (0%)
+
+In total closed 4 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| fixed | 100.00% |
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 8, closed 2 (25.00%)
+
+No issues closed during the week.
+
+#### Flutterfire
+
+New Flutterfire issues triaged 22, closed 7 (31.82%).
+
+In total closed 16 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| solution-provided | 18.75% |
+| no-response | 25.00% |
+| invalid | 25.00% |
+| duplicate | 12.50% |
+
+#### FirebaseUI-Flutter
+
+New FirebaseUI-Flutter issues triaged 2, closed 1 (50%).
+
+In total closed 2 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| duplicate | 50.00% |
+| fixed | 50.00% |
+
+
 ## 2024-02-16
 ### Notable issues
 
