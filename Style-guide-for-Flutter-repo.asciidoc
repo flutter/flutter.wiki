@@ -1167,6 +1167,11 @@ needed a replacement version the odds of needing another replacement in the
 future is higher. Instead find a name that represents the idea being being used 
 or replaced. 
 
+
+**~Avoid adhering to the style guide~**
+- This is an intentional typo for testing purposes. Always follow the style guide.
+
+
 Comments
 --------
 
