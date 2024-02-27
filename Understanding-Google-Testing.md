@@ -2,28 +2,21 @@
 
 ![Screenshot 2023-02-24 at 3 45 33 PM](https://user-images.githubusercontent.com/38773539/221321907-edaca6c3-2165-4bfe-b436-00fcd64e820e.png)
 
-## Validation Pipeline (2 hours total)
+## Validation Pipeline (60 minutes total)
 
-1. Triggering google testing (30 minutes)
+1. Triggering google testing (<1 minute)
 
-   Google Testing does not start until a Flutter hacker has approved the PR. (This rule applies regardless of who the author is.)
-After the PR is approved, it takes an average of 25 minutes for "Google Testing" to show up in the check runs.
+   Google testing starts once an approval from a Flutter hacker is given. For Googlers, the check is run immediately. Google testing is triggered on GitHub webhooks, and uses a 30 minute cron job to backfill when webhooks are dropped.
 
 2. Running google testing (30 minutes)
 
    A subset of tests have been selected to run on presubmit as our smoke test suite. This gives quick, high coverage for PRs without running everything.
 
-3. Propagating results back to Github (60 minutes)
+3. Propagating results back to Github (30 minutes)
 
    Once Google Testing finishes, it takes up to 1 hour for the results to be propagated back to Github. Once the result is available on Github, it will show "Google Testing" as either "success" or "failure".
 
 ## Common issues
-
-### The check has been stuck pending for several hours
-
-Try rebasing your PR with tip of tree. If your PR is older than what's in Google, there can be merge conflicts that cannot be resolved. This is a known bug that we're working on.
-
-If an internal patch was applied to your PR, that is know to break the check as well.
 
 ### There's goldens failures on my PR, but those are expected
 
@@ -31,13 +24,13 @@ If a Googler has verified the goldens are expected, the Googler can update inter
 
 ### My PR got reverted due to it breaking Google, but the check never ran on presubmit!
 
-This is a rare race condition where your PR was submitted shortly after getting approved. Due to the infra only scraping every 10 mins, you can submit without it ever running. We suggest using the "autosubmit" label as it'll ensure this check gets run before submitted.
+As of January 2024, Google testing is using webhooks to power most of the validation. In the rare case this happens, please file a bug and add "team-google-testing" as the label to it so we can see what went wrong.
 
 ### My PR has an infra error
 
-Generally, a Googler is required to investigate the infra error. As of Sep 2023, the most common infra error was for merge conflicts.
+Use the GitHub check run UI to rerun. If it goes from failing -> passing, it will be marked as a flake. The team that owns Google testing monitors the flake rate, and is working to get it under <1%.
 
-A merge conflict could happen when the base commit of your pull request is newer than the base commit of flutter in Google code base. Generally, waiting a day and rebasing will fix the conflicts. 
+If the issue is not a flake, a Googler is necessary to investigate the infra error. As of Feb 2024, the most common infra error is related to race conditions when creating the internal CL for testing.
 
 #### What if the failure is expected or unrelated to my change?
 
