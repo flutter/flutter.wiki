@@ -26,6 +26,9 @@ INTERNAL NOTE
 --> 
 ## Flutter 3.19 Changes
 
+### [3.19.2](https://github.com/flutter/flutter/releases/tag/3.19.2) (February 28, 2024)
+* [flutter/143886](https://github.com/flutter/flutter/issues/143886) - Hot fixes package:unified_analytics version to 5.8.0+1.
+
 ### [3.19.1](https://github.com/flutter/flutter/releases/tag/3.19.1) (February 21, 2024)
 * [flutter/143574](https://github.com/flutter/flutter/issues/143574) - Fixes flutter web not allow `--flavor` while launching.
 
