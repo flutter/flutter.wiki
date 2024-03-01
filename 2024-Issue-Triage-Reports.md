@@ -1,3 +1,67 @@
+## 2024-03-01
+### Notable issues
+
+- [Impeller] CupertinoDatePicker might cause text on screen to glitch. [#144331](https://github.com/flutter/flutter/issues/144331)
+- Font weight is too light in light mode and too heavy in dark mode [#120857](https://github.com/flutter/flutter/issues/120857). 
+Some users are requesting that this be looked at again and re-prioritized (with a higher priority) if possible. 
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 143, closed 39 (23.17%).
+
+In total closed 85 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| Duplicate  | 22.4% |
+| Fixed | 336.5% |
+| Invalid | 32.9% |
+| Solved | 8.2% |
+
+Issues closed due to inactivity: 20
+
+Size of backlog: 80
+
+#### Flutter/website
+
+New website issues triaged 9, closed 0 (0%)
+
+In total closed 1 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| invalid | 100% |
+
+#### dart-lang/site-www
+
+New dart-lang/site-www issues triaged 4, closed 0 (0%)
+
+No issues closed during the week.
+
+#### Flutterfire
+
+New Flutterfire issues triaged 14, closed 2 (27.27%).
+
+In total closed 24 issues during the week.
+
+| Reason for closing  |  |
+| -- | -- |
+| fixed | 33.3% |
+| duplicate  | 12.5% |
+| invalid | 16.7% |
+| no-response | 16.7% |
+| solution-provided | 8.3% |
+| user issue | 4.2% |
+
+#### FirebaseUI-Flutter
+
+New FirebaseUI-Flutter issues triaged 1, closed 0 (0%).
+
+In total, closed 0 issues during the week 
+
+
 ## 2024-02-23
 ### Notable issues
 
