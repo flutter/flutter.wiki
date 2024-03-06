@@ -79,6 +79,7 @@ In general the flow chart for team assignment is as follows, stopping as soon as
   - If the issue is about a first-party package, also add `fyi-ecosystem`.
 - If it's about one of our games templates, add `team-games`.
 - If it's about the Flutter engine, add `team-engine`.
+- If it's about text fields or other text input issues, add `team-text-input`.
 - If it's about the Flutter framework, add `team-framework`.
 - If it's about the Flutter tool, add `team-tool`.
 - If it's about a first-party package:
