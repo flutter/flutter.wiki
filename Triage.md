@@ -324,7 +324,7 @@ Web issue triage is covered by two meetings. Urgent P0-P2 issues discussed at th
 To add a team:
 
 * Create the `team-*`, `triaged-*`, and `fyi-*` labels with the same colors as other teams' labels.
-* Add the team to the list of teams in the triage bot ([the `GitHubSettings.teams` set](https://github.com/flutter/cocoon/blob/main/triage_bot/lib/engine.dart#L50)).
+* Add the team to the list of teams in the triage bot ([the `GitHubSettings.teams` set](https://github.com/flutter/cocoon/blob/main/triage_bot/lib/engine.dart#L50)) and tell Hixie so he can restart the bot.
 * Add the team to the list of excluded labels in the link at the top of this page.
 * Add a section above with the incoming issue list and P0 issue list.
 
