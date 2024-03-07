@@ -32,10 +32,10 @@ INTERNAL NOTE
 * [dart/55095](https://github.com/dart-lang/sdk/issues/55095) - ​​Disallows certain types involving extension types from being used as the operand of an `await` expression, unless the extension type itself implements`Future`.
 
 ### [3.19.2](https://github.com/flutter/flutter/releases/tag/3.19.2) (February 28, 2024)
-* [flutter/143886](https://github.com/flutter/flutter/issues/143886) - Hot fixes package:unified_analytics version to 5.8.0+1.
+* [flutter/143886](https://github.com/flutter/flutter/issues/143886) - Fixes a parsing issue that caused the Flutter tool to crash in some circumstances. 
 
 ### [3.19.1](https://github.com/flutter/flutter/releases/tag/3.19.1) (February 21, 2024)
-* [flutter/143574](https://github.com/flutter/flutter/issues/143574) - Fixes flutter web not allow `--flavor` while launching.
+* [flutter/143574](https://github.com/flutter/flutter/issues/143574) - Fixes an issue in Flutter web builds that disallowed the use of`--flavor` while launching.
 
 ## Flutter 3.16 Changes
 
