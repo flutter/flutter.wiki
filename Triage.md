@@ -75,11 +75,12 @@ In general the flow chart for team assignment is as follows, stopping as soon as
   - Otherwise, add `team-infra`.
 - If it's about Impeller, add `team-engine`.
 - If it's about Cupertino or Material Design, add `team-design`.
+- If it's about text fields or other user-facing text input issues, add `team-text-input`.
+  - If it's specific to a single platform, also add that platform's fyi label.
 - If it's specific to a single platform, add that platform's team (`team-android`, `team-desktop`, `team-ios`, or `team-web`).
   - If the issue is about a first-party package, also add `fyi-ecosystem`.
 - If it's about one of our games templates, add `team-games`.
 - If it's about the Flutter engine, add `team-engine`.
-- If it's about text fields or other text input issues, add `team-text-input`.
 - If it's about the Flutter framework, add `team-framework`.
 - If it's about the Flutter tool, add `team-tool`.
 - If it's about a first-party package:
