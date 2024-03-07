@@ -26,6 +26,11 @@ INTERNAL NOTE
 --> 
 ## Flutter 3.19 Changes
 
+### [3.19.3](https://github.com/flutter/flutter/releases/tag/3.16.3) (March 07, 2024)
+* [flutter/144565](https://github.com/flutter/flutter/issues/144565) - Fixes a tool crash when attempting to render a frame with raster stats on an application with the Impeller backend.
+* [dart/55057](https://github.com/dart-lang/sdk/issues/55057) - Fixes an issue in dart2js where object literal constructors in interop extension types would fail to compile without an `@JS` annotation on the library.
+* [dart/55095](https://github.com/dart-lang/sdk/issues/55095) - ​​Disallows certain types involving extension types from being used as the operand of an `await` expression, unless the extension type itself implements`Future`.
+
 ### [3.19.2](https://github.com/flutter/flutter/releases/tag/3.19.2) (February 28, 2024)
 * [flutter/143886](https://github.com/flutter/flutter/issues/143886) - Hot fixes package:unified_analytics version to 5.8.0+1.
 
