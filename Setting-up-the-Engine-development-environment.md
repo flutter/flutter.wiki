@@ -26,6 +26,7 @@ Make sure you have the following dependencies available:
  * On macOS: 
    - Install the latest Xcode.
    - On Apple Silicon arm64 Macs, install the Rosetta translation environment by running `softwareupdate --install-rosetta`.
+   - Install Oracle's Java JDK, version 1.8 or later.
  * Recommended for Googlers: Goma for distributed builds. See more on this below.
 
 You do not need to install [Dart](https://www.dartlang.org/downloads/linux.html).
@@ -36,74 +37,55 @@ step. Similarly for the Android SDK, it is downloaded by the `gclient sync` step
 
 Run the following steps to set up your environment:
 
-1. Configure your machine with an SSH key that is known to github by
-   following the directions [here](https://help.github.com/articles/generating-ssh-keys/).
-1. Fork `https://github.com/flutter/engine` into your own GitHub account. Do not clone
-   it locally. `gclient` will do that for you in a later step.
-1. Non-Googler Windows users should set the following environment variables to point
-   `depot_tools` to their Visual Studio installation directory:
-   * `DEPOT_TOOLS_WIN_TOOLCHAIN=0`
-   * `GYP_MSVS_OVERRIDE_PATH=C:\Program Files\Microsoft Visual Studio\2022\Community` (use the path of your installation)
-1. Create an empty directory called `engine` for your copy of the repository and
-   `cd` into it.
-1. Create a `.gclient` file in the `engine` directory with the
-   following contents, replacing `<your_name_here>` with your GitHub
-   account name:
-   ```python
-   solutions = [
-     {
-       "managed": False,
-       "name": "src/flutter",
-       "url": "git@github.com:<your_name_here>/engine.git",
-       "custom_deps": {},
-       "deps_file": "DEPS",
-       "safesync_url": "",
-     },
-   ]
-   ```
-   If you plan to build the Web engine, you should add the following to your `.gclient` file:
-   ```python
-   solutions = [
-     {
-       # Same as above...
-       "custom_vars": {
-         "download_emsdk": True,
-       },
-     },
-   ]
-   ```
-1. `gclient sync` in that directory. On Windows, `gclient sync` must be run as Administrator due to [this issue](https://github.com/flutter/flutter/issues/94580). This will fetch all the source code
-   that Flutter depends on. Avoid interrupting this script, as doing so
-   can leave your
-   repository in an inconsistent state that is tedious to clean up.
-   (This step automatically runs `git clone`, among other things.)
-   If this step fails, try merging up to HEAD (or at least a very recent engine commit). Sometimes
-   repositories this step tries to fetch are renamed or deleted, so older versions of the engine
-   may no longer be able to fetch them.
+> [!IMPORTANT]
+> Non-Googler Windows users should set the following environment variables to point
+>   `depot_tools` to their Visual Studio installation directory:
+>   * `DEPOT_TOOLS_WIN_TOOLCHAIN=0`
+>   * `GYP_MSVS_OVERRIDE_PATH=C:\Program Files\Microsoft Visual Studio\2022\Community` (use the path of your installation)
 
-   If this fails with an error such as `Invalid authentication credentials`, check if you have
-   stale credentials in your `~/.gitcookies` file.
+Create a new directory to hold the source code and move into it. Here, we are using the "engine" directory.
+```sh
+mkdir engine; cd engine;
+```
 
-1. Add a remote for the upstream repository:
-   - `cd src/flutter` (This was created in your `engine` directory
-   by `gclient sync`.)
-   - `git remote add upstream git@github.com:flutter/engine.git` (So
-   that you fetch from the main `flutter/engine` repository, not
-   your clone, when running `git fetch` et al.)
-   - `cd ..` (Return to the `src` directory that `gclient sync` created
-   in your `engine` directory.)
-1. If you're on Mac:
-    - install Oracle's Java JDK, version 1.8 or later
-1. If you're planning on working on the
-    [buildroot](https://github.com/flutter/buildroot) repository as
-    well, and have a local checkout of that repository, run the
-    following commands in the `src` directory to update your git
-    remotes accordingly:
-    ```bash
-    git remote rename origin upstream
-    git remote add origin git@github.com:<your_name_here>/buildroot.git
-    ```
+> [!IMPORTANT]
+> On Windows, the following must be run as an Administrator due to [a known issue](https://github.com/flutter/flutter/issues/94580).
 
+Fetch the Flutter engine sources. This may take a while on a slow connection. Do **not** interrupt this process.
+```sh
+fetch flutter
+```
+The [Flutter Engine](https://github.com/flutter/engine) repository resides at `src/flutter`. The convention is to refer to this repository as `upstream`.
+
+```sh
+cd src/flutter && git remote rename origin upstream
+```
+
+Optionally, if you are working with a fork of the engine, add that as a Git remote.
+
+```sh
+cd src/flutter && git remote add origin <your_git_fork_location>
+```
+
+### Additional Steps for Web Engine
+
+Amend the generated `.gclient` file in the root of the source directory to add the following:
+```
+solutions = [
+  {
+    # Same as above...
+    "custom_vars": {
+      "download_emsdk": True,
+    },
+  },
+]
+```
+
+Now, run
+
+```sh
+gclient sync
+```
 ## Setting up Goma
 
 For Googlers, Goma (go/ma) is a distributed compiler service that can vastly speed up build
