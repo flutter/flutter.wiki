@@ -41,7 +41,8 @@ Run the following steps to set up your environment:
 > Non-Googler Windows users should set the following environment variables to point
 >   `depot_tools` to their Visual Studio installation directory:
 >   * `DEPOT_TOOLS_WIN_TOOLCHAIN=0`
->   * `GYP_MSVS_OVERRIDE_PATH=C:\Program Files\Microsoft Visual Studio\2022\Community` (use the path of your installation)
+>   * `GYP_MSVS_OVERRIDE_PATH=C:\Program Files\Microsoft Visual Studio\2022\Community`
+>     * Use the path of your installation.
 
 Create a new directory to hold the source code and move into it. Here, we are using the "engine" directory.
 ```sh
