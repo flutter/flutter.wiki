@@ -1,3 +1,28 @@
+## 2024-03-08
+### Notable issues
+
+- Integration test TimeoutException after 0:12:00.000000: Test timed out after 12 minutes. [#105913](https://github.com/flutter/flutter/issues/105913). It appears more people are experiencing this issue. 
+- DropdownMenu experiences screen jitter issues when used within TabBarView alongside nested navigation [#139113](https://github.com/flutter/flutter/issues/139113) Some users would like to know the status of this issue.
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 147, closed 55 (37.41%).
+
+In total closed 92 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 38% |
+| Fixed              | 20% |
+| Invalid            | 27% |
+| Solved             | 15% |
+
+Issues closed due to inactivity: 23
+
+Size of backlog: 86
+
 ## 2024-03-01
 ### Notable issues
 
@@ -16,7 +41,7 @@ In total closed 85 issues during the week.
 | Reason for closing  |  |
 | -- | -- |
 | Duplicate  | 22.4% |
-| Fixed | 336.5% |
+| Fixed | 36.5% |
 | Invalid | 32.9% |
 | Solved | 8.2% |
 
