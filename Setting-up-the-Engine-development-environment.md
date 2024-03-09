@@ -59,13 +59,13 @@ fetch flutter
 The [Flutter Engine](https://github.com/flutter/engine) repository resides at `src/flutter`. The convention is to refer to this repository as `upstream`.
 
 ```sh
-cd src/flutter && git remote rename origin upstream
+git -C src/flutter remote rename origin upstream
 ```
 
 Optionally, if you are working with a fork of the engine, add that as a Git remote.
 
 ```sh
-cd src/flutter && git remote add origin <your_git_fork_location>
+git -C src/flutter remote add origin <your_git_fork_location>
 ```
 
 ### Additional Steps for Web Engine
