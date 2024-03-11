@@ -169,9 +169,7 @@ your contact if you think the priority should be changed.
 
 If you don't, consider finding like-minded developers to either implement
 the feature as a team, or to fund hiring someone to work on the feature,
-or to mark the issue with a thumbs-up reaction. We regularly look through
-all issues sorted by the number of thumbs-up reactions to determine the
-relative priority of upcoming work, so that is one way to change our mind.
+or to [mark the issue with a thumbs-up reaction](https://github.com/flutter/flutter/wiki/Issue-hygiene#thumbs-up-reactions).
 
 Please don't comment on an issue to indicate your interest. Comments should
 be reserved for making progress on the issue.
