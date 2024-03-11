@@ -180,8 +180,8 @@ be reserved for making progress on the issue.
 
 To vote on an issue, use the "Thumbs-up" emoji to react to the issue.
 
-When examining issues, we use the number of thumbs-up reactions to an issue
-as a guide to its priority.
+When examining issues, we use the number of thumbs-up reactions to an issue to determine an issue's relative popularity.
+This is, of course, but one input. Merely having lots of thumbs-up doesn't mean an issue will be fixed, as discussed above.
 
 See also:
 
