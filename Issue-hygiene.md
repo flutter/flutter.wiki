@@ -176,12 +176,18 @@ relative priority of upcoming work, so that is one way to change our mind.
 Please don't comment on an issue to indicate your interest. Comments should
 be reserved for making progress on the issue.
 
+
 ### Thumbs-up reactions
 
 To vote on an issue, use the "Thumbs-up" emoji to react to the issue.
 
 When examining issues, we use the number of thumbs-up reactions to an issue to determine an issue's relative popularity.
-This is, of course, but one input. Merely having lots of thumbs-up doesn't mean an issue will be fixed, as discussed above.
+This is, of course, but one input.
+At the end of the day, Flutter is an open source project and everyone (or every company) who contributes does so to further their own needs.
+To the extent that those needs are aligned with making Flutter popular,
+they tend to let their priorities be influenced by the "thumbs-up" reactions,
+but if you have something on which your business depends,
+the best solution is to pay someone to work on it.
 
 See also:
 
