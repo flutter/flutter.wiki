@@ -1062,11 +1062,20 @@ side-effects, which would prevent being able to move a test to another file with
 (It's fine to factor out code into functions that are called by tests, so long as the functions don't
 have side-effects that might change how other tests run.)
 
+
 ### Prefer more test files, avoid long test files
 
 Avoid adding tests to files that already have more than one or two hundred lines of code. It's easier
 to understand a test file when it has only a few related tests, rather than when it has an entire test
 suite. (It also makes developing the tests faster because you can run the test file faster.)
+
+
+### Avoid using `pumpAndSettle`
+
+As per the API docs for https://main-api.flutter.dev/flutter/flutter_test/WidgetController/pumpAndSettle.html[pumpAndSettle], prefer using explicit https://main-api.flutter.dev/flutter/flutter_test/WidgetController/pump.html[`pump`] calls rather than `pumpAndSettle`.
+
+Using `pumpAndSettle`, especially without checking its return value, makes it very easy for bugs to sneak in where we trigger animations across multiple frames instead of immediately. It is almost always the case that a call to `pumpAndSettle` is more strictly correctly written as two `pump` calls, one to trigger the animations and one (with a duration) to jump to the point after the animations.
+
 
 Naming
 ------
