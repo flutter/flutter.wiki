@@ -2,6 +2,8 @@
 :toc-title:
 :toclevels: 99
 
+⚠️✏️ Changes to the style guide should be announced to the team in the https://discord.com/channels/608014603317936148/608116355836805126[#announcements] channel on https://github.com/flutter/flutter/wiki/Chat[Discord].
+
 Summary
 -------
 
