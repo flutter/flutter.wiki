@@ -1,3 +1,29 @@
+## 2024-03-15
+### Notable issues
+
+- Regression: Pointer position shifts in scaled Platform Views in Flutter 3.19.[(https://github.com/flutter/flutter/issues/144278)](https://github.com/flutter/flutter/issues/144278)).  
+- Regression: Navigator.Pop cause most recent focus node to regain focus even if not focused when new page was opened (https://github.com/flutter/flutter/issues/145155)
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 133, closed 43 (32.33%).
+
+In total closed 86 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 29% |
+| Fixed              | 30% |
+| Invalid            | 27% |
+| Solved             | 12% |
+
+Issues closed due to inactivity: 21
+
+Size of backlog: 82
+
+
+
 ## 2024-03-08
 ### Notable issues
 
