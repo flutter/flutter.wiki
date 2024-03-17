@@ -2,7 +2,9 @@
 
 <img src="https://github.com/flutter/flutter/assets/551196/1381071b-e482-4e07-b096-60e9219d3ff7" width=300 align=right alt="">
 
-The Flutter team uses a Discord server, which you are [invited to join](https://discord.gg/ht477J5PyH). The server is open to the public, though some channels are intended only for people who are actively contributing. See the #welcome channel for instructions on posting to the server (you won't be able to see the channels until you acknowledge the rules there).
+The Flutter team uses a Discord server. [This is invite link for Flutter's Discord server](https://discord.gg/ht477J5PyH). Please do not share that link directly, instead share links to this page.
+
+The server is open to the public, though some channels are intended only for people who are actively contributing. **See the #welcome channel for instructions on posting to the server (you won't be able to see the channels until you acknowledge the rules there).**
 
 We recommend you use the same display name on Discord and GitHub.
 
@@ -35,17 +37,15 @@ The #hidden-chat and #team channels are not publicly-readable, you have to be a 
 
 ## New channels
 
-If you need a new channel, raise the topic in #server-support. Channels are cheap.
+If you need a new channel, first just use #general or #hackers, or a thread in one of those channels; if the conversation lasts more than a day, ask for a channel in #server-support.
 
-If you find your team's channel is hard to follow due to having too many topics discussed at once, ask for a new channel.
+If you find your team's channel is hard to follow due to having too many topics discussed at once, ask for a new channel, or use threads.
 
 If you would like a channel for subcommunities, e.g. #women or #china, that should be fine. (Subcommunities that are already overrepresented in the main channels, e.g. #english-speakers, are less likely to be good candidates for dedicated channels.)
 
 For practical reasons, we do not use Discord for chat groups limited to specific customers. For example, if your company wants a private discussion channel with the Flutter team, we would not use Discord.
 
 Each channel describes its topic in the channel description. Please read the channel description before posting in a channel, to make sure you're using the appropriate one.
-
-If you can't find an appropriate channel, use #hackers or ask for a new channel to be created. Again, channels are cheap.
 
 ## Policies
 
