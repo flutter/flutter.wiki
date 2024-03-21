@@ -311,14 +311,7 @@ PRs are reviewed weekly across the framework, packages, and engine repositories:
 
 ### Web platform team (`team-web`)
 
-- [Incoming issue list](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Ateam-web%2Cfyi-web+-label%3Atriaged-web+no%3Aassignee+-label%3A%22will+need+additional+triage%22+sort%3Aupdated-asc)
-- [P0 list](https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3Ateam-web+label%3AP0+sort%3Aupdated-asc)
-- [PR list](https://github.com/pulls?q=is%3Aopen+is%3Apr+archived%3Afalse+user%3Aflutter+sort%3Aupdated-asc+label%3Aplatform-web)
-
-Web issue triage is covered by two meetings. Urgent P0-P2 issues discussed at the team weekly. Everything else at a dedicated triage meeting. To reduce the amount of time people spend in meetings two optimizations are used:
-
-* Issues labeled with `a: debugging` are looked at prior to the triage meeting and if that queue is empty the Dart team is notified so they don't need to attend.
-* Frequently some team members volunteer to triage issues outside the triage meeting. If there are no issues in the queue the meeting is canceled.
+- See the [Flutter Web Triage](https://github.com/flutter/flutter/wiki/Flutter-Web-Triage) page.
 
 ## Adding a new team
 
