@@ -1,6 +1,6 @@
 ## Symbolicating stack traces for engine crashes
 
-The easiest way to symbolicate stack traces for Android and iOS is using [@flutter-symbolizer-bot](https://github.com/flutter-symbolizer-bot) (see the bot's profile page for documentation). If that is not an option, the steps below explain how to do it manually.
+The easiest way to symbolicate stack traces for Android and iOS is running the [dart_ci symbolizer locally](https://github.com/dart-lang/dart_ci/blob/main/github-label-notifier/symbolizer/README.md#using-this-locally). If that is not an option, the steps below explain how to do it manually.
 
 ### Android
 
