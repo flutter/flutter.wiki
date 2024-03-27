@@ -1229,6 +1229,9 @@ Thus, when you create a TODO, it is almost always your username that is given.
 
 Including an issue link in a TODO description is required.
 
+_(See also https://github.com/flutter/flutter/issues/37519[#37519],
+which tracks a proposal to change the syntax of TODOs to not include usernames.)_
+
 ### Comment all `// ignores`
 
 Sometimes, it is necessary to write code that the analyzer is unhappy with.
