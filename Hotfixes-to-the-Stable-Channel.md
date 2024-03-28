@@ -26,6 +26,9 @@ INTERNAL NOTE
 --> 
 ## Flutter 3.19 Changes
 
+### [3.19.5](https://github.com/flutter/flutter/releases/tag/3.19.5) (March 28, 2024)
+* [dart/55211](https://github.com/dart-lang/sdk/issues/55211) - Fixes an issue where dart vm crashed when running on pre-SSE41 older CPUs on Windows.
+
 ### [3.19.4](https://github.com/flutter/flutter/releases/tag/3.19.4) (March 21, 2024)
 * [flutter/144211](https://github.com/flutter/flutter/issues/144211) - Reverts a clipping optimization that is broken when multiple clips are applied with a backdrop filter.
 * [flutter/144213](https://github.com/flutter/flutter/issues/144213) - Fix flickering of gaussian blurs in scrolling containers.
