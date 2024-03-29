@@ -1,3 +1,27 @@
+## 2024-03-29
+### Notable issues
+
+- Regression: Severe performance regression on Firefox in v.3.19 (https://github.com/flutter/flutter/issues/145563)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 148, closed 36 (24.32%).
+
+In total closed 90 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 36% |
+| Fixed              | 36% |
+| Invalid            | 14% |
+| Solved             | 14% |
+
+Issues closed due to inactivity: 20
+
+Size of backlog: 59
+
 ## 2024-03-22
 ### Notable issues
 
