@@ -1,3 +1,29 @@
+## 2024-04-05
+
+### Notable issues
+
+- [webview_flutter] [iOS] WebviewWidget lost drag response, when some widgets on it use Stack layout [#121960](https://github.com/flutter/flutter/issues/121960). Some users are reporting this as affecting their development workflow. 
+- Shadow animation using Impeller causing rendering issues [#145969](https://github.com/flutter/flutter/issues/145969). This regressed in 3.19.4, it was fine in 3.19.0 up until 3.19.3
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 121, closed 37 (30.58%).
+
+In total closed 101 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 27% |
+| Fixed              | 37% |
+| Invalid            | 27% |
+| Solved             | 14% |
+
+Issues closed due to inactivity: 23
+
+Size of backlog: 87
+
 ## 2024-03-29
 ### Notable issues
 
