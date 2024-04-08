@@ -115,8 +115,6 @@ If Goma stops working correctly for any reason, just re-run the command: `run_go
 ## terminal you intend to use when building Flutter Engine.
 ##
 function run_goma {
-  set -x
-
   export GOMA_DIR="$HOME/flutter_goma"
 
   # Download client. Assumes cipd from depot_tools is on path.
