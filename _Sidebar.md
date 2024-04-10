@@ -6,12 +6,12 @@ Flutter Wiki
 - [[Home]] of the Wiki
 - [[Roadmap]]
 - [API Reference (stable)](https://api.flutter.dev)
-- [API Reference (master)](https://master-docs.flutter.dev)
+- [API Reference (main)](https://main-docs.flutter.dev)
 - [[Glossary]]
-- [Contributor Guide](https://github.com/flutter/flutter/blob/master/CONTRIBUTING.md)
+- [Contributor Guide](https://github.com/flutter/flutter/blob/main/CONTRIBUTING.md)
 - [[Chat]] on Discord
 - [[Design documents]]
-- [Code of Conduct](https://github.com/flutter/flutter/blob/master/CODE_OF_CONDUCT.md)
+- [Code of Conduct](https://github.com/flutter/flutter/blob/main/CODE_OF_CONDUCT.md)
 - [[Issue triage reports]] ([latest](https://github.com/flutter/flutter/wiki/2024-Issue-Triage-Reports))
 
 ## Process
@@ -50,7 +50,7 @@ Flutter Wiki
 ## Framework repo
 - [[Setting up the Framework development environment]]
 - [[The Framework architecture]]
-- [API Docs code block generation](https://github.com/flutter/flutter/tree/master/dev/snippets)
+- [API Docs code block generation](https://github.com/flutter/flutter/tree/main/dev/snippets)
 - [[Running examples]]
 - [[Using the Dart analyzer]]
 - [[The flutter run variants]]
@@ -90,7 +90,7 @@ Flutter Wiki
 - [[Autosubmit bot]]
 - [[Dashboards]]
 - [[Autorollers]]
-- [Flutter's Build Infrastructure](https://github.com/flutter/flutter/blob/master/dev/bots/README.md)
+- [Flutter's Build Infrastructure](https://github.com/flutter/flutter/blob/main/dev/bots/README.md)
 - [[Flutter Installation Bundles]]
 - [[GitHub Action Workflows]]
 - [[Labeling PRs]]
