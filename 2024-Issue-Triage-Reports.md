@@ -1,3 +1,27 @@
+## 2024-04-12
+### Notable issues
+
+- [Web][HTML] Hovering the cursor over Arabic characters causes an ArgumentError [#146588](https://github.com/flutter/flutter/issues/146588)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 112, closed 35 (31.25%).
+
+In total closed 87 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 22% |
+| Fixed              | 31% |
+| Invalid            | 30% |
+| Solved             | 17% |
+
+Issues closed due to inactivity: 34
+
+Size of backlog: 75
+
 ## 2024-04-05
 
 ### Notable issues
