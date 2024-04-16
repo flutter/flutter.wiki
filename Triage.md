@@ -145,7 +145,7 @@ When looking at an issue, perform the following cleanup steps:
 * Correct the set of labels applied.
 * Hide low quality comments.
 
-Restrict the time you spend on each issue during triage. You don’t have to fix the issue! 30 seconds for P0 and 10~15 seconds for the others is reasonable!
+Restrict the time you spend diagnosing each issue during triage. You don’t have to fix the issue! 30 seconds for P0 and 10~15 seconds for the others is reasonable! (Plus whatever time it takes to update the issue.)
 
 <details>
 <summary>JS script to open all PRs or issues on a GitHub page</summary>
