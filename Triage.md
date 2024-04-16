@@ -126,7 +126,7 @@ Each team has an **incoming issue list**, the issues assigned to that team (team
 
 Each issue in this list should be examined, cleaned up (see next section), and either:
 - closed, with a comment saying why (e.g. is a duplicate, is not actionable, is invalid). The [`r:`](https://github.com/flutter/flutter/labels?q=r%3A) labels may be of use when closing an issue.
-- given a [priority](https://github.com/flutter/flutter/wiki/Issue-hygiene#priorities), and tagged with the team's corresponding `triaged-*` label. This marks the issue as triaged.
+- given a [priority](https://github.com/flutter/flutter/wiki/Issue-hygiene#priorities), and tagged with the team's corresponding `triaged-*` label. This marks the issue as triaged. If the priority is P3 and the reporter has expressed that the issue is important to them, it will help the reporter feel welcome if a comment is added expressing empathy for their plight and explaining why it is not something we consider important.
 - sent to another team, by removing the current `team-*` label and adding another one. A comment should be added explaining the action.
 - sent back to primary triage, by removing the `team-*` label but not adding another one. A comment should be added explaining the action.
 - escalated to critical triage, by adding the `will need additional triage` label. A comment should be added explaining the action.
