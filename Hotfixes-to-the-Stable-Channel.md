@@ -28,7 +28,7 @@ INTERNAL NOTE
 
 ### [3.19.6](https://github.com/flutter/flutter/releases/tag/3.19.6) (April 17, 2024)
 * [dart/55430](https://github.com/dart-lang/sdk/issues/55430) - Fixes an issue with JS interop in dart2wasm where JS interop methods that used the enclosing library‘s @JS annotation were actually using the invocation’s enclosing library's @JS annotation.
-* [flutter/146787](https://github.com/flutter/flutter/issues/146787) - Fixes severe performance regression on Firefox in v. 3.19.
+* [flutter/145563](https://github.com/flutter/flutter/issues/145563) - Fixes severe performance regression on Firefox in v. 3.19.
 * [flutter/144439](https://github.com/flutter/flutter/issues/144439)- Removes the --enable-impeller run flag and FLTEnableImpeller plist key on iOS.
 
 ### [3.19.5](https://github.com/flutter/flutter/releases/tag/3.19.5) (March 28, 2024)
