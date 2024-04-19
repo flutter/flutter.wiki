@@ -1,3 +1,27 @@
+## 2024-04-19
+### Notable issues
+
+- TextField Becomes Unresponsive After Using back swipe Gesture [#146844](https://github.com/flutter/flutter/issues/146844)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 127, closed 40 (31.5%).
+
+In total closed 78 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 32% |
+| Fixed              | 28% |
+| Invalid            | 28% |
+| Solved             | 12% |
+
+Issues closed due to inactivity: 20
+
+Size of backlog: 73
+
 ## 2024-04-12
 ### Notable issues
 
