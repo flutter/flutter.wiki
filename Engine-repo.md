@@ -27,5 +27,6 @@ This is an index of team-facing documentation for the [flutter/engine repository
 - [[Testing presubmit Engine PRs with the Flutter framework]]
 - [[The Engine architecture]]
 - [[Upgrading Engine's Android API version]]
+- [[Using the Dart Development Service (DDS) and Flutter DevTools with a custom Flutter Engine Embedding]]
 - [[Using Sanitizers with the Flutter Engine]]
 - [[Why we have a separate engine repo]]
