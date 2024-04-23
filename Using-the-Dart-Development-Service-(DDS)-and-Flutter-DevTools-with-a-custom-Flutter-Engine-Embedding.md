@@ -6,7 +6,7 @@ This happens when a Flutter application is launched without using the `flutter` 
 
 Developers working on custom embeddings of the Flutter engine can start a DDS instance in one of two ways:
 
-1) Using the `dart development-service` command shipped with the Dart SDK.
+1) Using the `dart development-service` command shipped with the Dart SDK (**recommended**).
 2) Starting a Flutter DevTools instance using the `dart devtools` shipped with the Dart SDK, providing the VM service URI as an argument (e.g., `dart devtools http://localhost:8181`).
 
 ## Using `dart development-service`
