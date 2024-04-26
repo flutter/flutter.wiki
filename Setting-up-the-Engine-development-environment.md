@@ -27,7 +27,6 @@ Make sure you have the following dependencies available:
    - Install the latest Xcode.
    - On Apple Silicon arm64 Macs, install the Rosetta translation environment by running `softwareupdate --install-rosetta`.
    - Install Oracle's Java JDK, version 1.8 or later.
- * Recommended for Googlers: Goma for distributed builds. See more on this below.
 
 You do not need to install [Dart](https://www.dartlang.org/downloads/linux.html).
 A Dart toolchain is automatically downloaded as part of the "Getting the source"
@@ -87,100 +86,6 @@ Now, run
 ```sh
 gclient sync
 ```
-## Setting up Goma
-
-For Googlers, Goma (go/ma) is a distributed compiler service that can vastly speed up build
-times. There are two ways to get Goma and use it in the Engine build:
-1. Manage Goma with a script (recommended).
-2. Set an additional variable in your `.gclient` file, which will have `gclient` download and launch Goma for you.
-
-### Manage Goma with a script (recommended)
-
-A whole host of problems can occur when configuring Goma. For example:
-* It's easy to wind up inadvertently launching Chromium's version of Goma because it ships with `depot_tools`.
-* Certain environment variables are also required for remote builds to work on MacOS, otherwise Goma will silently fallback to slow building in the background.
-* If you've accidentally launched the wrong version of Goma and are trying to start the correct one, the correct version of Goma will fail to launch -- Goma's launch script prints a message warning about this, but it's easy to miss in the sea of logs.
-
-The following script automatically fetches/updates/launches the correct version of Goma.
-Simply place the function in your `.bashrc` or `.zshrc`, and then run `run_goma` in the terminal you'll be using to build Flutter Engine.
-
-If Goma stops working correctly for any reason, just re-run the command: `run_goma`
-
-```bash
-###############################################################################
-## An idempotent command to automatically fetch and launch the correct Goma
-## distribution for building Flutter Engine.
-## 
-## Simply place this in your `.bashrc` or `.zshrc` and run `run_goma` in the
-## terminal you intend to use when building Flutter Engine.
-##
-function run_goma {
-  export GOMA_DIR="$HOME/flutter_goma"
-
-  # Download client. Assumes cipd from depot_tools is on path.
-  if [[ "$(uname)" == "Darwin" && "$(uname -m)" == "arm64" ]]
-  then
-    # NOTE: There is no arm64 Mac distribution of Goma, so we need to
-    #       explicitly use the `mac-amd64` package instead of
-    #       `${platform}` if running an Apple Silicon Mac.
-    echo 'fuchsia/third_party/goma/client/mac-amd64  integration' | cipd ensure -ensure-file - -root "$GOMA_DIR"
-  else
-    echo 'fuchsia/third_party/goma/client/${platform}  integration' | cipd ensure -ensure-file - -root "$GOMA_DIR"
-  fi
-
-  # Kill Goma if it's currently running.
-  killall compiler_proxy
-
-  # Check if we are logged into goma already.
-  "$GOMA_DIR/goma_auth" info
-  if [ $? -ne 0 ]
-  then
-    # Authenticate.
-    "$GOMA_DIR/goma_auth" login
-  fi
-
-  # Start Goma
-  GOMA_LOCAL_OUTPUT_CACHE_DIR="$GOMA_DIR/.goma_cache" "$GOMA_DIR/goma_ctl.py" ensure_start
-
-  # On macOS, have the build access xcode through symlinks in the build root. Required for goma builds to work.
-  if [[ "$(uname)" == "Darwin" ]]
-    then export FLUTTER_GOMA_CREATE_XCODE_SYMLINKS=1
-  fi
-}
-```
-
-### `.gclient` variable
-
-If you add the following to your `.gclient` file, `gclient sync` will download the
-correct version and ensure that `goma` has started when doing a build.
-
-```python
-solutions = [
-  {
-    # Same as above...
-    "custom_vars": {
-      "use_cipd_goma": True,
-    },
-  },
-]
-```
-
-### Hints
-
-  - If you installed goma manually, you may need to update it manually when the Engine's clang
-    toolchain is updated.
-  - If you installed goma using the gclient variable, you may need to manually authenticate
-    by invoking the `gclient_auth.py` script.
-  - If you run into errors regarding too many open file handles, follow the directions in the
-    _How to install goma_ sections of [go/ma](http://go/ma).
-  - If you run into `compiler binary hash mismatch` errors and local fallback builds while
-    trying to build using Goma, then Goma is most likely using an RBE that doesn't host the
-    compiler binaries that Flutter Engine supports building with. Try setting the following
-    environment variables to use Fuchsia's RBE and then restart Goma:
-    ```bash
-    export GOMA_SERVER_HOST=rbe-prod1.endpoints.fuchsia-infra-goma-prod.cloud.goog
-    export GOMA_SERVER_PORT=443
-    ```
 
 ## Next steps:
 
