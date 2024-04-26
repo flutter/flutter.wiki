@@ -117,8 +117,8 @@ Once you have built the engine, you'll find the unstripped libraries in `out/hos
 So, for instance, to run the unit tests under the debugger you would execute:
 
 ```shell
-flutter/tools/gn --runtime-mode=debug --unoptimized --no-goma
-autoninja -C out/host_debug_unopt
+flutter/tools/gn --runtime-mode=debug --unoptimized
+ninja -C out/host_debug_unopt
 gdb out/host_debug_unopt/exe.unstripped/flutter_linux_unittests
 ```
 
