@@ -42,4 +42,4 @@ GitHub issues with the label "team-google-testing" are triaged weekly.
 
 For Googlers, you can use go/file-frob-bug for issues where confidential information is needed for debugging.
 
-For live questions, you can ask in [#hackers-infra](https://discord.com/channels/608014603317936148/608021351567065092), please ping @xilaizhang.
+For live questions, you can ask in [#hackers-infra](https://discord.com/channels/608014603317936148/608021351567065092).
