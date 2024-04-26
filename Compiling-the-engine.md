@@ -56,7 +56,6 @@ Run the following steps, from the `src` directory created in [Setting up the Eng
     * `./flutter/tools/gn --android --android-cpu x64 --unoptimized` for x64 emulators.
     * `./flutter/tools/gn --unoptimized` for host-side executables, needed to compile the code.
       * On Apple Silicon ("M" chips), add `--mac-cpu arm64` to avoid using emulation. This will generate `host_debug_unopt_arm64`.
-    * On macOS hosts, add the `--xcode-symlinks` argument to all commands when using Goma.
 
 > 💡 **TIP**: When developing on a Mac with ARM (M CPU), prefer `host_debug_unopt_arm64`.
 >
@@ -72,7 +71,6 @@ Run the following steps, from the `src` directory created in [Setting up the Eng
     * `ninja -C out/host_debug_unopt` (or `ninja -C out/host_debug_unopt_arm64`, see above) for host-side executables.
     * These commands can be combined. Ex: `ninja -C out/android_debug_unopt && ninja -C out/host_debug_unopt`
     * For MacOS, you will need older version of XCode(9.4 or below) to compile android_debug_unopt and android_debug_unopt_x86. If you only care about x64, you can ignore this
-    * For Googlers, consider also adding the flag `--goma` to your gn command, then passing `-jn` to `ninja` (where `n` is the number of desired parallel jobs) to parallelize the build using Goma. The LUCI recipes pass `-j 200` to `ninja`, which works well there, but a good value will depend on your machine's network and disk bandwidth. If your Goma installation is anywhere other than `$HOME/goma`, you must set the environment variable `GOMA_DIR` to the installation path.
 
 This builds a debug-enabled ("unoptimized") binary configured to run Dart in
 checked mode ("debug"). There are other versions, see [[Flutter's modes]].
@@ -128,15 +126,12 @@ Run the following steps, from the `src` directory created in the steps above:
 3. `./flutter/tools/gn --ios --unoptimized` to prepare build files for device-side executables (or `--ios --simulator --unoptimized` for simulator).
    * This also produces an Xcode project for working with the engine source code at `out/ios_debug_unopt/flutter_engine.xcodeproj`
    * For a discussion on the various flags and modes, see [[Flutter's modes]].
-   * Add the `--xcode-symlinks` argument when using goma.
    * Add the `--simulator-cpu=arm64` argument for an arm64 Mac simulator to output to `out/ios_debug_sim_unopt_arm64`.
 
 4. `./flutter/tools/gn --unoptimized` to prepare the build files for host-side executables.
    * On Apple Silicon ("M" chips), add `--mac-cpu arm64` to avoid using emulation. This will generate `host_debug_unopt_arm64`.
-   * Add the `--xcode-symlinks` argument when using goma.
 
 5. `ninja -C out/ios_debug_unopt && ninja -C out/host_debug_unopt` to build all artifacts (use `out/ios_debug_sim_unopt` for Simulator).
-    * For Googlers, consider also using the `--goma` flag to `gn`, and running `ninja` with `-j200` to parallelize the build using Goma.
 
 See [[The flutter tool]] for instructions on how to use the `flutter` tool with a local engine.
 You will typically use the `ios_debug_unopt` build to debug the engine on a device, and
@@ -156,12 +151,9 @@ These steps build the desktop embedding, and the engine used by `flutter test` o
 
 3. `./flutter/tools/gn --unoptimized` to prepare your build files.
    * `--unoptimized` disables C++ compiler optimizations. On macOS, binaries are emitted unstripped; on Linux, unstripped binaries are emitted to an `exe.unstripped` subdirectory of the build.
-   * Add the `--xcode-symlinks` argument when using goma on macOS.
-   * Add `--mac-cpu=arm64 --no-goma` to build for Apple Silicon arm64 hosts. Goma is not supported on arm64 Macs. The Rosetta translation environment is also required, which you can install by running `softwareupdate --install-rosetta`.
 
 4. `ninja -C out/host_debug_unopt` to build a desktop unoptimized binary.
     * If you skipped `--unoptimized`, use `ninja -C out/host_debug` instead.
-    * For Googlers, consider also using the `--goma` flag with `gn` to parallelize the build using Goma.
 
 See [[The flutter tool]] for instructions on how to use the `flutter` tool with a local engine.
 You will typically use the `host_debug_unopt` build in this setup. Modifying dart sources in the engine will
