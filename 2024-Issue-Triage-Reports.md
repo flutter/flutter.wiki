@@ -1,7 +1,7 @@
 ## 2024-04-26
 ### Notable issues
 
-- Text selection magnifier freezes, causing the TextField to prevent input after closing the keyboard on the iPad [# 145751](https://github.com/flutter/flutter/issues/145751)
+- Text selection magnifier freezes, causing the TextField to prevent input after closing the keyboard on the iPad [#145751](https://github.com/flutter/flutter/issues/145751)
 
 ### Issue counts
 
