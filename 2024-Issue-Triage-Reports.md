@@ -1,3 +1,27 @@
+## 2024-04-26
+### Notable issues
+
+- Text selection magnifier freezes, causing the TextField to prevent input after closing the keyboard on the iPad [# 145751](https://github.com/flutter/flutter/issues/145751)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 127, closed 37 (29.13%).
+
+In total closed 83 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 28% |
+| Fixed              | 34% |
+| Invalid            | 20% |
+| Solved             | 18% |
+
+Issues closed due to inactivity: 20
+
+Size of backlog: 88
+
 ## 2024-04-19
 ### Notable issues
 
