@@ -163,7 +163,8 @@ require adding a `dependency_override` section in you app's `pubspec.yaml` as de
 
 ## Compiling for Windows
 
-You can only build selected binaries on Windows (mainly `gen_snapshot` and the desktop embedding).
+> [!WARNING]
+> You can only build selected binaries on Windows (mainly `gen_snapshot` and the desktop embedding).
 
 On Windows, ensure that the engine checkout is not deeply nested. This avoid the issue of the build scripts working with excessively long paths.
 
