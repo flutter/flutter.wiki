@@ -1,3 +1,27 @@
+## 2024-05-10
+### Notable issues
+
+No major issues to be reported for this week. 
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 102, closed 30 (29.41%).
+
+In total closed 72 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 22% |
+| Fixed              | 24% |
+| Invalid            | 39% |
+| Solved             | 15% |
+
+Issues closed due to inactivity: 18
+
+
+
 ## 2024-05-03
 ### Notable issues
 
