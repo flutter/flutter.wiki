@@ -24,6 +24,11 @@ https://github.com/flutter/flutter/wiki/Hotfix-Documentation-Best-Practices
 
 INTERNAL NOTE
 --> 
+## Flutter 3.22 Changes
+
+### [3.22.0](https://github.com/flutter/flutter/releases/tag/3.22.0) (May 14, 2024)
+Initial stable release.
+
 ## Flutter 3.19 Changes
 
 ### [3.19.6](https://github.com/flutter/flutter/releases/tag/3.19.6) (April 17, 2024)
