@@ -26,7 +26,7 @@
    a new machine, make sure you've updated your fork so that you don't use stale
    configuration options.
 
-1. Clone the forked repo locally using the method of your choice. GitHub Desktop is simplest.
+1. Clone the forked repo locally using the method of your choice. GitHub Desktop is simplest. SSH [reportedly](https://github.com/flutter/flutter/issues/148000) has issues if you're not part of the [Flutter org](https://github.com/orgs/flutter/people).
 
    <img width="391" alt="GitHub cloning options" src="https://user-images.githubusercontent.com/6655696/189104233-7db05feb-1543-4f8b-8a2b-cc34cd18c6b8.png">
 
@@ -35,8 +35,8 @@
    1. `cd flutter`
 
    1. Specify a new remote upstream repository (`flutter/flutter`) that will be synced with the fork.
-      - SSH: `git remote add upstream git@github.com:flutter/flutter.git`
       - HTTPS: `git remote add upstream https://github.com/flutter/flutter.git`
+      - SSH: `git remote add upstream git@github.com:flutter/flutter.git`
    1. Verify the new upstream repository you've specified for your fork.
       
       - `git remote -v`
