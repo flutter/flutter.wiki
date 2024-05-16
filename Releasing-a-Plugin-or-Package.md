@@ -26,19 +26,13 @@ If it is a flake (for example, network issue), a Flutter team member can simply 
 
 The most common source of failure of the `release` task is that another test failed; if that is due to flake, you will need to first re-run the failing test task, then once it's green re-run `release`.
 
-## Manual release [Deprecated]
+## Manual release (only when necessary)
 
-The Flutter team member most involved with the PR should be the person responsible
-for publishing. In cases where the PR is authored by a Flutter team member, the
-publisher should probably be the author. In other cases, the reviewing Flutter team
-member should publish.
+If something has gone wrong that prevents auto-publishing—most commonly, an out-of-band breakage that caused post-submit tests to fail for reasons unrelated to the PR that should have been published—a Flutter team member can publish manually. (An alternative to publishing manually is to revert and re-land the relevant PR; this is especially worth considering for PRs that affect many plugins.)
 
 Some things to keep in mind before publishing the release:
 
-- Is the post-submit CI for that commit green? Even if CI shows as green on
-  the PR it's still possible for it to fail on merge (e.g., due to a
-  conflict with another recent change). Always check the post-submit CI
-  before publishing.
+- Is the post-submit CI for that commit green? Or if not (due to OOB breakage), is a subsequent post-submit green without having changed anything related to the plugin? Always check the post-submit CI before publishing.
 - [Publishing is
   forever.](https://dart.dev/tools/pub/publishing#publishing-is-forever)
   Hopefully any bugs or breaking in changes in this PR have already been caught
@@ -51,7 +45,7 @@ Some things to keep in mind before publishing the release:
 
 To release a package:
 1. `git checkout <commit_hash_to_publish>`. This should be the commit of the
-  PR you are publishing unless there's a very specific reason you are using
+  PR you are publishing unless there's a very, **very** good reason you are using
   a different version.
 1. Ensure that `git status` is clean, and that there are no extra files in
   your local repository (e.g., via `git clean -xfd`).
@@ -67,3 +61,10 @@ If for some reason you can't use `flutter_plugin_tools` in step 3, you can publi
   1. Push the package update to [pub.dev](https://pub.dev) using `dart pub publish`.
   2. Tag the commit with `git tag` in the format of `<package_name>-v<package_version>`
   3. Push the tag to the upstream master branch with `git push upstream <tagname>`.
+
+## Recovering from a bad release
+
+Sometimes, despite our best efforts, breakage is found only after a package is published. Unlike flutter/engine or flutter/flutter a breaking PR that has been published **cannot be directly reverted**, since that would revert to an earlier, also-already-published version, which cannot be published. To fix published breakage:
+1. Land a fix as a new version. This can either be a revert with version and CHANGELOG updates, or a fix-forward, depending on the situation.
+2. **Optional**: If the release was within the last seven days, anyone in the 'flutter.dev' publisher group can retract the bad version, using the Admin tab on the package's pub.dev page. This step is primarily useful if the problem was related to a bad Flutter or Dart version constraint (i.e., the package relies on functionality from a new version of Flutter or Dart, but doesn't set that minimum), to ensure that package clients on that old version don't still resolve to the broken version even once a new version with the constraint fixed is released.
+    * If a package is retracted, this should if at all possible be in conjunction with releasing a fixed version, not instead, to make it easy for already-broken users to get to a fixed state.
