@@ -1,4 +1,5 @@
-This wiki is currently migrating to `flutter/flutter/docs`, see [Migrating the Flutter Wiki](https://docs.google.com/document/d/1naONKJd-eqPj8zEVfHfjGa5TCZNyJErBY4ca1gjSCq4/edit?usp=sharing) for more context.
+> [!WARNING]
+> This wiki is currently migrating to `flutter/flutter/docs`, see [Migrating the Flutter Wiki](https://docs.google.com/document/d/1naONKJd-eqPj8zEVfHfjGa5TCZNyJErBY4ca1gjSCq4/edit?usp=sharing) for more context.
 
 This wiki is primarily aimed at engineers building or making contributions to Flutter.
 
