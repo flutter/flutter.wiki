@@ -1,3 +1,31 @@
+## 2024-05-17
+### Notable issues
+
+- [Linux][Web]: Bug while pressing Numeric Keypad keys [#148447](https://github.com/flutter/flutter/issues/148447)
+- [Web][HTML]: cursor offset is incorrect when typing CJK [#148271](https://github.com/flutter/flutter/issues/148271) 
+- Software keyboard flickers when focus moves between TextFields [#148530](https://github.com/flutter/flutter/issues/148530)
+- Import app_localizations fails after build_runner [#148333](https://github.com/flutter/flutter/issues/148333)
+- Autofill Hints not populating in text fields on iOS with Flutter 3.22.0 [#148475](https://github.com/flutter/flutter/issues/148475)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 154, closed 33 (21.43%).
+
+In total closed 79 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 23% |
+| Fixed              | 32% |
+| Invalid            | 25% |
+| Solved             | 20% |
+
+Issues closed due to inactivity: 28
+
+Size of backlog: 94
+
 ## 2024-05-10
 ### Notable issues
 
