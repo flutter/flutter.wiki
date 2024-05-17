@@ -35,7 +35,7 @@
      - SSH: `git remote add origin git@github.com:████████/flutter.git`
      - HTTPS: `git remote add origin https://github.com/████████/flutter.git`
 
-1. Verify the new upstream repository you've specified for your fork.
+1. Verify the upstream and origin repository you've specified for your clone.
       - `git remote -v`
 
 1. Add the repo's `bin` directory to your [PATH](https://en.wikipedia.org/wiki/PATH_(variable)): e.g. on UNIX, using `export PATH="$PATH:$HOME/<path to flutter repository>/bin"`
