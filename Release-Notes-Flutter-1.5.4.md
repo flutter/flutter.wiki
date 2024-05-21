@@ -1,1 +1,1 @@
-This page has moved [here](https://flutter.dev/docs/development/tools/sdk/release-notes/release-notes-1.5.4).
+This page has migrated to https://github.com/flutter/flutter/blob/master/docs/releases/archive/Release-Notes-Flutter-1.5.4.md
