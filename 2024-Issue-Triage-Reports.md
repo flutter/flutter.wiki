@@ -1,3 +1,27 @@
+## 2024-05-24
+### Notable issues
+
+- Swipe back gesture on iOS https://github.com/flutter/flutter/issues/148867 (fixed in master but quite a few duplicates in latest stable)
+- MouseRegion behavior regression https://github.com/flutter/flutter/issues/148910 
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 169, closed 50 (29.59%).
+
+In total closed 87 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 29% |
+| Fixed              | 25% |
+| Invalid            | 25% |
+| Solved             | 21% |
+
+Issues closed due to inactivity: 32
+
+
 ## 2024-05-17
 ### Notable issues
 
