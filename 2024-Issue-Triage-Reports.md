@@ -1,3 +1,27 @@
+## 2024-05-31
+### Notable issues
+
+- Regression: Semantic Tree Generation for Custom Widget https://github.com/flutter/flutter/issues/149401
+- Regression: integration_test doesn't show UI under test https://github.com/flutter/flutter/issues/149209 
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 138, closed 49 (35.51%).
+
+In total closed 97 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 40% |
+| Fixed              | 20% |
+| Invalid            | 23% |
+| Solved             | 18% |
+
+Issues closed due to inactivity: 22
+
+
 ## 2024-05-24
 ### Notable issues
 
