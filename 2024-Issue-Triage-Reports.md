@@ -1,3 +1,28 @@
+## 2024-06-07
+### Notable issues
+
+- Regression: Assert in ScrollbarPainter on scroll with trackpad  https://github.com/flutter/flutter/issues/149803
+- Regression: No Overlay widget found exception When showing snackbar https://github.com/flutter/flutter/issues/148314
+- Regression (prioritized as P3, but getting recent traction) : https://github.com/flutter/flutter/issues/148983 
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 151, closed 42 (27.81%).
+
+In total closed 79 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 39% |
+| Fixed              | 28% |
+| Invalid            | 16% |
+| Solved             | 16% |
+
+Issues closed due to inactivity: 28
+
+
 ## 2024-05-31
 ### Notable issues
 
