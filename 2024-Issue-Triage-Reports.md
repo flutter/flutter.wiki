@@ -1,3 +1,27 @@
+## 2024-06-14
+### Notable issues
+
+- [Web|CanvasKit|Chrome] Image with color representation of "Uncalibrated" does not appear [#150116](https://github.com/flutter/flutter/issues/150116)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 133, closed 41 (30.83%).
+
+In total closed 97 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 31% |
+| Fixed              | 30% |
+| Invalid            | 21% |
+| Solved             | 19% |
+
+Issues closed due to inactivity: 27
+
+Size of backlog: 93
+
 ## 2024-06-07
 ### Notable issues
 
