@@ -1,1 +1,1 @@
-This page has migrated to https://github.com/flutter/flutter/blob/master/docs/engine/ci/Engine-pre%E2%80%90submits-and-post%E2%80%90submits.md
+This page has migrated to https://github.com/flutter/flutter/blob/master/docs/engine/ci/Engine-pre-submits-and-post-submits.md
