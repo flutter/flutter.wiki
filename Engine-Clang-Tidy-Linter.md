@@ -1,1 +1,1 @@
-This page has migrated to https://github.com/flutter/flutter/blob/master/docs/engine/ci/Engine-Clang-Tidy-Linter.md
+This page has migrated to https://github.com/flutter/engine/blob/main/docs/ci/Engine-Clang-Tidy-Linter.md
