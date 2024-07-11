@@ -1,1 +1,1 @@
-This page has migrated to https://github.com/flutter/flutter/blob/master/docs/engine/Using-the-Dart-Development-Service-(DDS)-and-Flutter-DevTools-with-a-custom-Flutter-Engine-Embedding.md
+This page has migrated to https://github.com/flutter/engine/blob/main/docs/Using-the-Dart-Development-Service-(DDS)-and-Flutter-DevTools-with-a-custom-Flutter-Engine-Embedding.md
