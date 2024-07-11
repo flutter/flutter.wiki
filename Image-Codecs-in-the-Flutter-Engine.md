@@ -1,1 +1,1 @@
-This page has migrated to https://github.com/flutter/flutter/blob/master/docs/engine/Image-Codecs-in-the-Flutter-Engine.md
+This page has migrated to https://github.com/flutter/engine/blob/main/docs/Image-Codecs-in-the-Flutter-Engine.md
