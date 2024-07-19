@@ -1,3 +1,24 @@
+## 2024-07-19
+### Notable issues
+No major issues to report today
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 126, closed 42 (33.33%).
+
+In total closed 85 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 28.2% |
+| Fixed              | 34.1% |
+| Invalid            | 29.4% |
+| Solved             | 8.2% |
+
+Issues closed due to inactivity: 16
+
 ## 2024-07-12
 ### Notable issues
 No major issues to report today
