@@ -1,1 +1,1 @@
-This page has migrated to https://github.com/flutter/flutter/blob/master/docs/releases/Hotfixes-to-the-Stable-Channel.md
+This page has migrated to https://github.com/flutter/flutter/blob/master/CHANGELOG.md
