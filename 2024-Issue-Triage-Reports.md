@@ -1,3 +1,26 @@
+## 2024-08-02
+### Notable issues
+-  [Web] Impossible to write to TextField on iOS Safari browser due to no `input` tag [#151325](https://github.com/flutter/flutter/issues/151325)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 122, closed 44 (36.07%).
+
+In total closed 97 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 28% |
+| Fixed              | 32% |
+| Invalid            | 22% |
+| Solved             | 19% |
+
+Issues closed due to inactivity: 24
+
+Size of backlog: 83
+
 ## 2024-07-26
 ### Notable issues
 No major issues to report today
