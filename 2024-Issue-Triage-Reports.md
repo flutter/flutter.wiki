@@ -1,3 +1,29 @@
+## 2024-08-09
+### Notable issues
+- `TextFormField` may throw Exception when deleting text from field with CJK keyboard in a route pushed using `CupertinoPageRoute` on Android [#153003](https://github.com/flutter/flutter/issues/153003)
+- [Impeller]Text Rendering is broken on stable 3.24.0 [#153141](https://github.com/flutter/flutter/issues/153141)
+- `Container` does not clip edges of `DecorationImage` with `ColorFilter` in Flutter 3.24.0 [#153118](https://github.com/flutter/flutter/issues/153118)
+- [WEB] Refresh MIME Type Error usePathUrlStrategy with go_router on Flutter stable 3.24.0 [#152995](https://github.com/flutter/flutter/issues/152995)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 131, closed 48 (36.64%).
+
+In total closed 104 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 30% |
+| Fixed              | 33% |
+| Invalid            | 13% |
+| Solved             | 25% |
+
+Issues closed due to inactivity: 31
+
+Size of backlog: 81
+
 ## 2024-08-02
 ### Notable issues
 -  [Web] Impossible to write to TextField on iOS Safari browser due to no `input` tag [#151325](https://github.com/flutter/flutter/issues/151325)
