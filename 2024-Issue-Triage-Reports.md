@@ -1,3 +1,26 @@
+## 2024-08-16
+### Notable issues
+No major issues to report for this week. 
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 163, closed 69 (42.33%).
+
+In total closed 113 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 40% |
+| Fixed              | 24% |
+| Invalid            | 20% |
+| Solved             | 16% |
+
+Issues closed due to inactivity: 25
+
+Size of backlog: 86
+
 ## 2024-08-09
 ### Notable issues
 - `TextFormField` may throw Exception when deleting text from field with CJK keyboard in a route pushed using `CupertinoPageRoute` on Android [#153003](https://github.com/flutter/flutter/issues/153003)
