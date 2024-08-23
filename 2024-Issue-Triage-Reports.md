@@ -1,3 +1,27 @@
+## 2024-08-23
+### Notable issues
+- [iOS] Platform view is rendered above another widget when scrolling [#153904](https://github.com/flutter/flutter/issues/153904)
+- Impeller breaks mesh gradients [#153964](https://github.com/flutter/flutter/issues/153964)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 133, closed 47 (35.34%).
+
+In total closed 81 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 40% |
+| Fixed              | 31% |
+| Invalid            | 16% |
+| Solved             | 14% |
+
+Issues closed due to inactivity: 26
+
+Size of backlog: 88
+
 ## 2024-08-16
 ### Notable issues
 No major issues to report for this week. 
