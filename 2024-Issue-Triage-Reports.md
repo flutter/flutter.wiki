@@ -1,3 +1,27 @@
+## 2024-08-30
+### Notable issues
+-  Extra page shown when swiping back in Safari on iOS [#114324](https://github.com/flutter/flutter/issues/114324)
+
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 135, closed 40 (29.63%).
+
+In total closed 103 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 28% |
+| Fixed              | 37% |
+| Invalid            | 15% |
+| Solved             | 20% |
+
+Issues closed due to inactivity: 17
+
+Size of backlog: 91
+
 ## 2024-08-23
 ### Notable issues
 - [iOS] Platform view is rendered above another widget when scrolling [#153904](https://github.com/flutter/flutter/issues/153904)
