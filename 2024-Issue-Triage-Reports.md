@@ -1,3 +1,27 @@
+## 2024-09-06
+### Notable issues
+-  No notable issues observed this week.
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 128, closed 37 (28.91%).
+
+In total closed 83 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 28% |
+| Fixed              | 27% |
+| Invalid            | 24% |
+| Solved             | 22% |
+
+Issues closed due to inactivity: 25
+
+Size of backlog: 93
+
+
 ## 2024-08-30
 ### Notable issues
 -  Extra page shown when swiping back in Safari on iOS [#114324](https://github.com/flutter/flutter/issues/114324)
