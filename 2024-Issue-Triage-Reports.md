@@ -1,3 +1,29 @@
+## 2024-09-20
+### Notable issues
+- [video_player_android] Regression in version 2.7.2 on Google Chromecast [#155355](https://github.com/flutter/flutter/issues/155355)
+- [video_player_android] Regression in version 2.7.2 on Amazon Fire TV Stick 4K Max (2nd Gen 2023) [#155358](https://github.com/flutter/flutter/issues/155358)
+- 3.24.x introduced a regression in Golden Tests using a widget with a matrix perspective transform [#155450](https://github.com/flutter/flutter/issues/155450)
+- [Camera] controller.resume() throws Surface was abandoned in AppLifecycleState.resumed [#155294](https://github.com/flutter/flutter/issues/155294)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 124, closed 39 (31.45%).
+
+In total closed 59 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 58% |
+| Fixed              | 20% |
+| Invalid            | 12% |
+| Solved             | 10% |
+
+Issues closed due to inactivity: 23
+
+Size of backlog: 100
+
 ## 2024-09-13
 ### Notable issues
 
