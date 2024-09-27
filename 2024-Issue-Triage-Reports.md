@@ -1,3 +1,27 @@
+## 2024-09-27
+### Notable issues
+- [MacOS] App crashes when using canvas.drawAtlas() on beta & master [#155783](https://github.com/flutter/flutter/issues/155783)
+- SelectableText crashes the app if custom contextMenuBuilder is used, Null check operator used on a null value [#155514](https://github.com/flutter/flutter/issues/155514)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 136, closed 45 (33.09%).
+
+In total closed 96 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 35% |
+| Fixed              | 25% |
+| Invalid            | 19% |
+| Solved             | 21% |
+
+Issues closed due to inactivity: 94
+
+Size of backlog: 100
+
 ## 2024-09-20
 ### Notable issues
 - [video_player_android] Regression in version 2.7.2 on Google Chromecast [#155355](https://github.com/flutter/flutter/issues/155355)
