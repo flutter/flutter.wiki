@@ -1,3 +1,26 @@
+## 2024-10-04
+### Notable issues
+- [3.24.3] Drag / Hover not working on latest Chrome - Flutter Web after upgrading to macOS 15 [#155987](https://github.com/flutter/flutter/issues/155987)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 124, closed 40 (32.26%).
+
+In total closed 89 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 35% |
+| Fixed              | 40% |
+| Invalid            | 15% |
+| Solved             | 10% |
+
+Issues closed due to inactivity: 23
+
+Size of backlog: 96
+
 ## 2024-09-27
 ### Notable issues
 - [MacOS] App crashes when using canvas.drawAtlas() on beta & master [#155783](https://github.com/flutter/flutter/issues/155783)
@@ -18,7 +41,7 @@ In total closed 96 issues during the week.
 | Invalid            | 19% |
 | Solved             | 21% |
 
-Issues closed due to inactivity: 94
+Issues closed due to inactivity: 23
 
 Size of backlog: 100
 
