@@ -1,5 +1,29 @@
 ## 2024-10-04
 ### Notable issues
+
+No major issues to report for this week
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 146, closed 57 (39.04%).
+
+In total closed 104 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 34% |
+| Fixed              | 22% |
+| Invalid            | 20% |
+| Solved             | 24% |
+
+Issues closed due to inactivity: 29
+
+Size of backlog: 94
+
+## 2024-10-04
+### Notable issues
 - [3.24.3] Drag / Hover not working on latest Chrome - Flutter Web after upgrading to macOS 15 [#155987](https://github.com/flutter/flutter/issues/155987)
 
 ### Issue counts
