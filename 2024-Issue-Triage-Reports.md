@@ -1,3 +1,27 @@
+## 2024-10-25
+### Notable issues
+
+- Unable to dismiss popup menu in specific iOS devices with voiceover [#157376](https://github.com/flutter/flutter/issues/157376)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 124, closed 50 (40.32%).
+
+In total closed 97 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 40% |
+| Fixed              | 32% |
+| Invalid            | 17% |
+| Solved             | 11% |
+
+Issues closed due to inactivity: 16
+
+Size of backlog: 85
+
 ## 2024-10-18
 ### Notable issues
 
