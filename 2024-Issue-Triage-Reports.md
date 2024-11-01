@@ -1,3 +1,26 @@
+## 2024-11-01
+### Notable issues
+No major issues to report for today 
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 115, closed 46 (40%).
+
+In total closed 81 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 34% |
+| Fixed              | 26% |
+| Invalid            | 25% |
+| Solved             | 15% |
+
+Issues closed due to inactivity: 15
+
+Size of backlog: 81
+
 ## 2024-10-25
 ### Notable issues
 
