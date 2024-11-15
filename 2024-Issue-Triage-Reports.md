@@ -13,10 +13,10 @@ In total closed 75 issues during the week.
 
 | Reason for closing |     |
 | ------------------ | --- |
-| Duplicate          | 46% |
+| Duplicate          | 47% |
 | Fixed              | 32% |
 | Invalid            | 16% |
-| Solved             | 6%  |
+| Solved             | 5%  |
 
 Issues closed due to inactivity: 24
 
