@@ -1,3 +1,27 @@
+## 2024-11-22
+### Notable issues
+- No notable issues observed this week.
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 114, closed 31 (27.19%).
+
+In total closed 65 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 35% |
+| Fixed              | 28% |
+| Invalid            | 18% |
+| Solved             | 18%  |
+
+Issues closed due to inactivity: 27
+
+Size of backlog: 94
+
+
 ## 2024-11-15
 ### Notable issues
 - [in_app_purchase] java.lang.NullPointerException on debug console [#158442](https://github.com/flutter/flutter/issues/158442)
@@ -20,7 +44,7 @@ In total closed 75 issues during the week.
 
 Issues closed due to inactivity: 24
 
-Size of backlog: 337
+Size of backlog: 337 (This is not correct. This count included recently added flutter_svg issues)
 
 ## 2024-11-08
 ### Notable issues
