@@ -1,3 +1,26 @@
+## 2024-12-13
+### Notable issues
+- Flutter web 3.27 debug - TextFormField - DartError event_position_helper.dart:70:10 - The targeted input element must be the active input element [#160155](https://github.com/flutter/flutter/issues/160155)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 129, closed 35 (27.13%).
+
+In total closed 64 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 36% |
+| Fixed              | 30% |
+| Invalid            | 19% |
+| Solved             | 15% |
+
+Issues closed due to inactivity: 29
+
+Size of backlog: 88
+
 ## 2024-12-06
 ### Notable issues
 - No major issues to report for this week
