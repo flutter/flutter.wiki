@@ -1,3 +1,27 @@
+## 2024-12-20
+### Notable issues
+- M3 TabBar indicator animation broken both when swiping or tapping [#160631](https://github.com/flutter/flutter/issues/160631)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 141, closed 37 (26.24%).
+
+In total closed 63 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 30% |
+| Fixed              | 34% |
+| Invalid            | 22% |
+| Solved             | 14% |
+
+Issues closed due to inactivity: 22
+
+Size of backlog: 88
+
+
 ## 2024-12-13
 ### Notable issues
 - Flutter web 3.27 debug - TextFormField - DartError event_position_helper.dart:70:10 - The targeted input element must be the active input element [#160155](https://github.com/flutter/flutter/issues/160155)
