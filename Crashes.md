@@ -1,1 +1,1 @@
-This page has migrated to https://github.com/flutter/engine/blob/main/docs/Crashes.md
+This page has migrated to https://github.com/flutter/flutter/blob/master/engine/src/flutter/docs/Crashes.md
