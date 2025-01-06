@@ -1,1 +1,1 @@
-This page has been migrated to https://github.com/flutter/engine/blob/main/docs/Debugging-the-engine.md
+This page has been migrated to https://github.com/flutter/flutter/blob/master/engine/src/flutter/docs/Debugging-the-engine.md
