@@ -1,1 +1,1 @@
-This page has migrated to https://github.com/flutter/engine/blob/main/docs/about/The-Engine-architecture.md
+This page has migrated to https://github.com/flutter/flutter/blob/master/engine/src/flutter/docs/about/The-Engine-architecture.md
