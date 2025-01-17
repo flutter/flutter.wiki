@@ -1,3 +1,26 @@
+## 2025-01-17
+### Notable issues
+- [Web][Canvaskit] APNG does not play on Flutter 3.27+ [#161723](https://github.com/flutter/flutter/issues/161723)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 139, closed 44 (31.65%).
+
+In total closed 97 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 31% |
+| Fixed              | 34% |
+| Invalid            | 15% |
+| Solved             | 20% |
+
+Issues closed due to inactivity: 2
+
+Size of backlog: 121
+
 ## 2025-01-10
 ### Notable issues
 - No major issues to report for this week
