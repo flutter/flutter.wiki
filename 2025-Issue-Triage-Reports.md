@@ -1,3 +1,28 @@
+## 2025-01-24
+### Notable issues
+- Photo Captured Using Flutter Camera Plugin (camera: ^0.11.0+2) Appears Tilted on some devices(Redmi Note 8 Pro, samsung A9, Pixel 8a) [#161148](https://github.com/flutter/flutter/issues/161148)
+- [iOS] [Impeller] Flutter 3.27 `BoxShadow.spreadRadius` draws black box artefact around widget on physical iOS device, not on simulator [#162128](https://github.com/flutter/flutter/issues/162128)
+- Flutter 3.27.x Platform Views freezes or crashes on Android 10 [#160854](https://github.com/flutter/flutter/issues/160854)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 144, closed 47 (32.67%).
+
+In total closed 74 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 36% |
+| Fixed              | 26% |
+| Invalid            | 20% |
+| Solved             | 18% |
+
+Issues closed due to inactivity: 26
+
+Size of backlog: 121
+
 ## 2025-01-17
 ### Notable issues
 - [Web][Canvaskit] APNG does not play on Flutter 3.27+ [#161723](https://github.com/flutter/flutter/issues/161723)
