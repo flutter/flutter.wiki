@@ -1,3 +1,27 @@
+## 2025-01-31
+### Notable issues
+- [Web]TextField text selection broken on Chrome [#162231](https://github.com/flutter/flutter/issues/162231)
+- [url_launcher] [web] Single Tap Launches URL Twice with Link Wrapped in InkWell [#162408](https://github.com/flutter/flutter/issues/162408)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 109, closed 29 (26.61%).
+
+In total closed 78 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 24% |
+| Fixed              | 40% |
+| Invalid            | 22% |
+| Solved             | 14% |
+
+Issues closed due to inactivity: 41
+
+Size of backlog: 95
+
 ## 2025-01-24
 ### Notable issues
 - Photo Captured Using Flutter Camera Plugin (camera: ^0.11.0+2) Appears Tilted on some devices(Redmi Note 8 Pro, samsung A9, Pixel 8a) [#161148](https://github.com/flutter/flutter/issues/161148)
