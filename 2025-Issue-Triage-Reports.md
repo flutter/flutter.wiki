@@ -1,3 +1,28 @@
+## 2025-02-07
+### Notable issues
+- [iOS 18.2][Web] Scrolling is broken in browsers (Safari, Chrome) [#158299](https://github.com/flutter/flutter/issues/158299)
+- Keyboard Hints Disappear and Reappear When Toggling Password Visibility in Flutter TextField [#162582](https://github.com/flutter/flutter/issues/162582)
+- Plugin with only Swift Package Manager support raise error on flutter pub get from a non MacOS machine [#162594](https://github.com/flutter/flutter/issues/162594)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 118, closed 40 (33.9%).
+
+In total closed 66 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 31.82% |
+| Fixed              | 28.79% |
+| Invalid            | 22.73% |
+| Solved             | 16.73% |
+
+Issues closed due to inactivity: 21
+
+Size of backlog: 97
+
 ## 2025-01-31
 ### Notable issues
 - [Web]TextField text selection broken on Chrome [#162231](https://github.com/flutter/flutter/issues/162231)
