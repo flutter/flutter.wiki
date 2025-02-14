@@ -1,3 +1,28 @@
+## 2025-02-14
+### Notable issues
+- App crash (SIGTRAP / TRAP_BRKPT) when calling TextPainter.getPositionForOffset with specific string [#163128](https://github.com/flutter/flutter/issues/163128)
+- CameraController with ResolutionPreset.max causes Unsupported format Error [#163202](https://github.com/flutter/flutter/issues/163202)
+- [Web] SemanticsBinding.instance.ensureSemantics makes ui irresponsive [#163204](https://github.com/flutter/flutter/issues/163204)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 111, closed 27 (24.32%).
+
+In total closed 52 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 23.08% |
+| Fixed              | 51.92% |
+| Invalid            | 7.69% |
+| Solved             | 17.31% |
+
+Issues closed due to inactivity: 32
+
+Size of backlog: 96
+
 ## 2025-02-07
 ### Notable issues
 - [iOS 18.2][Web] Scrolling is broken in browsers (Safari, Chrome) [#158299](https://github.com/flutter/flutter/issues/158299)
