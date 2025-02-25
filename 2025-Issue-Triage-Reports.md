@@ -1,3 +1,26 @@
+## 2025-02-21
+### Notable issues
+- App crashes on Nexus 5 device with Impeller [#163675](https://github.com/flutter/flutter/issues/163675)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 167, closed 42 (25.15%).
+
+In total closed 79 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 36.71% |
+| Fixed              | 31.65% |
+| Invalid            | 12.66% |
+| Solved             | 18.99% |
+
+Issues closed due to inactivity: 17
+
+Size of backlog: 108
+
 ## 2025-02-14
 ### Notable issues
 - App crash (SIGTRAP / TRAP_BRKPT) when calling TextPainter.getPositionForOffset with specific string [#163128](https://github.com/flutter/flutter/issues/163128)
