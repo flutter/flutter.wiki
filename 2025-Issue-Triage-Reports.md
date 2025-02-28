@@ -1,3 +1,28 @@
+## 2025-02-28
+### Notable issues
+- [Web] SemanticsBinding.instance.ensureSemantics() is propagating click on overlapping widgets: [#163576](https://github.com/flutter/flutter/issues/163576)
+- ipad specific crash using scrollviews after hot-restart: [#163999](https://github.com/flutter/flutter/issues/163999)
+- Flutter build bundle fails on new project [#164149](https://github.com/flutter/flutter/issues/164149)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 147, closed 49 (33.33%).
+
+In total closed 83 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 39% |
+| Fixed              | 30% |
+| Invalid            | 17% |
+| Solved             | 14% |
+
+Issues closed due to inactivity: 19
+
+Size of backlog: 111
+
 ## 2025-02-21
 ### Notable issues
 - App crashes on Nexus 5 device with Impeller [#163675](https://github.com/flutter/flutter/issues/163675)
