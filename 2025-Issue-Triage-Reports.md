@@ -1,3 +1,26 @@
+## 2025-03-07
+### Notable issues
+No major issues to report for this week
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 133, closed 43 (32.33%).
+
+In total closed 76 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 34.21% |
+| Fixed              | 42.11% |
+| Invalid            | 15.79% |
+| Solved             | 7.89%  |
+
+Issues closed due to inactivity: 18
+
+Size of backlog: 106
+
 ## 2025-02-28
 ### Notable issues
 - [Web] SemanticsBinding.instance.ensureSemantics() is propagating click on overlapping widgets: [#163576](https://github.com/flutter/flutter/issues/163576)
