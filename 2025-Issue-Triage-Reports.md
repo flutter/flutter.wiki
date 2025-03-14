@@ -1,3 +1,28 @@
+## 2025-03-14
+### Notable issues
+- The WebView keeps controlling mouse events when in background [#164841](https://github.com/flutter/flutter/issues/164841)
+- [camera_android_camerax] Camera switching not working correctly [#164963](https://github.com/flutter/flutter/issues/164963)
+- Sample Application crashes on Samsung Galaxy s4 after upgrade to 3.29 [#164906](https://github.com/flutter/flutter/issues/164906)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 142, closed 44 (30.99%).
+
+In total closed 95 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 36.84% |
+| Fixed              | 30.53% |
+| Invalid            | 13.68% |
+| Solved             | 18.95% |
+
+Issues closed due to inactivity: 20
+
+Size of backlog: 96
+
 ## 2025-03-07
 ### Notable issues
 No major issues to report for this week
