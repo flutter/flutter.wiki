@@ -1,3 +1,26 @@
+## 2025-03-21
+### Notable issues
+No major issues to report for this week
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 133, closed 34 (25.56%).
+
+In total closed 78 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 31% |
+| Fixed              | 37% |
+| Invalid            | 15% |
+| Solved             | 17% |
+
+Issues closed due to inactivity: 17
+
+Size of backlog: 97
+
 ## 2025-03-14
 ### Notable issues
 - The WebView keeps controlling mouse events when in background [#164841](https://github.com/flutter/flutter/issues/164841)
