@@ -1,3 +1,27 @@
+## 2025-03-28
+### Notable issues
+No major issues to report for this week
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 117, closed 39 (33.33%).
+
+In total closed 63 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 30% |
+| Fixed              | 24% |
+| Invalid            | 21% |
+| Solved             | 25% |
+
+Issues closed due to inactivity: 16
+
+Size of backlog: 92
+
+
 ## 2025-03-21
 ### Notable issues
 No major issues to report for this week
