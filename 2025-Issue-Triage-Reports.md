@@ -1,3 +1,26 @@
+## 2025-04-04
+### Notable issues
+- [iOS] ITMS-90048: This bundle is invalid - Your archive contains paths that are not allowed: [._Symbols] [#166367](https://github.com/flutter/flutter/issues/166367)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 120, closed 29 (24.17%).
+
+In total closed 92 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 20.65% |
+| Fixed              | 43.48% |
+| Invalid            | 9.78%  |
+| Solved             | 26.09% |
+
+Issues closed due to inactivity: 21
+
+Size of backlog: 97
+
 ## 2025-03-28
 ### Notable issues
 No major issues to report for this week
