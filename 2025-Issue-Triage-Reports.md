@@ -1,3 +1,26 @@
+## 2025-04-11
+### Notable issues
+- [Google3 Bug]: iOS, Images replaced with pink fill when coming out of background [#166668](https://github.com/flutter/flutter/issues/166668)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 87, closed 21 (24.14%).
+
+In total closed 96 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 11% |
+| Fixed              | 25% |
+| Invalid            | 23% |
+| Solved             | 41% |
+
+Issues closed due to inactivity: 24
+
+Size of backlog: 83
+
 ## 2025-04-04
 ### Notable issues
 - [iOS] ITMS-90048: This bundle is invalid - Your archive contains paths that are not allowed: [._Symbols] [#166367](https://github.com/flutter/flutter/issues/166367)
