@@ -2,7 +2,7 @@
 ### Notable issues
 - RenderConstrainedLayoutBuilder not found in Flutter Beta channel (3.32) [#167247](https://github.com/flutter/flutter/issues/167247)
 - flutter run -d edge gets stuck at DwdsInjector: Injected debugging metadata for entrypoint [#167102](https://github.com/flutter/flutter/issues/167102)
-
+- [Regression] PopupMenuButton asserts when rendering tooltip after navigating back using Cupertino tab layout [#51928](https://github.com/flutter/flutter/issues/51928)
 ### Issue counts
 
 #### Flutter
