@@ -20,7 +20,7 @@ In total closed 58 issues during the week.
 
 Issues closed due to inactivity: 24
 
-Size of backlog: 
+Size of backlog: 107
 
 ## 2025-04-11
 ### Notable issues
