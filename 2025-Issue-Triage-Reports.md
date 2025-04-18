@@ -1,3 +1,27 @@
+## 2025-04-18
+### Notable issues
+- RenderConstrainedLayoutBuilder not found in Flutter Beta channel (3.32) [#167247](https://github.com/flutter/flutter/issues/167247)
+- flutter run -d edge gets stuck at DwdsInjector: Injected debugging metadata for entrypoint [#167102](https://github.com/flutter/flutter/issues/167102)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 104, closed 37 (35.58%).
+
+In total closed 58 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 28% |
+| Fixed              | 40% |
+| Invalid            | 22% |
+| Solved             | 10% |
+
+Issues closed due to inactivity: 24
+
+Size of backlog: 
+
 ## 2025-04-11
 ### Notable issues
 - [Google3 Bug]: iOS, Images replaced with pink fill when coming out of background [#166668](https://github.com/flutter/flutter/issues/166668)
