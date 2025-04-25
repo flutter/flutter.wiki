@@ -1,3 +1,27 @@
+## 2025-04-25
+### Notable issues
+
+- No major issues to report
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 109, closed 38 (34.86%).
+
+In total closed 40 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 45.00%    |
+| Fixed              | 22.50% |
+| Invalid            | 20.00%    |
+| Solved             | 12.50% |
+
+Issues closed due to inactivity: 27
+
+Size of backlog: 111
+
 ## 2025-04-18
 ### Notable issues
 - RenderConstrainedLayoutBuilder not found in Flutter Beta channel (3.32) [#167247](https://github.com/flutter/flutter/issues/167247)
