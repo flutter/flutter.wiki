@@ -7,20 +7,20 @@
 
 #### Flutter
 
-New Flutter issues triaged 109, closed 38 (34.86%).
+New Flutter issues triaged 109, closed 39 (35.78%).
 
 In total closed 40 issues during the week.
 
 | Reason for closing |        |
 | ------------------ | ------ |
-| Duplicate          | 45.00%    |
+| Duplicate          | 45.00% |
 | Fixed              | 22.50% |
-| Invalid            | 20.00%    |
+| Invalid            | 20.00% |
 | Solved             | 12.50% |
 
 Issues closed due to inactivity: 27
 
-Size of backlog: 111
+Size of backlog: 113
 
 ## 2025-04-18
 ### Notable issues
