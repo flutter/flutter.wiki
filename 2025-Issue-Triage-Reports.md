@@ -1,3 +1,27 @@
+## 2025-05-02
+### Notable issues
+- DropdownButton options cannot be selected when using TalkBack on Android [#168164](https://github.com/flutter/flutter/issues/168164)
+- App Fails to build on Flutter 3.32.0-0.3.pre for _RenderSliverValueLayoutBuilder [#168195](https://github.com/flutter/flutter/issues/168195)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 89, closed 26 (29.21%).
+
+In total closed 66 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 24.24  |
+| Fixed              | 36.36% |
+| Invalid            | 9.09%  |
+| Solved             | 30.30% |
+
+Issues closed due to inactivity: 20
+
+Size of backlog: 91
+
 ## 2025-04-25
 ### Notable issues
 
