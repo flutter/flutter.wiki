@@ -1,3 +1,26 @@
+## 2025-05-09
+### Notable issues
+- [Google3 Bug]: App crash due to Flutter roll [#168445](https://github.com/flutter/flutter/issues/168445)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 101, closed 25 (24.75%).
+
+In total closed 61 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 29.51  |
+| Fixed              | 37.70% |
+| Invalid            | 19.67% |
+| Solved             | 13.11% |
+
+Issues closed due to inactivity: 21
+
+Size of backlog: 90
+
 ## 2025-05-02
 ### Notable issues
 - DropdownButton options cannot be selected when using TalkBack on Android [#168164](https://github.com/flutter/flutter/issues/168164)
