@@ -1,3 +1,27 @@
+## 2025-05-16
+### Notable issues
+- [iOS] Images are rendered green after taking picture with camera [#168849](https://github.com/flutter/flutter/issues/168849)
+- Regression “Null check operator used on a null value” thrown by LayoutBuilder[#168936](https://github.com/flutter/flutter/issues/168936)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 103, closed 25 (24.27%).
+
+In total closed 69 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 20.29% |
+| Fixed              | 21.74% |
+| Invalid            | 44.93% |
+| Solved             | 13.04% |
+
+Issues closed due to inactivity: 22
+
+Size of backlog: 93
+
 ## 2025-05-09
 ### Notable issues
 - [Google3 Bug]: App crash due to Flutter roll [#168445](https://github.com/flutter/flutter/issues/168445)
