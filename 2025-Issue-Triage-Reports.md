@@ -1,3 +1,30 @@
+## 2025-05-23
+### Notable issues
+- TextInput.attach causes crash on macOS with Flutter 3.32.0 [#169204](https://github.com/flutter/flutter/issues/169204)
+- Cannot use `applicationIdSuffix` in the profile mode in 3.32.0 [#169215](https://github.com/flutter/flutter/issues/169215)
+- [3.32] Bottom navigation bar background color remains black and not working per device's light and dark theme modes. [#169258](https://github.com/flutter/flutter/issues/169258)
+- Flutter 3.32.0 on Android, setting `debugSymbolLevel` to `full` causes the app bundle build to fail [#169252](https://github.com/flutter/flutter/issues/169252)
+- [Flutter 3.32.0] Active NavigationBar item not selected when switching items programmatically [#169249](https://github.com/flutter/flutter/issues/169249)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 105, closed 28 (26.67%).
+
+In total closed 47 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 29.79% |
+| Fixed              | 51.06% |
+| Invalid            | 10.64% |
+| Solved             | 8.51%  |
+
+Issues closed due to inactivity: 17
+
+Size of backlog: 101
+
 ## 2025-05-16
 ### Notable issues
 - [iOS] Images are rendered green after taking picture with camera [#168849](https://github.com/flutter/flutter/issues/168849)
