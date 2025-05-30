@@ -2,7 +2,8 @@
 ### Notable issues
 - InputDecoration -> suffix Semantics.identifier not showing in Maestro.dev when building with Flutter 3.32.0 [#169499](https://github.com/flutter/flutter/issues/169499)
 - Flutter prebuild binaries have increased significantly between 3.29.3 and 3.32.0 [#169330](https://github.com/flutter/flutter/issues/169330)
-- [Linux][Regression][3.32.0] Rendering glitches when using backdrop filter and forcing software rendering[#169508](https://github.com/flutter/flutter/issues/169508)
+- [Linux][Regression][3.32.0] Rendering glitches when using backdrop filter and forcing software rendering [#169508](https://github.com/flutter/flutter/issues/169508)
+- [Desktop] [Web] [Regression] [3.32] App Bar back - RenderBox was not laid out - TooltipState._buildTooltipOverlay [#169741](https://github.com/flutter/flutter/issues/169741)
 
 ### Issue counts
 
