@@ -1,3 +1,27 @@
+## 2025-06-06
+### Notable issues
+- Using jniLibs.keepDebugSymbols in debug prevents Android appbundle after upgrade to 3.32 [#170004](https://github.com/flutter/flutter/issues/170004)
+- [iOS] Applifecycle events such as `applicationDidBecomeActive` and `applicationWillResignActive` are not called on master version [#170037](https://github.com/flutter/flutter/issues/170037)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 104, closed 33 (31.73%).
+
+In total closed 65 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 29.23% |
+| Fixed              | 38.46% |
+| Invalid            | 12.31% |
+| Solved             | 20.00% |
+
+Issues closed due to inactivity: 27
+
+Size of backlog: 80
+
 ## 2025-05-30
 ### Notable issues
 - InputDecoration -> suffix Semantics.identifier not showing in Maestro.dev when building with Flutter 3.32.0 [#169499](https://github.com/flutter/flutter/issues/169499)
