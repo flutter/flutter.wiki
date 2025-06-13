@@ -1,3 +1,26 @@
+## 2025-06-12
+### Notable issues
+- [web] TextField inside TableRow without TableCell wrapper does not accept input on web when semantics are enabled [#170575](https://github.com/flutter/flutter/issues/170575)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 104, closed 29 (27.88%).
+
+In total closed 42 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 26.19% |
+| Fixed              | 45.24% |
+| Invalid            | 14.29% |
+| Solved             | 14.29% |
+
+Issues closed due to inactivity: 18
+
+Size of backlog: 81
+
 ## 2025-06-06
 ### Notable issues
 - Using jniLibs.keepDebugSymbols in debug prevents Android appbundle after upgrade to 3.32 [#170004](https://github.com/flutter/flutter/issues/170004)
