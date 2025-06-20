@@ -1,3 +1,29 @@
+## 2025-06-20
+### Notable issues
+- The video player `value.isBuffering` returns true as soon as a video finishes playing on android [#170737](https://github.com/flutter/flutter/issues/170737)
+- Generated API reference points to invalid links for Flutter/Dart classes leading to 404s [#170868](https://github.com/flutter/flutter/issues/170868)
+- Can't capture the output of a `BackdropFilterLayer` without painting it to the screen [#170792](https://github.com/flutter/flutter/issues/170792)
+
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 97, closed 36 (37.11%).
+
+In total closed 59 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 20% |
+| Fixed              | 29% |
+| Invalid            | 36% |
+| Solved             | 15% |
+
+Issues closed due to inactivity: 19
+
+Size of backlog: 76
+
 ## 2025-06-13
 ### Notable issues
 - [web] TextField inside TableRow without TableCell wrapper does not accept input on web when semantics are enabled [#170575](https://github.com/flutter/flutter/issues/170575)
