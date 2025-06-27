@@ -1,3 +1,29 @@
+## 2025-06-27
+### Notable issues
+- [linux] app freezes/crashes on startup [#169470](https://github.com/flutter/flutter/issues/169470)
+- flutter_news_template various issues during flutter run [#170982](https://github.com/flutter/flutter/issues/170982)
+- Incorrect boundary rendering in images when using impeller and a color is applied on the image [#171178](https://github.com/flutter/flutter/issues/171178)
+
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 83, closed 26 (31.33%).
+
+In total closed 48 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 27.08% |
+| Fixed              | 45.83% |
+| Invalid            | 18.75% |
+| Solved             | 8.33%  |
+
+Issues closed due to inactivity: 20
+
+Size of backlog: 76
+
 ## 2025-06-20
 ### Notable issues
 - The video player `value.isBuffering` returns true as soon as a video finishes playing on android [#170737](https://github.com/flutter/flutter/issues/170737)
