@@ -1,3 +1,26 @@
+## 2025-07-04
+### Notable issues
+- Flutter Web fails to launch Chrome or Edge on Windows 11 ("Failed to launch browser after 3 tries") [#171436](https://github.com/flutter/flutter/issues/171436)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 125, closed 47 (37.6%).
+
+In total closed 49 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 40.82% |
+| Fixed              | 26.53% |
+| Invalid            | 26.53% |
+| Solved             | 6.12%  |
+
+Issues closed due to inactivity: 19
+
+Size of backlog: 80
+
 ## 2025-06-27
 ### Notable issues
 - [linux] app freezes/crashes on startup [#169470](https://github.com/flutter/flutter/issues/169470)
