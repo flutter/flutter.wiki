@@ -1,3 +1,26 @@
+## 2025-07-11
+### Notable issues
+- iOS VoiceControl not working when Semantics has ExcludeSemantics as child [#171692](https://github.com/flutter/flutter/issues/171692)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 104, closed 43 (41.35%).
+
+In total closed 106 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 18% |
+| Fixed              | 14% |
+| Invalid            | 57% |
+| Solved             | 11% |
+
+Issues closed due to inactivity: 8
+
+Size of backlog: 81
+
 ## 2025-07-04
 ### Notable issues
 - Flutter Web fails to launch Chrome or Edge on Windows 11 ("Failed to launch browser after 3 tries") [#171436](https://github.com/flutter/flutter/issues/171436)
