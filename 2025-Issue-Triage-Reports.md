@@ -1,3 +1,26 @@
+## 2025-07-18
+### Notable issues
+- No major issues to report for this week
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 107, closed 40 (37.38%).
+
+In total closed 130 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 21.54% |
+| Fixed              | 10.77% |
+| Invalid            | 56.92% |
+| Solved             | 10.77% |
+
+Issues closed due to inactivity: 22
+
+Size of backlog: 80
+
 ## 2025-07-11
 ### Notable issues
 - iOS VoiceControl not working when Semantics has ExcludeSemantics as child [#171692](https://github.com/flutter/flutter/issues/171692)
