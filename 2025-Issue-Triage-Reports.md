@@ -1,3 +1,26 @@
+## 2025-07-25
+### Notable issues
+- Flutter web not rendering the UI on latest Chrome [#171402](https://github.com/flutter/flutter/issues/171402)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 83, closed 32 (38.55%).
+
+In total closed 45 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 27% |
+| Fixed              | 40% |
+| Invalid            | 11% |
+| Solved             | 22% |
+
+Issues closed due to inactivity: 27
+
+Size of backlog: 70
+
 ## 2025-07-18
 ### Notable issues
 - No major issues to report for this week
