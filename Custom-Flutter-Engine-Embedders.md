@@ -1,1 +1,1 @@
-This page has migrated to https://github.com/flutter/engine/blob/main/docs/Custom-Flutter-Engine-Embedders.md
+This page has migrated to https://github.com/flutter/flutter/blob/master/engine/src/flutter/docs/Custom-Flutter-Engine-Embedders.md
