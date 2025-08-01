@@ -1,3 +1,27 @@
+## 2025-08-01
+### Notable issues
+- in_app_purchase in iOS always return status == PurchaseStatus.restored when purchasing product [#172434](https://github.com/flutter/flutter/issues/172434)
+- iOS Flutter Build Fails: unsupported option '-G' for target 'arm64-apple-ios10.0' [#172945](https://github.com/flutter/flutter/issues/172945)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 94, closed 30 (31.91%).
+
+In total closed 33 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 30.30% |
+| Fixed              | 39.39% |
+| Invalid            | 24.24% |
+| Solved             | 06.06% |
+
+Issues closed due to inactivity: 21
+
+Size of backlog: 77
+
 ## 2025-07-25
 ### Notable issues
 - Flutter web not rendering the UI on latest Chrome [#171402](https://github.com/flutter/flutter/issues/171402)
