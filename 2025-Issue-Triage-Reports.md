@@ -1,3 +1,27 @@
+## 2025-08-08
+### Notable issues
+- Flutter web not rendering the UI on latest Chrome [#171402](https://github.com/flutter/flutter/issues/171402)
+- Flutter Web fails to launch Chrome or Edge on Windows 11 ("Failed to launch browser after 3 tries") [#171436](https://github.com/flutter/flutter/issues/171436)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 94, closed 33 (35.11%).
+
+In total closed 34 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 26.47% |
+| Fixed              | 17.65% |
+| Invalid            | 29.41% |
+| Solved             | 26.47% |
+
+Issues closed due to inactivity: 25
+
+Size of backlog: 64
+
 ## 2025-08-01
 ### Notable issues
 - in_app_purchase in iOS always return status == PurchaseStatus.restored when purchasing product [#172434](https://github.com/flutter/flutter/issues/172434)
