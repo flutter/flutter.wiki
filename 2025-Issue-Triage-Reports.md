@@ -1,3 +1,27 @@
+## 2025-08-15
+### Notable issues
+- [3.35.1] Android build fails when minSdk is set below 24 in build.gradle.kts [#173823](https://github.com/flutter/flutter/issues/173823)
+- [Testing] containsSemantics can't find semanticsLabel inside FormField [#173838](https://github.com/flutter/flutter/issues/173838)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 81, closed 32 (39.51%).
+
+In total closed 47 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 29.79% |
+| Fixed              | 29.79% |
+| Invalid            | 25.53% |
+| Solved             | 14.89% |
+
+Issues closed due to inactivity: 17
+
+Size of backlog: 73
+
 ## 2025-08-08
 ### Notable issues
 - Flutter web not rendering the UI on latest Chrome [#171402](https://github.com/flutter/flutter/issues/171402)
