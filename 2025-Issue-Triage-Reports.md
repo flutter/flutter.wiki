@@ -1,3 +1,27 @@
+## 2025-08-22
+### Notable issues
+- [3.35.1] [Android] CupertinoSlidingSegmentedControl causes rendering issues on Android [#174100](https://github.com/flutter/flutter/issues/174100)
+- [3.35.1] [iOS] Trying to archive the app after `flutter run --debug` throws `Your Flutter project is currently configured for debug mode. Please run flutter build ios --config-only --release in your Flutter project to update your settings.` [#174015](https://github.com/flutter/flutter/issues/174015)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 118, closed 36 (30.51%).
+
+In total closed 47 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 21.28% |
+| Fixed              | 31.91% |
+| Invalid            | 27.66% |
+| Solved             | 19.15% |
+
+Issues closed due to inactivity: 27
+
+Size of backlog: 73
+
 ## 2025-08-15
 ### Notable issues
 - [3.35.1] Android build fails when minSdk is set below 24 in build.gradle.kts [#173823](https://github.com/flutter/flutter/issues/173823)
