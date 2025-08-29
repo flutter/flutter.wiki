@@ -1,3 +1,27 @@
+## 2025-08-29
+### Notable issues
+- Flutter 3.35 no longer bundles assets from overridden packages [#174593](https://github.com/flutter/flutter/issues/174593)
+- [go_router] Old page lingers in background when transitioning to a new route in a shellroute [#174439](https://github.com/flutter/flutter/issues/174439)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 100, closed 30 (30%).
+
+In total closed 50 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 28% |
+| Fixed              | 44% |
+| Invalid            | 16% |
+| Solved             | 12% |
+
+Issues closed due to inactivity: 17
+
+Size of backlog: 74
+
 ## 2025-08-22
 ### Notable issues
 - [3.35.1] [Android] CupertinoSlidingSegmentedControl causes rendering issues on Android [#174100](https://github.com/flutter/flutter/issues/174100)
