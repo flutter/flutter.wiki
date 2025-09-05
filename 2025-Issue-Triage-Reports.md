@@ -1,3 +1,26 @@
+## 2025-09-05
+### Notable issues
+- No major issues to report for this week
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 80, closed 22 (27.5%).
+
+In total closed 37 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 13.51% |
+| Fixed              | 51.35% |
+| Invalid            | 29.73% |
+| Solved             | 05.41% |
+
+Issues closed due to inactivity: 23
+
+Size of backlog: 57
+
 ## 2025-08-29
 ### Notable issues
 - Flutter 3.35 no longer bundles assets from overridden packages [#174593](https://github.com/flutter/flutter/issues/174593)
