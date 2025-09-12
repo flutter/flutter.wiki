@@ -1,3 +1,28 @@
+## 2025-09-12
+### Notable issues
+- [Android Web] resizeToAvoidBottomInset broken on Android. Keyboard breaks layout. [#175074](https://github.com/flutter/flutter/issues/175074)
+- CupertinoContextMenu wrong position [#175225](https://github.com/flutter/flutter/issues/175225)
+- Windows app frame rate unstable since Flutter 3.35.0 [#175135](https://github.com/flutter/flutter/issues/175135)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 96, closed 31 (32.29%).
+
+In total closed 37 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 40.54% |
+| Fixed              | 18.92% |
+| Invalid            | 21.62% |
+| Solved             | 18.92% |
+
+Issues closed due to inactivity: 19
+
+Size of backlog: 58
+
 ## 2025-09-05
 ### Notable issues
 - No major issues to report for this week
