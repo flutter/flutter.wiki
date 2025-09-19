@@ -1,3 +1,27 @@
+## 2025-09-19
+### Notable issues
+- Issue with flutter DEBUG mode stop working from VS CODE, iOS 26 [#175490](https://github.com/flutter/flutter/issues/175490)
+- CircularProgressIndicator and other animation controllers on Flutter Web throws infinite !isDisposed exceptions after hot restart (regression in Flutter 3.35 / Dart 3.9) [#175260](https://github.com/flutter/flutter/issues/175260)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 87, closed 31 (35.63%).
+
+In total closed 40 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 42.50% |
+| Fixed              | 27.50% |
+| Invalid            | 17.50% |
+| Solved             | 12.50% |
+
+Issues closed due to inactivity: 17
+
+Size of backlog: 54
+
 ## 2025-09-12
 ### Notable issues
 - [Android Web] resizeToAvoidBottomInset broken on Android. Keyboard breaks layout. [#175074](https://github.com/flutter/flutter/issues/175074)
