@@ -1,3 +1,26 @@
+## 2025-09-26
+### Notable issues
+- [Android] reconfigure abiFilters not effect in productFlavors abiFilters [#175845](https://github.com/flutter/flutter/issues/175845)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 105, closed 28 (26.67%).
+
+In total closed 39 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 25.64% |
+| Fixed              | 35.90% |
+| Invalid            | 17.95% |
+| Solved             | 20.51% |
+
+Issues closed due to inactivity: 15
+
+Size of backlog: 59
+
 ## 2025-09-19
 ### Notable issues
 - Issue with flutter DEBUG mode stop working from VS CODE, iOS 26 [#175490](https://github.com/flutter/flutter/issues/175490)
