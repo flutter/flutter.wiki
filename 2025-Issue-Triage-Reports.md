@@ -1,3 +1,28 @@
+## 2025-10-03
+### Notable issues
+- Flutter 3.35 freezes when switching to full screen mode on the Windows platform [#176088](https://github.com/flutter/flutter/issues/176088)
+- Camera initialization fails when re-running the app without stopping it [#176451](https://github.com/flutter/flutter/issues/176451)
+- Swift Compiler Error '<Project>/build/ios/Debug-iphonesimulator/Flutter.framework/Headers/FlutterPlugin.h' has been modified since the precompiled header (Derived Data) 'Runner-primary-Bridging-header.pch' was built: size changed (was 16886, now 17731) [#176462](https://github.com/flutter/flutter/issues/176462)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 87, closed 34 (39.08%).
+
+In total closed 44 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 27.27% |
+| Fixed              | 29.55% |
+| Invalid            | 27.27% |
+| Solved             | 15.91% |
+
+Issues closed due to inactivity: 12
+
+Size of backlog: 53
+
 ## 2025-09-26
 ### Notable issues
 - [Android] reconfigure abiFilters not effect in productFlavors abiFilters [#175845](https://github.com/flutter/flutter/issues/175845)
