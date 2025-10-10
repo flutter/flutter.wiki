@@ -1,3 +1,29 @@
+## 2025-10-10
+### Notable issues
+- [Web] Hot Reload jumping on binding.dart file even if "uncaught exceptions" are turned off [#176693](https://github.com/flutter/flutter/issues/176693)
+- CupertinoTextField text not vertically centered when fontSize differs between style and placeholderStyle. [#176817](https://github.com/flutter/flutter/issues/176817)
+- Screen reader not working on Flutter 3.35.x [#176360](https://github.com/flutter/flutter/issues/176360)
+- Error: Unable to determine Flutter version for channel: stable version: 3.35.6 architecture: arm64 due to arm64 version for latest hotfix is not available [#176824](https://github.com/flutter/flutter/issues/176824)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 106, closed 34 (32.08%).
+
+In total closed 43 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 37.21% |
+| Fixed              | 27.91% |
+| Invalid            | 23.26% |
+| Solved             | 11.63% |
+
+Issues closed due to inactivity: 13
+
+Size of backlog: 58
+
 ## 2025-10-03
 ### Notable issues
 - Flutter 3.35 freezes when switching to full screen mode on the Windows platform [#176088](https://github.com/flutter/flutter/issues/176088)
