@@ -1,3 +1,26 @@
+## 2025-10-17
+### Notable issues
+- flutter test --platform chrome --wasm hangs. [#177008](https://github.com/flutter/flutter/issues/177008)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 97, closed 32 (32.99%).
+
+In total closed 34 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 29.41% |
+| Fixed              | 35.29% |
+| Invalid            | 23.53% |
+| Solved             | 11.76% |
+
+Issues closed due to inactivity: 21
+
+Size of backlog: 44
+
 ## 2025-10-10
 ### Notable issues
 - [Web] Hot Reload jumping on binding.dart file even if "uncaught exceptions" are turned off [#176693](https://github.com/flutter/flutter/issues/176693)
