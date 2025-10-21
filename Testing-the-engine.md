@@ -1,1 +1,1 @@
-This page has migrated to https://github.com/flutter/flutter/blob/master/engine/src/flutter/docs/testing/Testing-the-engine.md
+This page has migrated to https://github.com/flutter/flutter/blob/master/docs/engine/testing/Testing-the-engine.md
