@@ -1,3 +1,27 @@
+## 2025-10-24
+### Notable issues
+- [web] Autofill does not work on browsers running on iOS 26 and iPadOS 26 devices [#177248](https://github.com/flutter/flutter/issues/177248)
+- [Android][Impeller/Vulkan][vector_graphics / flutter_svg] — Rendering corruption and crashes after upgrading to Flutter 3.35.4 [#177380](https://github.com/flutter/flutter/issues/177380)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 67, closed 14 (20.9%).
+
+In total closed 34 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 50% |
+| Fixed              | 26.9% |
+| Invalid            | 15.4% |
+| Solved             | 7.7% |
+
+Issues closed due to inactivity: 13
+
+Size of backlog: 52
+
 ## 2025-10-17
 ### Notable issues
 - flutter test --platform chrome --wasm hangs. [#177008](https://github.com/flutter/flutter/issues/177008)
