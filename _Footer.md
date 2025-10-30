@@ -1,1 +1,1 @@
-Flutter • [Write test, find bug](https://github.com/flutter/flutter/blob/master/docs/contributing/Style-guide-for-Flutter-repo.md#write-test-find-bug) • [Embrace the yak shave](https://github.com/flutter/flutter/blob/master/docs/contributing/Style-guide-for-Flutter-repo.md#lazy-programming) • [Black Lives Matter](https://about.google/commitments/racialequity/) • https://flutter.dev/
+Flutter • https://flutter.dev
