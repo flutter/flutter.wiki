@@ -1,3 +1,26 @@
+## 2025-10-31
+### Notable issues
+- toImageSync retains display list which can lead to surprising memory retention. (earned crowd label. nearly ~100+ upvotes in few days. surge was driven by a tweet) [#138627](https://github.com/flutter/flutter/issues/138627)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 69, closed 25 (36.23%).
+
+In total closed 50 issues during the week.
+
+| Reason for closing |     |
+| ------------------ | --- |
+| Duplicate          | 14% |
+| Fixed              | 52% |
+| Invalid            | 24% |
+| Solved             | 10% |
+
+Issues closed due to inactivity: 20
+
+Size of backlog: 43
+
 ## 2025-10-24
 ### Notable issues
 - [web] Autofill does not work on browsers running on iOS 26 and iPadOS 26 devices [#177248](https://github.com/flutter/flutter/issues/177248)
