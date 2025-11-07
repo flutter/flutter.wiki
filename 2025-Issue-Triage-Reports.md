@@ -1,3 +1,26 @@
+## 2025-11-07
+### Notable issues
+- No major issues to report for this week
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 82, closed 27 (32.93%).
+
+In total closed 33 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 27.27% |
+| Fixed              | 48.48% |
+| Invalid            | 15.15% |
+| Solved             | 09.09% |
+
+Issues closed due to inactivity: 8
+
+Size of backlog: 45
+
 ## 2025-10-31
 ### Notable issues
 - toImageSync retains display list which can lead to surprising memory retention. (earned crowd label. nearly ~100+ upvotes in few days. surge was driven by a tweet) [#138627](https://github.com/flutter/flutter/issues/138627)
