@@ -1,3 +1,27 @@
+## 2025-11-14
+### Notable issues
+- Flutter Build for macOS is broken after XCode 26.1/26.2 upgrade [#178195](https://github.com/flutter/flutter/issues/178195)
+- After upgrading to Flutter 3.38.0, VSCode/Cursor cannot run debug mode on a real iPhone [#178421](https://github.com/flutter/flutter/issues/178421)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 75, closed 28 (37.33%).
+
+In total closed 35 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 37.14% |
+| Fixed              | 42.86% |
+| Invalid            | 08.57% |
+| Solved             | 11.43% |
+
+Issues closed due to inactivity: 10
+
+Size of backlog: 52
+
 ## 2025-11-07
 ### Notable issues
 - No major issues to report for this week
