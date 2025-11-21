@@ -1,3 +1,29 @@
+## 2025-11-21
+### Notable issues
+- Flutter 3.38.1: Failed to Verify when Submitting to App Store Connect [#178602](https://github.com/flutter/flutter/issues/178602)
+- Can not run with in a path containing Chinese character on windows with flutter 3.38 [#178896](https://github.com/flutter/flutter/issues/178896)
+- [tool_crash] web-server crashing after repeated "reopens" [#178549](https://github.com/flutter/flutter/issues/178549)
+- [Bug][3.38.2]: flutter reports incorrect version number after flutter upgrade on Windows, but framework revision is updated [#178772](https://github.com/flutter/flutter/issues/178772)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 100, closed 26 (26%).
+
+In total closed 36 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 30.56% |
+| Fixed              | 41.67% |
+| Invalid            | 16.67% |
+| Solved             | 11.11% |
+
+Issues closed due to inactivity: 15
+
+Size of backlog: 53
+
 ## 2025-11-14
 ### Notable issues
 - Flutter Build for macOS is broken after XCode 26.1/26.2 upgrade [#178195](https://github.com/flutter/flutter/issues/178195)
