@@ -17,7 +17,7 @@ In total closed 39 issues during the week.
 | Invalid            | 12.82% |
 | Solved             | 23.08% |
 
-Issues closed due to inactivity: 15
+Issues closed due to inactivity: 11
 
 Size of backlog: 41
 
