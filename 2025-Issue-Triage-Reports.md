@@ -1,3 +1,26 @@
+## 2025-11-28
+### Notable issues
+- Running pod update or pod install in the ios directory spawns multiple processes dart:dartdev_aot.dart.snapshot [#179008](https://github.com/flutter/flutter/issues/179008)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 91, closed 30 (32.97%).
+
+In total closed 39 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 33.33% |
+| Fixed              | 30.77% |
+| Invalid            | 12.82% |
+| Solved             | 23.08% |
+
+Issues closed due to inactivity: 15
+
+Size of backlog: 41
+
 ## 2025-11-21
 ### Notable issues
 - Flutter 3.38.1: Failed to Verify when Submitting to App Store Connect [#178602](https://github.com/flutter/flutter/issues/178602)
