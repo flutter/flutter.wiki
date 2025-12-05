@@ -1,3 +1,27 @@
+## 2025-12-05
+### Notable issues
+- Camera stream crashing on iPhone 17 with Unsupported pixel format type when using ResolutionPreset.max [#175828](https://github.com/flutter/flutter/issues/175828)
+- Windows can not build x64 projects on master branch from ARM machine (Parallels) [#179332](https://github.com/flutter/flutter/issues/179332)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 84, closed 28 (33.33%).
+
+In total closed 31 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 48.39% |
+| Fixed              | 22.58% |
+| Invalid            | 16.13% |
+| Solved             | 12.90% |
+
+Issues closed due to inactivity: 19
+
+Size of backlog: 39
+
 ## 2025-11-28
 ### Notable issues
 - Running pod update or pod install in the ios directory spawns multiple processes dart:dartdev_aot.dart.snapshot [#179008](https://github.com/flutter/flutter/issues/179008)
