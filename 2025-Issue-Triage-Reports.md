@@ -1,3 +1,26 @@
+## 2025-12-12
+### Notable issues
+- ExpansionTile throws: Announce message 'viewId' property must be a FlutterViewId [#179563](https://github.com/flutter/flutter/issues/179563)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 73, closed 26 (35.62%).
+
+In total closed 25 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 32.00% |
+| Fixed              | 20.00% |
+| Invalid            | 36.00% |
+| Solved             | 12.00% |
+
+Issues closed due to inactivity: 7
+
+Size of backlog: 41
+
 ## 2025-12-05
 ### Notable issues
 - Camera stream crashing on iPhone 17 with Unsupported pixel format type when using ResolutionPreset.max [#175828](https://github.com/flutter/flutter/issues/175828)
