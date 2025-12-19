@@ -1,3 +1,26 @@
+## 2025-12-19
+### Notable issues
+- [tool_crash] Exception: Unsupported platform name "multiple" [#179857](https://github.com/flutter/flutter/issues/179857)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 87, closed 21 (24.14%).
+
+In total closed 32 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 53.13% |
+| Fixed              | 18.75% |
+| Invalid            | 09.38% |
+| Solved             | 18.75% |
+
+Issues closed due to inactivity: 10
+
+Size of backlog: 58
+
 ## 2025-12-12
 ### Notable issues
 - ExpansionTile throws: Announce message 'viewId' property must be a FlutterViewId [#179563](https://github.com/flutter/flutter/issues/179563)
