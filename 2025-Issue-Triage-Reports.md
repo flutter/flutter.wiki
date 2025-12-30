@@ -1,3 +1,21 @@
+## 2026-01-02 (Publishing on 30th December due to short work week)
+### Notable issues
+- No notable issues observed during this week
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 35, closed 9 (25.71%).
+
+In total closed 9 issues during the week.
+
+Issues closed due to inactivity: 5
+
+Size of backlog: 83
+
+
+
 ## 2025-12-19
 ### Notable issues
 - [tool_crash] Exception: Unsupported platform name "multiple" [#179857](https://github.com/flutter/flutter/issues/179857)
