@@ -14,8 +14,6 @@ Issues closed due to inactivity: 5
 
 Size of backlog: 83
 
-
-
 ## 2025-12-19
 ### Notable issues
 - [tool_crash] Exception: Unsupported platform name "multiple" [#179857](https://github.com/flutter/flutter/issues/179857)
