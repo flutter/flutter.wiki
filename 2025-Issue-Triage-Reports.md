@@ -1,3 +1,26 @@
+## 2026-01-16
+### Notable issues
+- [3.38+] Frequent app freezes on bleeding edge Ubuntu 25.10 [#180729](https://github.com/flutter/flutter/issues/180729)
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 79, closed 26 (32.91%).
+
+In total closed 54 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 35.19% |
+| Fixed              | 38.89% |
+| Invalid            | 16.67% |
+| Solved             | 09.26% |
+
+Issues closed due to inactivity: 4
+
+Size of backlog: 41
+
 ## 2026-01-09
 ### Notable issues
 - No major issues to report for this week
