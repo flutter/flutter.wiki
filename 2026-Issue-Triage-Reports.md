@@ -1,3 +1,26 @@
+## 2026-01-30
+### Notable issues
+- No major issues to report.
+
+### Issue counts
+
+#### Flutter
+
+New Flutter issues triaged 64, closed 13 (20.31%).
+
+In total closed 44 issues during the week.
+
+| Reason for closing |        |
+| ------------------ | ------ |
+| Duplicate          | 34.09% |
+| Fixed              | 45.45% |
+| Invalid            | 09.09% |
+| Solved             | 11.36% |
+
+Issues closed due to inactivity: 17
+
+Size of backlog: 35
+
 ## 2026-01-23
 ### Notable issues
 - [a11y][Android] Checkbox and Switch state changes are not announced on Android 16 (SDK 36) [#181321](https://github.com/flutter/flutter/issues/181321)
